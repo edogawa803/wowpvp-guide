@@ -22,7 +22,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
    - B 站接口偶发 412/-352 风控，聚合脚本已做降级，重跑可补齐。
    - NGA 抓取靠 guestJs cookie，若失效需更新 `scripts/aggregate/fetch-nga.mjs`。
    - 批处理文件（.bat）必须是纯 ASCII，cmd 不认 UTF-8 中文。
-9. **验证纪律**：改完跑 `npm run build`；dev server 测试完必须 kill（taskkill /T /F），不留后台进程；不主动 git 操作。
+9. **验证纪律**：改完跑 `npm run build`；dev server 测试完必须 kill（taskkill /T /F），不留后台进程。Git 已关联私有远程 `github.com/edogawa803/wowpvp-guide`（main 分支），改动验证通过后可提交推送。
 10. **部署**：`DEPLOY.md` 有完整公网部署指南（域名/服务器/ICP备案/pm2/nginx），`ecosystem.config.js` 和 `deploy/nginx-wowpvp.conf` 已备好。尚未购买服务器和域名。
 
 ## 典型迭代场景怎么改
