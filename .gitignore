@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+dev.log
+tsconfig.tsbuildinfo
+
+# 敏感与可再生成的数据
+data/admin-config.json
+public/uploads/
+data/aggregation/*.json
+
+# 飞书导出的原始文档（内容已拆分到 content/）
+12.1至暗之夜S1赛季PVP全专精指南.md
+

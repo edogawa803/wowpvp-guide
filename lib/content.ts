@@ -1,0 +1,147 @@
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+
+/* ============ 类型定义（与数据契约对应） ============ */
+
+/** content/specs/<slug>.md frontmatter */
+export interface SpecFrontmatter {
+  title: string;
+  classId: string;
+  specId: string;
+  role: "dps" | "healer" | "tank" | string;
+  updated: string;
+  order: number;
+}
+
+export interface SpecEntry {
+  slug: string;
+  frontmatter: SpecFrontmatter;
+  /** Markdown 原文（不含 frontmatter），渲染请走 lib/markdown.ts */
+  content: string;
+}
+
+/** content/guides/<slug>.md frontmatter（字段较宽松） */
+export interface GuideFrontmatter {
+  title: string;
+  updated?: string;
+  order?: number;
+  [key: string]: unknown;
+}
+
+export interface GuideEntry {
+  slug: string;
+  frontmatter: GuideFrontmatter;
+  content: string;
+}
+
+/** content/meta/classes.json 单职业条目（由内容管线代理生成） */
+export interface ClassSpecInfo {
+  id: string;
+  name: string;
+  slug?: string;
+  role?: string;
+}
+
+export interface ClassMeta {
+  id: string;
+  name: string;
+  englishName?: string;
+  color: string;
+  specs: ClassSpecInfo[];
+  [key: string]: unknown;
+}
+
+/* ============ 路径常量 ============ */
+
+const CONTENT_ROOT = path.join(process.cwd(), "content");
+const SPECS_DIR = path.join(CONTENT_ROOT, "specs");
+const GUIDES_DIR = path.join(CONTENT_ROOT, "guides");
+const CLASSES_JSON = path.join(CONTENT_ROOT, "meta", "classes.json");
+
+/* ============ 内部工具 ============ */
+
+function listMarkdownFiles(dir: string): string[] {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => path.join(dir, f));
+}
+
+function readMarkdownFile<T extends object>(
+  filePath: string
+): { slug: string; frontmatter: T; content: string } | null {
+  if (!fs.existsSync(filePath)) return null;
+  const raw = fs.readFileSync(filePath, "utf8");
+  const { data, content } = matter(raw);
+  const slug = path.basename(filePath, ".md");
+  return { slug, frontmatter: data as T, content };
+}
+
+/* ============ 专精攻略 content/specs/*.md ============ */
+
+/** 全部专精条目（按 frontmatter.order 升序，缺失 order 的排最后） */
+export function getAllSpecs(): SpecEntry[] {
+  return listMarkdownFiles(SPECS_DIR)
+    .map((f) => readMarkdownFile<SpecFrontmatter>(f))
+    .filter((e): e is SpecEntry => e !== null)
+    .sort((a, b) => (a.frontmatter.order ?? 999) - (b.frontmatter.order ?? 999));
+}
+
+/** 按 slug 读取单个专精攻略，不存在返回 null */
+export function getSpecBySlug(slug: string): SpecEntry | null {
+  return readMarkdownFile<SpecFrontmatter>(path.join(SPECS_DIR, `${slug}.md`));
+}
+
+/** 全部专精 slug 列表（供 generateStaticParams 使用） */
+export function getAllSpecSlugs(): string[] {
+  return listMarkdownFiles(SPECS_DIR).map((f) => path.basename(f, ".md"));
+}
+
+/** 按 classId 过滤专精 */
+export function getSpecsByClass(classId: string): SpecEntry[] {
+  return getAllSpecs().filter((s) => s.frontmatter.classId === classId);
+}
+
+/* ============ 通用攻略 content/guides/*.md ============ */
+
+/** 全部通用攻略条目（按 order 升序） */
+export function getAllGuides(): GuideEntry[] {
+  return listMarkdownFiles(GUIDES_DIR)
+    .map((f) => readMarkdownFile<GuideFrontmatter>(f))
+    .filter((e): e is GuideEntry => e !== null)
+    .sort((a, b) => (a.frontmatter.order ?? 999) - (b.frontmatter.order ?? 999));
+}
+
+/** 按 slug 读取单个通用攻略，不存在返回 null */
+export function getGuideBySlug(slug: string): GuideEntry | null {
+  return readMarkdownFile<GuideFrontmatter>(path.join(GUIDES_DIR, `${slug}.md`));
+}
+
+/** 全部通用攻略 slug 列表 */
+export function getAllGuideSlugs(): string[] {
+  return listMarkdownFiles(GUIDES_DIR).map((f) => path.basename(f, ".md"));
+}
+
+/* ============ 职业元数据 content/meta/classes.json ============ */
+
+/**
+ * 读取 13 职业元数据。
+ * 兼容两种 JSON 结构：数组，或以职业 id 为键的对象。文件不存在返回 []。
+ */
+export function getClasses(): ClassMeta[] {
+  if (!fs.existsSync(CLASSES_JSON)) return [];
+  const raw = fs.readFileSync(CLASSES_JSON, "utf8");
+  const parsed: unknown = JSON.parse(raw);
+  if (Array.isArray(parsed)) return parsed as ClassMeta[];
+  if (parsed && typeof parsed === "object") {
+    return Object.values(parsed) as ClassMeta[];
+  }
+  return [];
+}
+
+/** 按 id 取单职业元数据，不存在返回 null */
+export function getClassById(classId: string): ClassMeta | null {
+  return getClasses().find((c) => c.id === classId) ?? null;
+}

@@ -1,0 +1,34 @@
+# AGENTS.md — 给 AI 的项目上下文（每次新对话先读我）
+
+> 你是接手「魔兽PVP指南」网站的 AI。本文件 + README.md 就是你的全部记忆，
+> 读完即可开始工作，不要推翻已有架构另起炉灶。
+
+## 一句话现状
+
+Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wowpvp`，
+功能已完整上线可用（39 专精攻略、后台编辑、三源信息聚合），已通过 build + 全路由冒烟验证。
+
+## 必须先知道的 10 件事
+
+1. **启动**：`npm run dev`（dev 脚本是 `scripts/dev-server.mjs` 包装器，负责把 `--host` 翻译成 Next 的 `--hostname`，**不要改回 `next dev`**，否则 Kimi 预览会挂）。双击 `start-dev.bat` 也行。
+2. **Node 环境**：系统 PATH 已配置；若失效，PATH 加 `C:\Users\28293\AppData\Local\Programs\kimi-desktop\resources\resources\runtime`，npm 用 `npm.cmd`，装包用 `--registry=https://registry.npmmirror.com`。
+3. **内容即文件**：攻略在 `content/specs/*.md`（39 篇）和 `content/guides/*.md`（4 篇），改内容不需要动代码。管理员也可在 `/admin` 网页后台编辑（密码在 `data/admin-config.json` 的 adminPassword，默认 `wowpvp-admin`）。
+4. **职业元数据**：`content/meta/classes.json`（13 职业 39 专精，slug 全局唯一，如 `death-knight-unholy`）。新增专精 = 加 md + 在这里登记。
+5. **聚合数据**：`data/aggregation/{patch-notes,nga-threads,bilibili-videos}.json`，由 `npm run aggregate` 抓取（exwind 蓝帖 / NGA 刀锋山 / B 站 UP 主），specIds 用 slug。判定参数在 `data/admin-config.json`（ngaCutoffDate 等，后台可改）。
+6. **统一入口**：Markdown 渲染走 `lib/markdown.ts`（已消毒，只放行 player.bilibili.com 的 iframe）；内容读取走 `lib/content.ts`；后台读写走 `lib/admin.ts`。**不要在新页面里另写解析逻辑**。
+7. **设计系统**：`app/globals.css`，暗色暖调（bg-base-900、border-base-700、accent-400 琥珀、13 个职业色工具类、.prose-wow 排版）。**禁止蓝紫渐变**。
+8. **已知坑**：
+   - 初稿 ~374 张飞书图片外链已失效，需在后台逐篇重新上传替换（用户知道的长期任务）。
+   - B 站接口偶发 412/-352 风控，聚合脚本已做降级，重跑可补齐。
+   - NGA 抓取靠 guestJs cookie，若失效需更新 `scripts/aggregate/fetch-nga.mjs`。
+   - 批处理文件（.bat）必须是纯 ASCII，cmd 不认 UTF-8 中文。
+9. **验证纪律**：改完跑 `npm run build`；dev server 测试完必须 kill（taskkill /T /F），不留后台进程；不主动 git 操作。
+10. **部署**：`DEPLOY.md` 有完整公网部署指南（域名/服务器/ICP备案/pm2/nginx），`ecosystem.config.js` 和 `deploy/nginx-wowpvp.conf` 已备好。尚未购买服务器和域名。
+
+## 典型迭代场景怎么改
+
+- 改攻略文字/图片/视频 → 让用户用 `/admin`，或直接编辑 `content/` 下 md
+- 加新专精/新攻略 → content 加 md + classes.json 登记 + `npm run build` 验证
+- 改版式/样式 → 只动 `app/` 页面组件和 `globals.css`，不动 lib
+- 加聚合源 → `scripts/aggregate/` 加脚本，写 JSON 进 `data/aggregation/`，在 `app/news/page.tsx` 加分区
+- 飞书源文档更新 → 替换根目录源 md，重跑 `node scripts/migrate-content.mjs`（会覆盖 content/，先备份后台手改过的内容）

@@ -1,0 +1,88 @@
+import { notFound } from "next/navigation";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getAllGuideSlugs, getGuideBySlug } from "@/lib/content";
+import { markdownToHtml } from "@/lib/markdown";
+
+interface PageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return getAllGuideSlugs().map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const guide = getGuideBySlug(slug);
+  if (!guide) return {};
+  return { title: guide.frontmatter.title };
+}
+
+/** 从 Markdown 原文提取 h2 标题（## 开头、非 ###） */
+function extractH2(markdown: string): string[] {
+  return markdown
+    .split("\n")
+    .map((line) => line.match(/^##\s+(.+?)\s*$/)?.[1])
+    .filter((t): t is string => Boolean(t));
+}
+
+/** 按出现顺序给渲染后 HTML 中的 <h2> 注入锚点 id */
+function injectH2Anchors(html: string): string {
+  let i = 0;
+  return html.replace(/<h2>/g, () => `<h2 id="h2-${i++}">`);
+}
+
+export default async function GuideDetailPage({ params }: PageProps) {
+  const { slug } = await params;
+  const guide = getGuideBySlug(slug);
+  if (!guide) notFound();
+
+  const html = injectH2Anchors(await markdownToHtml(guide.content));
+  const toc = extractH2(guide.content);
+
+  return (
+    <div className="space-y-6">
+      <nav className="text-sm text-base-400">
+        <Link href="/guides" className="transition-colors hover:text-accent-400">
+          通用攻略
+        </Link>
+        <span className="mx-2">/</span>
+        <span className="text-base-300">{guide.frontmatter.title}</span>
+      </nav>
+
+      <div className="flex flex-col gap-8 lg:flex-row">
+        <article className="min-w-0 flex-1">
+          <div className="prose-wow" dangerouslySetInnerHTML={{ __html: html }} />
+          {guide.frontmatter.updated && (
+            <p className="mt-8 border-t border-base-700 pt-4 text-xs text-base-400">
+              最后更新：{String(guide.frontmatter.updated)}
+            </p>
+          )}
+        </article>
+
+        {toc.length > 0 && (
+          <aside className="w-full shrink-0 lg:w-56">
+            <div className="rounded-lg border border-base-700 bg-base-900 p-4 lg:sticky lg:top-20">
+              <p className="mb-3 text-xs font-semibold tracking-wider text-base-400">
+                本页目录
+              </p>
+              <ul className="space-y-2">
+                {toc.map((title, i) => (
+                  <li key={i}>
+                    <a
+                      href={`#h2-${i}`}
+                      className="block text-sm leading-snug text-base-300 transition-colors hover:text-accent-400"
+                    >
+                      {title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        )}
+      </div>
+    </div>
+  );
+}

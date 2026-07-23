@@ -1,0 +1,229 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* ============ 设计系统 Token ============ */
+@theme {
+  /* WoW 13 职业色（官方色值，供 text-class-* / bg-class-* / border-class-* 等工具类使用） */
+  --color-class-deathknight: #c41e3a;
+  --color-class-demonhunter: #a330c9;
+  --color-class-druid: #ff7c0a;
+  --color-class-evoker: #33937f;
+  --color-class-hunter: #aad372;
+  --color-class-mage: #3fc7eb;
+  --color-class-monk: #00ff98;
+  --color-class-paladin: #f48cba;
+  --color-class-priest: #ffffff;
+  --color-class-rogue: #fff468;
+  --color-class-shaman: #0070dd;
+  --color-class-warlock: #8788ee;
+  --color-class-warrior: #c69b6d;
+
+  /* 站点色板：暗色低饱和暖色（stone 系背景 + 琥珀强调，禁止蓝紫渐变） */
+  --color-base-950: #191614;
+  --color-base-900: #1f1b18;
+  --color-base-800: #292421;
+  --color-base-700: #3b342e;
+  --color-base-600: #57504a;
+  --color-base-400: #a89f96;
+  --color-base-300: #cdc6bd;
+  --color-base-200: #e4ded6;
+  --color-base-100: #f2ede6;
+
+  --color-accent-600: #b07f2c;
+  --color-accent-500: #c99a3f;
+  --color-accent-400: #d9ae5f;
+  --color-accent-300: #e6c584;
+
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans SC", "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+}
+
+/* ============ 原始 CSS 变量（供非 Tailwind 场景 / 运行时读取） ============ */
+:root {
+  --background: #191614;
+  --surface: #1f1b18;
+  --surface-raised: #292421;
+  --border: #3b342e;
+  --foreground: #e4ded6;
+  --foreground-strong: #f2ede6;
+  --muted: #a89f96;
+  --accent: #c99a3f;
+  --accent-strong: #d9ae5f;
+
+  --class-deathknight: #c41e3a;
+  --class-demonhunter: #a330c9;
+  --class-druid: #ff7c0a;
+  --class-evoker: #33937f;
+  --class-hunter: #aad372;
+  --class-mage: #3fc7eb;
+  --class-monk: #00ff98;
+  --class-paladin: #f48cba;
+  --class-priest: #ffffff;
+  --class-rogue: #fff468;
+  --class-shaman: #0070dd;
+  --class-warlock: #8788ee;
+  --class-warrior: #c69b6d;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  /* 中文阅读优化 */
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(201, 154, 63, 0.35);
+  color: var(--foreground-strong);
+}
+
+/* ============ Markdown 正文排版（配合 .prose-wow 使用） ============ */
+.prose-wow {
+  color: var(--foreground);
+  max-width: none;
+  line-height: 1.9;
+  font-size: 1rem;
+}
+
+.prose-wow h1,
+.prose-wow h2,
+.prose-wow h3,
+.prose-wow h4 {
+  color: var(--foreground-strong);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+  letter-spacing: 0.02em;
+}
+
+.prose-wow h1 {
+  font-size: 1.75rem;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose-wow h2 {
+  font-size: 1.4rem;
+  padding-left: 0.6em;
+  border-left: 3px solid var(--accent);
+}
+
+.prose-wow h3 {
+  font-size: 1.15rem;
+}
+
+.prose-wow p {
+  margin: 0.9em 0;
+}
+
+.prose-wow a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(201, 154, 63, 0.45);
+}
+
+.prose-wow a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.prose-wow strong {
+  color: var(--foreground-strong);
+}
+
+.prose-wow blockquote {
+  border-left: 3px solid var(--accent);
+  background-color: var(--surface-raised);
+  padding: 0.75em 1.1em;
+  margin: 1.2em 0;
+  border-radius: 0 0.375rem 0.375rem 0;
+  color: var(--base-300, #cdc6bd);
+  font-style: normal;
+}
+
+.prose-wow ul,
+.prose-wow ol {
+  padding-left: 1.4em;
+  margin: 0.9em 0;
+}
+
+.prose-wow li {
+  margin: 0.35em 0;
+}
+
+.prose-wow table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  font-size: 0.95rem;
+}
+
+.prose-wow th,
+.prose-wow td {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.8em;
+  text-align: left;
+}
+
+.prose-wow th {
+  background-color: var(--surface-raised);
+  color: var(--foreground-strong);
+  font-weight: 600;
+}
+
+.prose-wow code {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  padding: 0.15em 0.4em;
+  font-size: 0.875em;
+  color: var(--accent-300, #e6c584);
+}
+
+.prose-wow pre {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1em 1.2em;
+  overflow-x: auto;
+}
+
+.prose-wow pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.prose-wow img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  margin: 1.2em auto;
+  display: block;
+}
+
+.prose-wow hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2.5em 0;
+}
+
+/* B站等内嵌视频自适应容器 */
+.prose-wow iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  margin: 1.2em 0;
+}
