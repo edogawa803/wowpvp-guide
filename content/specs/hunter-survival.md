@@ -9,7 +9,7 @@ order: 8
 
 # 生存猎人
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族推荐：至高岭>>兽人=黑铁>人类=暗夜
 
@@ -74,7 +74,7 @@ PVP：如果没有需要缴械的，[焦油炸弹]换[追踪者之网]增加控�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjFhMTZlZWMwMGYxMGM2ZjI3NzNjMDViYjRiZGM5MmVfMDQwMjc1ODdlZjNiODlhMTljZjUxZDE0NTA4YjFkN2FfSUQ6NzYxMjY1NDMwOTU1MzI5NDI3Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## （二）套装属性
+## 二、装备属性
 
 1. 精通~>全能>急速（1.25GCD，大概750+急速）
 
@@ -144,7 +144,7 @@ https://www.wow-petopia.com/index.php
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmNlNmM1ODE4N2RmOWFlNDg4ZjgzODY5MTU3MGMyYzNfZTJjMDk4MjE2ZjhiMDBjM2UwYTFmNzU5MDJmZDk0ODdfSUQ6NzYxMzY2MDA5ODk2Nzg4MjcwMF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -190,29 +190,20 @@ C.猎群领袖流血增伤
 *以上两套爆发也可以先用伪装-召唤宠物-杀戮-野火-野火-冰冻治疗来先铺垫在启动
 
 
-2. 丝滑小连招
+（6）永久伪装杀戮：伪装-召唤宠物-杀戮，可以永远伪装下释放杀戮
 
+### 宏
 （1）贴身冰冻，前置减速之类，难躲
 
 ```Plain Text
 /cast [@player] 冰冻陷阱
 ```
 
-（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
-
-（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
-
-（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF
-
 （5）主人的召唤宏敌对目标对自己释放，鼠标指向给队友放
 
 ```Plain Text
 /cast [@mouseover,exists][@player] 主人的召唤(狡诈技能)
 ```
-
-（6）永久伪装杀戮：伪装-召唤宠物-杀戮，可以永远伪装下释放杀戮
-
-（7）生存猎被缴械了，还是可以释放 杀戮、猛禽横扫、火铳，不要浪费缴械给生存猎
 
 （8）不打断火铳宏
 
@@ -221,6 +212,22 @@ C.猎群领袖流血增伤
 /cancelaura 灵龟守护
 /cast [nochanneling:爆裂火铳] 爆裂火铳
 ```
+
+## 四、CD技能解析
+*（待补充）*
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
+
+（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
+
+（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF
+
+## 七、致胜策略
+2. 丝滑小连招
+
+（7）生存猎被缴械了，还是可以释放 杀戮、猛禽横扫、火铳，不要浪费缴械给生存猎
 
 
 3. 对局思路

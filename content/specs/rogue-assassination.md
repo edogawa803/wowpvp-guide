@@ -9,7 +9,7 @@ order: 16
 
 # 奇袭潜行者
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：暗夜>>至高岭
 
@@ -21,7 +21,7 @@ order: 16
 CMQAAAAAAAAAAAAAAAAAAAAAAMzsMmNzAAAAAAYWmxsNDAAAAAollxMYmxYmZmZbmlZmhZmZGMjZMjhBGYBmxoxsAy2A2mhNgZmBD
 ```
 
-## （二）套装属性
+## 二、装备属性
 
 1. 精通>急速（10%，保持手感）>=全能
 
@@ -51,7 +51,7 @@ CMQAAAAAAAAAAAAAAAAAAAAAAMzsMmNzAAAAAAYWmxsNDAAAAAollxMYmxYmZmZbmlZmhZmZGMjZMjhB
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -162,4 +162,11 @@ B.盘中爆发
 （1）法神联动：法师群体隐身可以触发盗贼的诡诈，有法师队友，刺杀相当于多一张1分钟一次消失牌
 
 
+## 四、CD技能解析
+*（待补充）*
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
 3. 对局思路

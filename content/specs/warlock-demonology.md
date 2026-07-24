@@ -9,7 +9,7 @@ order: 26
 
 # 恶魔术士
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：至高岭>>暗夜=黑铁>虚空精灵
 
@@ -39,7 +39,7 @@ PVP天赋：打纯法刀[夺魂]换[传送门大师]
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTFmMWQzYWQzYjViYjE1ZDZiMjdhOTkxNTEwZDBkYjhfMGQ0MjJkMmYwMWQxYjM0NDJiZjk3NWRlMWEyYmY4NDBfSUQ6NzYxMTczNDc5MTAyMTAzODU0NV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速~>全能
 
@@ -67,7 +67,7 @@ PVP天赋：打纯法刀[夺魂]换[传送门大师]
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -138,8 +138,11 @@ A.0帧起手大爆发：>2豆，虹吸-狗-暴君-古手骗打断\死缠\宝宝�
 
 2. 丝滑小连招
 
-（1）使用解散瞬招宏，稳定在暴君爆发期让狗反核（*PVP不一定有用）
+（2）
 
+### 宏
+
+（1）使用解散瞬招宏，稳定在暴君爆发期让狗反核（*PVP不一定有用）
 ```Plain Text
 #showtooltip 召唤恶魔卫士
 /run PetDismiss()
@@ -152,6 +155,11 @@ a.使用条件：暴君持续结束，且6秒<阿古斯门剩余时间<狗持续
 b.不会解散魔典狗和末日守卫
 
 
-（2）
-
+## 四、CD技能解析
+*（待补充）*
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
 3. 对局思路

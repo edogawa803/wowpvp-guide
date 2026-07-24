@@ -9,7 +9,7 @@ order: 31
 
 # 恢复德鲁伊
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：暗夜
 
@@ -35,7 +35,7 @@ CkGAAAAAAAAAAAAAAAAAAAAAAMMmZjZMzMmlxMjxsxsYbGAAAAAAAAAAsMDZzMmmZmZwsZmZmZxgBAAA
 PVP天赋：打双菜刀[森林守护者]可以换[解缠]
 
 
-## （二）套装属性
+## 二、装备属性
 
 1. 精通>全能（无印记25%）>急速（13%~15%，读条吹<1.5秒）
 
@@ -63,7 +63,7 @@ PVP天赋：打双菜刀[森林守护者]可以换[解缠]
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -108,13 +108,6 @@ A.保持HOT：生命绽放>回春*2>野性成长>星涌>愈合
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=N2JlNmMwOTlkZDI4YjQ3NmM2MjI3YzZlYWIwOTM3MjJfODk0NWRhN2UwN2ZjN2MzYjI1MzlhNDBlZjJiYzI2YjVfSUQ6NzYxNTA4MjMxMDYxNDE0MTg5MV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-```Plain Text
-#showtooltips 野性成长
-/cast [@player] 激活
-/cast 野性成长
-/cqs
-```
-
 B.卡CD小迅捷，丛林之魂的消耗：
 
 b1.没有读条环境，回春（PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低，永远不给单愈合）
@@ -152,53 +145,6 @@ D.起手示范：
 >星涌\斜掠触发小野心，横扫赞星等下一轮猫肾
 
 
-（2）急救与免控
-
-A.保持大树、小大树覆盖率
-
-a1.大树期间先铺，效果高耗蓝少，铺满hot在根据血量愈合
-
-a2.大树期间小迅捷不要停，为了刷大树cd，攒小大树
-
-a3.卡cd小迅捷触发小大树，优先级跟大树一样
-
-a4.大树期间，血线稳，直接瞬发星涌、愤怒打人回蓝+续HOT
-
-```Plain Text
-#showtooltips
-/castsequence [@targettarget,harm][] 星涌术
-```
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTkxYjM4OTU4NjQ5NmIxOGIzZTZmOTUyMzdmYzhkYzRfNjAwYTcwOGY4YmM3ZGUyMTgyM2E4ZmE1OTUyYjdhMjRfSUQ6NzYxNTA4NDcwMjE0Mzk1ODIzOF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-
-B.其他
-
->铁木树皮：奶德版牺牲，用在敌方爆发\自己被控之前，树德的铁皮非常强大，召唤的树妖可以穿透烟雾弹
-
->自然迅捷：通常给旋风做控制，~~实在不行给愈合，~~死都不给，给DPS拆火！
-
-```Plain Text
-#showtooltips 
-/cast 自然迅捷
-/cast 愈合
-```
-
->宁静：择机在柱子后面读，超大治疗，也是破冰墙\烟雾弹的手段
-
-
-C.隐遁免控，当作牧师渐影用
-
-```Plain Text
-#showtooltip
-/stopcasting
-/cast 影遁
-```
-
-
-D.敌方上来控制，可以用瞬发吹来打断\反控
-
-
 （3）控制与伤害
 
 A.起手控制：斜掠（触发小野心）-横扫-咆哮*（可选）-旋风
@@ -230,65 +176,17 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 
 （5）目标的敌对目标星涌，丝滑星涌
 
-```Plain Text
-#showtooltips
-/castsequence [@targettarget,harm][] reset=6 星涌术,愤怒,愤怒,愤怒,愤怒,愤怒
-```
-
 （6）战斗中隐遁潜行，非战斗潜行，潜行中最近目标偷袭
-
-```Plain Text
-#showtooltips [nostealth]影遁;[stealth]斜掠
-/startattack [nostealth]
-/cast [nostealth,combat] 影遁;!潜行
-/cleartarget
-/cast [stealth]斜掠
-/targetlasttarget
-```
 
 （7）其他形态取消形态（大树除外），飞队友1
 
-```Plain Text
-#showtooltip
-/cancelform [form:2/3]
-/cast [@party1] 野性冲锋
-```
-
 （8）他形态变豹子冲锋框体1，潜行偷袭，非潜行肾击
 
-```Bash
-#showtooltip 野性冲锋
-/cast [nostance] 猎豹形态
-/cast [form:3] 猎豹形态
-/cast [form:1] 猎豹形态
-/cast [form:2,@arena1] 野性冲锋
-/cast [form:2,@arena1,nostealth] 割碎
-/cast [form:2,@arena1,stealth] 斜掠
-/stopattack
-```
-
 （9）丝滑影遁、潜行、冲锋+斜掠宏
-
-```Bash
-#showtooltips [nostealth]影遁;[stealth]斜掠
-/startattack [nostealth]
-/cast [nostealth,combat] 影遁
-/cast [nostealth,nocombat] !潜行
-/cleartarget
-/cast [stealth]野性冲锋
-/cast [stealth]斜掠
-/targetlasttarget
-```
 
 （10）取消形态：更加快速解的定身\避免被休眠，可以直接绑在框体旋风里面
 
 >人形态减速-变熊解一次-取消变熊再解一次
-
-```Plain Text
-#showtooltip
-/cancelform
-/cast [@arena1] 旋风
-```
 
 （11）打开自动瞄准，斜掠最近目标变猫\触发小野心
 
@@ -302,6 +200,81 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 
 >高低地地图，树人放上面，跳下去飞上来
 
+（13）变身不取消宏：德的变形技能如果连按会取消变形，建议都做宏
+### 宏
+
+```Plain Text
+#showtooltips 野性成长
+/cast [@player] 激活
+/cast 野性成长
+/cqs
+```
+
+```Plain Text
+#showtooltips
+/castsequence [@targettarget,harm][] 星涌术
+```
+
+```Plain Text
+#showtooltips 
+/cast 自然迅捷
+/cast 愈合
+```
+
+```Plain Text
+#showtooltip
+/stopcasting
+/cast 影遁
+```
+
+```Plain Text
+#showtooltips
+/castsequence [@targettarget,harm][] reset=6 星涌术,愤怒,愤怒,愤怒,愤怒,愤怒
+```
+
+```Plain Text
+#showtooltips [nostealth]影遁;[stealth]斜掠
+/startattack [nostealth]
+/cast [nostealth,combat] 影遁;!潜行
+/cleartarget
+/cast [stealth]斜掠
+/targetlasttarget
+```
+
+```Plain Text
+#showtooltip
+/cancelform [form:2/3]
+/cast [@party1] 野性冲锋
+```
+
+```Bash
+#showtooltip 野性冲锋
+/cast [nostance] 猎豹形态
+/cast [form:3] 猎豹形态
+/cast [form:1] 猎豹形态
+/cast [form:2,@arena1] 野性冲锋
+/cast [form:2,@arena1,nostealth] 割碎
+/cast [form:2,@arena1,stealth] 斜掠
+/stopattack
+```
+
+```Bash
+#showtooltips [nostealth]影遁;[stealth]斜掠
+/startattack [nostealth]
+/cast [nostealth,combat] 影遁
+/cast [nostealth,nocombat] !潜行
+/cleartarget
+/cast [stealth]野性冲锋
+/cast [stealth]斜掠
+/targetlasttarget
+```
+
+```Plain Text
+#showtooltip
+/cancelform
+/cast [@arena1] 旋风
+```
+
 ```Plain Text
 #showtooltips
 /cancelform [stance: 1/2/3/4]!
@@ -311,12 +284,46 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 /targetlasttarget
 ```
 
-（13）变身不取消宏：德的变形技能如果连按会取消变形，建议都做宏
-
 ```Plain Text
 #showtooltips 
 /cast !熊形态(变形)
 ```
+## 四、CD技能解析
+（2）急救与免控
+
+A.保持大树、小大树覆盖率
+
+a1.大树期间先铺，效果高耗蓝少，铺满hot在根据血量愈合
+
+a2.大树期间小迅捷不要停，为了刷大树cd，攒小大树
+
+a3.卡cd小迅捷触发小大树，优先级跟大树一样
+
+a4.大树期间，血线稳，直接瞬发星涌、愤怒打人回蓝+续HOT
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTkxYjM4OTU4NjQ5NmIxOGIzZTZmOTUyMzdmYzhkYzRfNjAwYTcwOGY4YmM3ZGUyMTgyM2E4ZmE1OTUyYjdhMjRfSUQ6NzYxNTA4NDcwMjE0Mzk1ODIzOF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+
+
+B.其他
+
+>铁木树皮：奶德版牺牲，用在敌方爆发\自己被控之前，树德的铁皮非常强大，召唤的树妖可以穿透烟雾弹
+
+>自然迅捷：通常给旋风做控制，~~实在不行给愈合，~~死都不给，给DPS拆火！
+
+>宁静：择机在柱子后面读，超大治疗，也是破冰墙\烟雾弹的手段
+
+
+C.隐遁免控，当作牧师渐影用
+
+
+D.敌方上来控制，可以用瞬发吹来打断\反控
+
+
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
 
 
 3. 对局思路

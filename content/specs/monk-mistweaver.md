@@ -9,12 +9,7 @@ order: 32
 
 # 织雾武僧（龙僧）
 
-## （零）流派思维导图
-
-在3月14日调整后，奶僧衍生出各种流派，各种玩法，令人~~头晕目眩~~
-
-
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：亡灵>=至高岭
 
@@ -105,7 +100,7 @@ PVP天赋：常驻[静心法球][静心织魂]
 
 巅峰天赋被动提供20%的旭日和氤氲加成，当灵泉毛线激活时提高为30%
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速>全能
 
@@ -133,7 +128,7 @@ PVP天赋：常驻[静心法球][静心织魂]
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -157,35 +152,9 @@ D.疾风踢：数值美丽3号，中场控球大师，全攻全守
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Njc2Nzk1ODNhNDBmYTUxZGQ3YmE1MmVkZDNjZjg5ODlfZWMxOTk1MjJhMDA3ZjM2ZWY5MTgyYzgyMDIyNTFkZmRfSUQ6NzYxMzQzNjU2MjczMDE3NTY3N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-
 （1）稳血
 
 A.保持目标复苏（*术士狗也有必要加）>秒断毛线保持希望法球（10%增疗）>（瞬发或毛线）氤氲之雾>疾风踢（伤害+伤转治疗+触发瞬发神龙）>神龙之赐>法力茶
-
-*疾风踢不丢失目标宏（打开动作瞄准）
-
-```Plain Text
-#showtooltip
-/cast [@player] 疾风呼啸踢
-```
-
-*秒断毛线\电线，同时打轮回\嘲讽宠物宏，我习惯放鼠标侧键，记得开[动作瞄准]
-
-```Plain Text
-#showtooltip
-/stopcasting
-/cast 轮回之触
-/cast [@arenapet1] 嚎镇八方
-/cast [@arenapet2] 嚎镇八方
-/cast [@arenapet3] 嚎镇八方
-```
-
-*用神鹤踢代替电和毛线，转！！
-
-```Plain Text
-#showtooltip 神鹤引项踢
-/use !神鹤引项踢
-```
 
 B.雷茶
 
@@ -218,10 +187,62 @@ E.开局示范
 
 >放仙鹤\青龙，选择合适位置（疾风5连踢），择机使用氤氲神龙稳血
 
+2. 丝滑小连招
+
+（2）疾风五连踢：利用[晨风拂露][雷光凝聚][朱雀下凡][禅院教诲][青龙之心]打出踢-茶-踢-踢-踢-幻-踢的5连大伤害，如果是祥和天赋，还能再打茶-踢-踢-踢，多3个踢
+
+*祥和天赋疾风踢3秒CD，可以疾风-幻灭打1+1
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmM3NDNjYzIwMzg5NWRkYTk4M2MwNGNhZTA2Y2FlNzRfZDJlZGMwNDM2NjY2ZGNlYTBmZWNhNGQwNzcyZDZhMjVfSUQ6NzYxMzI0NTAyNTE4NzEwNjAwNl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2ZkYzg0MGRlNDY3ZGJjNjUxMDk3NzA3MmUzNGI1NzFfMmUzODczMmJiNzNkYTg1MmRlZTQ4NzMwNGMwZTE4MjRfSUQ6NzYxMTIxNzE5ODU2ODE4MDkzMl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+[魔兽世界 2026-02-27 00-53-29.mp4]
+
+（13）**对于祥和疾风僧需要大抬血，可以雷茶1给疾风，雷茶2给氤氲，同时拿全能加成和氤氲加成，常规的祥和疾风稳血军体拳：
+
+（复苏-疾风，前置）-雷茶-疾风-氤氲-神龙-疾风-神龙
+
+### 宏
+
+*疾风踢不丢失目标宏（打开动作瞄准）
+
+```Plain Text
+#showtooltip
+/cast [@player] 疾风呼啸踢
+```
+
+*秒断毛线\电线，同时打轮回\嘲讽宠物宏，我习惯放鼠标侧键，记得开[动作瞄准]
+
+```Plain Text
+#showtooltip
+/stopcasting
+/cast 轮回之触
+/cast [@arenapet1] 嚎镇八方
+/cast [@arenapet2] 嚎镇八方
+/cast [@arenapet3] 嚎镇八方
+```
+
+*用神鹤踢代替电和毛线，转！！
+
+```Plain Text
+#showtooltip 神鹤引项踢
+/use !神鹤引项踢
+```
+
 ```Plain Text
 #showtooltips
 /cast [@cursor] 召唤青龙雕像
 ```
+
+A.秒断电线，上10%易伤
+
+```Plain Text
+#showtooltip 碎玉闪电
+/cast [@targettarget,harm][] 碎玉闪电
+```
+
+## 四、CD技能解析
 
 （2）急救与免控
 
@@ -251,15 +272,33 @@ E.天神御身：奶僧版的翡翠交融，既是免控（出PVP天赋）也是
 
 G.魂体双分来躲晕接控制\转火，很强大
 
+（8）天神御身期间可使用滚、迅如猛虎、扫堂腿、点穴：可以天神过去找治疗接控
+
+>天神还可以打伤害，天神-疾风踢-雷光-疾风踢*3
+
+## 五、位置追击与风筝
+
+（7）左侧底层天赋：二段跳-水上行走几秒
+
+（14）二段跳身法
+
+[7d2f36fa26bdf10d02b87d86cc86b887.mp4]
+
+## 六、专精对位技巧
+
+（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YThmOTBlNGE2OWRiYzdmYjA3ODk2Yzg2NjhjYmJhZDNfMmI4MDY0NTUzMDRjYzgxNGU2MzUyYmFkNGNhODM1NTRfSUQ6NzYxNjI4NDY5MDQ3OTc0NjI3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+（11）青龙雕像：队友是盗贼，奶僧开局不要乱放雕像（甚至可以出被动雕像），对面治疗可以驱散\攻击雕像进战斗；反之有雕像尽快进战斗
+
+（12）面对开场会起自己的贼鸟\贼法组合，开场先雷茶疾风踢，拿全能BUFF保命
+
+## 七、致胜策略
+
+在3月14日调整后，奶僧衍生出各种流派，各种玩法，令人~~头晕目眩~~
 
 （3）控制与伤害
-
-A.秒断电线，上10%易伤
-
-```Plain Text
-#showtooltip 碎玉闪电
-/cast [@targettarget,harm][] 碎玉闪电
-```
 
 B.疾风-雷光-疾风*3，雷光茶伤害连招
 
@@ -269,38 +308,15 @@ C.排列组合使用金刚震+点穴手+扫堂腿+赤精之歌作控制\连控
 
 D.用毛线\电线\赤精之歌骗打断，可以考虑先赤精骗打断，然后点穴读赤精骗打断，最后扫膛接赤精之歌
 
-
-2. 丝滑小连招
-
 （1）朱鹤伪钢条：使用[朱鹤下凡]后，奶僧施法在”视觉上“是钢条，迷惑敌方不敢断条，实际上可以断（考虑到对局信息差，敌方以为你出了雷茶钢条，而不敢断）
 
 [魔兽世界 2026-02-27 00-45-40.mp4]
-
-（2）疾风五连踢：利用[晨风拂露][雷光凝聚][朱雀下凡][禅院教诲][青龙之心]打出踢-茶-踢-踢-踢-幻-踢的5连大伤害，如果是祥和天赋，还能再打茶-踢-踢-踢，多3个踢
-
-*祥和天赋疾风踢3秒CD，可以疾风-幻灭打1+1
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmM3NDNjYzIwMzg5NWRkYTk4M2MwNGNhZTA2Y2FlNzRfZDJlZGMwNDM2NjY2ZGNlYTBmZWNhNGQwNzcyZDZhMjVfSUQ6NzYxMzI0NTAyNTE4NzEwNjAwNl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2ZkYzg0MGRlNDY3ZGJjNjUxMDk3NzA3MmUzNGI1NzFfMmUzODczMmJiNzNkYTg1MmRlZTQ4NzMwNGMwZTE4MjRfSUQ6NzYxMTIxNzE5ODU2ODE4MDkzMl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-[魔兽世界 2026-02-27 00-53-29.mp4]
 
 （3）金刚震接赤精之歌：僧稳血能力强，可以减速接赤精之歌
 
 （4）先赤精之歌后点：20码左右距离，先对着敌方治疗读条赤精之歌，然后点治疗，让雾飘过去命中
 
 （5）队友是毁灭\暗牧\刺杀贼，万不得已不要用点和赤精之歌，会清DOT！！
-
-（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YThmOTBlNGE2OWRiYzdmYjA3ODk2Yzg2NjhjYmJhZDNfMmI4MDY0NTUzMDRjYzgxNGU2MzUyYmFkNGNhODM1NTRfSUQ6NzYxNjI4NDY5MDQ3OTc0NjI3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-（7）左侧底层天赋：二段跳-水上行走几秒
-
-（8）天神御身期间可使用滚、迅如猛虎、扫堂腿、点穴：可以天神过去找治疗接控
-
->天神还可以打伤害，天神-疾风踢-雷光-疾风踢*3
 
 （9）物理系技能：滚、扫堂腿、壮胆酒被断条和沉默，可使用
 
@@ -309,17 +325,5 @@ D.用毛线\电线\赤精之歌骗打断，可以考虑先赤精骗打断，然�
 （10）队友踩疗伤珠驱散火震\痛苦无常，奶僧受到伤害破控，比如打增猎，奶僧被冰冻，队友驱散火震，奶僧破冰冻
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWI0MThiYzM4NjBlOTM0YmEwNDU3YWU2ZGRmNzI1ZTNfY2RiOWI2ZDhiMTg2MDllNGI2OTBjOTY4MWUwYzBiMWRfSUQ6NzYxNzY3Nzg5MDQ1NzA2MjYwNl8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-（11）青龙雕像：队友是盗贼，奶僧开局不要乱放雕像（甚至可以出被动雕像），对面治疗可以驱散\攻击雕像进战斗；反之有雕像尽快进战斗
-
-（12）面对开场会起自己的贼鸟\贼法组合，开场先雷茶疾风踢，拿全能BUFF保命
-
-（13）**对于祥和疾风僧需要大抬血，可以雷茶1给疾风，雷茶2给氤氲，同时拿全能加成和氤氲加成，常规的祥和疾风稳血军体拳：
-
-（复苏-疾风，前置）-雷茶-疾风-氤氲-神龙-疾风-神龙
-
-（14）二段跳身法
-
-[7d2f36fa26bdf10d02b87d86cc86b887.mp4]
 
 3. 对局思路

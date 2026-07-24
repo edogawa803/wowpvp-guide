@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getClasses, getAllGuides } from "@/lib/content";
 import ClassCard from "@/components/ClassCard";
+import ClassIcon from "@/components/ClassIcon";
+import { classIconById } from "@/components/icons-manifest";
 
 /** 通用攻略入口的展示文案（按 slug 匹配，缺失时回退到 frontmatter 标题） */
 const GUIDE_CARDS: Record<string, { label: string; desc: string }> = {
@@ -42,6 +44,26 @@ export default function HomePage() {
           中文魔兽世界 PVP 攻略站：覆盖 {classes.length} 个职业、{specCount}{" "}
           个专精的完整指南，并聚合蓝帖职业改动、NGA 精华帖与 B 站教学视频。
         </p>
+        {/* 13 职业官方图标带：职业色圆环，悬停提示职业名 */}
+        <ul className="mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+          {classes.map((cls) => (
+            <li key={cls.id}>
+              <Link
+                href={`/classes#${cls.id}`}
+                title={cls.name}
+                aria-label={cls.name}
+                className="block opacity-80 transition hover:scale-110 hover:opacity-100"
+              >
+                <ClassIcon
+                  src={classIconById[cls.id] ?? null}
+                  color={cls.color}
+                  alt={cls.name}
+                  size={36}
+                />
+              </Link>
+            </li>
+          ))}
+        </ul>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Link
             href="/classes"

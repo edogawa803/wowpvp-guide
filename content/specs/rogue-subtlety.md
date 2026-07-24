@@ -9,7 +9,7 @@ order: 15
 
 # 敏锐潜行者
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：暗夜（all in）=至高岭（多波次）
 
@@ -49,7 +49,7 @@ CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmtZmZZiZZbmxMjZgZmZmlxsMmZmllhBzMGwMGAAAAzgB
 
 PVP：部分阵容[拆卸]换[偷天换日]
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速（8%）>全能>=精通
 
@@ -89,7 +89,7 @@ a3.平伤期更多的暗影技巧，铺垫>=3技巧进爆发
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -195,34 +195,9 @@ c.影舞绑伤害宏，通常会有3个
 
 c1.起手偷袭后开的影舞-影分身
 
-```Plain Text
-#showtooltips 影分身
-/startattack
-/cast 暗影之舞
-/cancelaura 1269163
-/cast 影分身
-/cqs
-```
-
 c2.肾当前目标，直接影舞-暗打
 
-```Plain Text
-#showtooltips 暗影打击
-/cqs
-/startattack
-/cast 暗影之舞
-/cast 暗影打击
-```
-
 c3.肾治疗，影舞-偷袭当前目标
-
-```Plain Text
-#showtooltips 暗影之舞
-/cqs
-/startattack
-/cast 暗影之舞
-/cast 偷袭
-```
 
 
 （1）平伤期
@@ -241,24 +216,9 @@ a3.剔骨：如果平伤期有黑括号，可以打取消黑括号剔骨，如�
 
 平伤期，非潜行期剔骨（致命一击）取消黑括号，必备，把黑括号留给影舞
 
-```Plain Text
-#showtooltips 剔骨
-/startattack
-/cancelaura [stance0]1269163
-/cast 致命一击
-/cast 剔骨
-/cqs
-```
-
 a4.用凿\消失偷\盲\毒刃\拆卸拆伙铺垫，用佯攻闪避防守
 
 凿带攻击，不浪费攒技巧的机会
-
-```Plain Text
-#showtooltips
-/cast 凿击
-/startattack 
-```
 
 
 （2）爆发期
@@ -268,14 +228,6 @@ a4.用凿\消失偷\盲\毒刃\拆卸拆伙铺垫，用佯攻闪避防守
 > 3月14日调整后，影舞单体不打黑火药了，黑火药拖出技能栏
 > 
 > 
-
-```Plain Text
-#showtooltips 影分身
-/startattack
-/cancelaura 1269163
-/cast 影分身
-/cqs
-```
 
 
 进影舞的前置条件：暗影技巧>=3 或者 有黑括号（无视技巧层数）
@@ -487,6 +439,62 @@ d9.有暗刃的波次不太在意暗影技巧铺垫，没有暗刃波次如果�
 （3）开场偷增压： 进场60秒准备阶段还是可以开掉双鹦鹉拿4个蓝豆
 
 （4）毒刃机制：毒刃无法破解牧师的守卫（恐惧免控）、龙的废灵遮罩（免控），但是可以破战士的狗叫（狂暴之怒全队下一个控制减半）
+### 宏
+
+```Plain Text
+#showtooltips 影分身
+/startattack
+/cast 暗影之舞
+/cancelaura 1269163
+/cast 影分身
+/cqs
+```
+
+```Plain Text
+#showtooltips 暗影打击
+/cqs
+/startattack
+/cast 暗影之舞
+/cast 暗影打击
+```
+
+```Plain Text
+#showtooltips 暗影之舞
+/cqs
+/startattack
+/cast 暗影之舞
+/cast 偷袭
+```
+
+```Plain Text
+#showtooltips 剔骨
+/startattack
+/cancelaura [stance0]1269163
+/cast 致命一击
+/cast 剔骨
+/cqs
+```
+
+```Plain Text
+#showtooltips
+/cast 凿击
+/startattack 
+```
+
+```Plain Text
+#showtooltips 影分身
+/startattack
+/cancelaura 1269163
+/cast 影分身
+/cqs
+```
+## 四、CD技能解析
+*（待补充）*
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
 
 
 3. 对局思路

@@ -9,7 +9,7 @@ order: 12
 
 # 增辉唤魔师
 
-## （一）种族天赋
+## 一、种族天赋
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzEyYmQ4OGFhNTA1NWQ0NmEzMzE1NjA1NjJlZmFjN2FfNWY3YjRmMmQwZmY0ZWJjODAzYTk5NzllZjY2ZGY2ZjNfSUQ6NzYxNDAwNTg4Mzk4MjgyNjcxNl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
@@ -17,7 +17,7 @@ order: 12
 CEcBAAAAAAAAAAAAAAAAAAAAAwMzMbzMzM2GYmtZMGmBAAAAAmBAAmZMzMGD1YmZGAAAAMzMGMzyYmBmZZYwGsMGGbDgZiYDzMwMDgB
 ```
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速>全能
 
@@ -45,7 +45,7 @@ CEcBAAAAAAAAAAAAAAAAAAAAAwMzMbzMzM2GYmtZMGmBAAAAAmBAAmZMzMGD1YmZGAAAAMzMGMzyYmBm
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -58,15 +58,6 @@ A.精华迸发：的豆，更多豆=更多喷发
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDg4MDU3ZjEyZDBkYTljMjNkZmVmZDJmYjE1OTY4OWVfYzVjY2IzNWE0YTM2ZjYxMmE5NmRkMTRhZGI2M2YwZDNfSUQ6NzYxNDAwNzM1MjI0NDY4NjAyNV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDBiZjdmNjFmOWIwZWUxM2FmNmVhYjc0NzJhNzYxZDJfYTZmY2I3NmE1NWQwYTYwY2Q0OTVjZTljN2UzM2RjZmNfSUQ6NzYxNDAwNzYyMzk1NTg3NjgyM18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-
-B.亘古吐息：增辉爆发核心，增辉通过刷亘古CD，来获得胜利
-
->亘古吐息可以拐弯，晕3个不是问题
-
->核心是利用群体喷发刷亘古CD
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTExMzBhMDk4MzBjMGU4Yzk5NmU5M2I3Yjg3ZjA0OTFfNTkzMmIwNmI0ZmQ4YjlhZGQ1YzRmZmI4M2M4NzM1OTFfSUQ6NzYxNDAwOTMxOTI0NzM4Mzc1MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
 C.辅助：增辉是唯一定位辅助DPS，有俩辅助技能，PVP里，卡CD开就行，如果亘古好了，黑檀亘古连打
@@ -97,11 +88,6 @@ C.起手示范
 
 >亘古吐息启动-红喷（一段）-扭转天平（无GCD）地壳-喷发*N-红打\蓝打\先知先觉-喷发
 
-```Plain Text
-#showtooltips
-/cast 扭转天平
-/cast 地壳激变
-```
 
 
 D.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下红黄喷，自动1蓄力
@@ -140,6 +126,29 @@ D.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 >高手可能会断群体喷发，反手梦游，继续喷发
 
 
+3. 丝滑小连招
+
+### 宏
+
+```Plain Text
+#showtooltips
+/cast 扭转天平
+/cast 地壳激变
+```
+
+## 四、CD技能解析
+
+B.亘古吐息：增辉爆发核心，增辉通过刷亘古CD，来获得胜利
+
+>亘古吐息可以拐弯，晕3个不是问题
+
+>核心是利用群体喷发刷亘古CD
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTExMzBhMDk4MzBjMGU4Yzk5NmU5M2I3Yjg3ZjA0OTFfNTkzMmIwNmI0ZmQ4YjlhZGQ1YzRmZmI4M2M4NzM1OTFfSUQ6NzYxNDAwOTMxOTI0NzM4Mzc1MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+
+## 五、位置追击与风筝
+
 （2）七段飞雷神
 
 悬空2次，深呼吸能重置/深呼吸/青翠之拥/营救/传送石
@@ -150,6 +159,10 @@ D.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTQ1YjJiZmE4MWI0ZGYwZWUyODQ1OGM3ZDkyMTAzOGZfYTAyZjk5OTFlZTI3NjlkZjU1MjUyZTJkMGUyODA4NDNfSUQ6NzYxNDA3NTA4NzgzMDYwMDY1NV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-3. 丝滑小连招
+## 六、专精对位技巧
+
+*（待补充）*
+
+## 七、致胜策略
 
 4. 对局思路

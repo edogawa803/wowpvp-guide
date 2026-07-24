@@ -1,5 +1,7 @@
 import Link from "next/link";
 import SpecBadge from "./SpecBadge";
+import ClassIcon from "./ClassIcon";
+import { classIconById, specIconBySlug } from "./icons-manifest";
 
 /** 与 content/meta/classes.json 中 specs 条目兼容的宽松结构 */
 export interface ClassCardSpec {
@@ -18,21 +20,24 @@ export interface ClassCardProps {
 }
 
 /**
- * 职业卡片：职业色左边框 + 职业中文名 + 旗下专精链接列表。
- * 专精链接指向 /specs/<slug>，供首页与职业总览页复用。
+ * 职业卡片：职业色左侧边框 + 左上角职业色柔光晕染 + 圆形职业图标 +
+ * 旗下专精链接列表（带专精小图标）。供首页与职业总览页复用。
  */
 export default function ClassCard({ id, name, color, specs }: ClassCardProps) {
+  const classIcon = classIconById[id] ?? null;
+
   return (
     <section
-      className="rounded-lg border border-base-700 border-l-4 bg-base-900 p-5"
-      style={{ borderLeftColor: color }}
+      id={id}
+      className="relative scroll-mt-20 overflow-hidden rounded-lg border border-base-700 border-l-4 bg-base-900 p-5 transition-colors hover:border-base-600"
+      style={{
+        borderLeftColor: color,
+        /* 职业色低透明度柔光（左上角晕染，随卡片淡入暖调底） */
+        backgroundImage: `radial-gradient(130% 120% at 0% 0%, ${color}24 0%, ${color}0d 36%, transparent 62%)`,
+      }}
     >
-      <header className="flex items-center gap-2.5">
-        <span
-          aria-hidden
-          className="h-3 w-3 shrink-0 rounded-sm"
-          style={{ backgroundColor: color }}
-        />
+      <header className="flex items-center gap-3">
+        <ClassIcon src={classIcon} color={color} alt={name} size={40} />
         <h3 className="text-base font-semibold text-base-100">{name}</h3>
         <span className="ml-auto text-xs text-base-400">
           {specs.length} 专精
@@ -45,7 +50,12 @@ export default function ClassCard({ id, name, color, specs }: ClassCardProps) {
           return (
             <li key={spec.specId ?? spec.id ?? slug}>
               <Link href={`/specs/${slug}`} className="group block">
-                <SpecBadge name={spec.name} role={spec.role} color={color} />
+                <SpecBadge
+                  name={spec.name}
+                  role={spec.role}
+                  color={color}
+                  icon={specIconBySlug[slug] ?? null}
+                />
               </Link>
             </li>
           );

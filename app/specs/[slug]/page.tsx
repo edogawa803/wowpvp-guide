@@ -10,6 +10,8 @@ import {
   getClassById,
 } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
+import ClassIcon from "@/components/ClassIcon";
+import { classIconById, specIconBySlug } from "@/components/icons-manifest";
 
 /* ============ 聚合数据类型（与数据契约一致） ============ */
 
@@ -206,16 +208,24 @@ export default async function SpecPage({
       {/* 长页锚点平滑滚动（不影响其他页面布局） */}
       <style>{`html{scroll-behavior:smooth}.prose-wow h2{scroll-margin-top:5rem}`}</style>
 
-      {/* ======== 1) 页头 ======== */}
-      <header className="overflow-hidden rounded-xl border border-base-700 bg-base-900">
+      {/* ======== 1) 页头：职业色横幅 + 官方图标 ======== */}
+      <header className="relative overflow-hidden rounded-xl border border-base-700 bg-base-900">
+        {/* 职业色低透明度底纹（右上晕染 + 左侧渐变，保持暗色暖调） */}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background: `radial-gradient(90% 150% at 100% 0%, ${classColor}2b 0%, ${classColor}0f 38%, transparent 65%), linear-gradient(to right, ${classColor}17 0%, transparent 45%)`,
+          }}
+        />
         {/* 职业色主题条 */}
         <div
-          className="h-1.5 w-full"
+          className="relative h-1.5 w-full"
           style={{
             background: `linear-gradient(to right, ${classColor}, transparent)`,
           }}
         />
-        <div className="px-6 py-7 sm:px-8">
+        <div className="relative px-6 py-7 sm:px-8">
           {/* 面包屑：首页 / 职业 / 专精 */}
           <nav
             aria-label="面包屑"
@@ -235,28 +245,54 @@ export default async function SpecPage({
             <span className="text-base-300">{frontmatter.title}</span>
           </nav>
 
-          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
-            <h1 className="text-2xl font-bold text-base-100 sm:text-3xl">
-              {frontmatter.title}
-            </h1>
-            <span
-              className="rounded-full border px-3 py-0.5 text-sm font-medium"
-              style={{
-                color: classColor,
-                borderColor: `${classColor}66`,
-                backgroundColor: `${classColor}14`,
-              }}
-            >
-              {className}
-            </span>
-            <span className="rounded-full border border-base-600 bg-base-800 px-3 py-0.5 text-sm text-base-300">
-              {roleLabel(frontmatter.role)}
-            </span>
-          </div>
+          <div className="mt-5 flex items-center gap-4 sm:gap-5">
+            {/* 专精官方图标（无专属图标时 manifest 已回退为职业图标） */}
+            <ClassIcon
+              src={specIconBySlug[slug] ?? null}
+              color={classColor}
+              alt={frontmatter.title}
+              size={64}
+              className="hidden sm:inline-block"
+            />
+            <ClassIcon
+              src={specIconBySlug[slug] ?? null}
+              color={classColor}
+              alt={frontmatter.title}
+              size={52}
+              className="sm:hidden"
+            />
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+                <h1 className="text-2xl font-bold text-base-100 sm:text-3xl">
+                  {frontmatter.title}
+                </h1>
+                <span
+                  className="inline-flex items-center gap-1.5 rounded-full border px-3 py-0.5 text-sm font-medium"
+                  style={{
+                    color: classColor,
+                    borderColor: `${classColor}66`,
+                    backgroundColor: `${classColor}14`,
+                  }}
+                >
+                  <ClassIcon
+                    src={classIconById[frontmatter.classId] ?? null}
+                    color={classColor}
+                    alt={className}
+                    size={16}
+                  />
+                  {className}
+                </span>
+                <span className="rounded-full border border-base-600 bg-base-800 px-3 py-0.5 text-sm text-base-300">
+                  {roleLabel(frontmatter.role)}
+                </span>
+              </div>
 
-          <p className="mt-3 text-sm text-base-400">
-            12.1 至暗之夜 · S1 赛季 · 更新于 {formatDate(frontmatter.updated)}
-          </p>
+              <p className="mt-2.5 text-sm text-base-400">
+                12.1 至暗之夜 · S1 赛季 · 更新于{" "}
+                {formatDate(frontmatter.updated)}
+              </p>
+            </div>
+          </div>
         </div>
       </header>
 
@@ -458,8 +494,14 @@ export default async function SpecPage({
                   href={`/specs/${sib.slug}`}
                   className="flex items-center justify-between gap-3 rounded-lg border border-base-700 bg-base-800 px-4 py-3 transition-colors hover:border-base-600 hover:bg-base-700"
                 >
-                  <span className="font-medium text-base-200">
-                    {sib.frontmatter.title}
+                  <span className="flex min-w-0 items-center gap-2.5 font-medium text-base-200">
+                    <ClassIcon
+                      src={specIconBySlug[sib.slug] ?? null}
+                      color={classColor}
+                      alt={sib.frontmatter.title}
+                      size={26}
+                    />
+                    <span className="truncate">{sib.frontmatter.title}</span>
                   </span>
                   <span className="flex items-center gap-2 text-xs text-base-400">
                     <span className="rounded bg-base-700 px-1.5 py-0.5">

@@ -1,3 +1,5 @@
+import ClassIcon from "./ClassIcon";
+
 /** 职责标签映射：dps → 输出，healer → 治疗，tank → 坦克 */
 const ROLE_LABELS: Record<string, string> = {
   dps: "输出",
@@ -16,25 +18,23 @@ export interface SpecBadgeProps {
   name: string;
   /** dps | healer | tank */
   role?: string;
-  /** 职业色（hex），用于小圆点点缀 */
+  /** 职业色（hex），用于图标圆环与小圆点兜底 */
   color: string;
+  /** 专精/职业图标路径，缺省时显示职业色小圆点 */
+  icon?: string | null;
 }
 
 /**
- * 专精徽章：职业色小圆点 + 专精名 + 职责标签（输出/治疗/坦克）。
+ * 专精徽章：专精小图标（或职业色圆点）+ 专精名 + 职责标签（输出/治疗/坦克）。
  * 供首页、职业总览页及其他页面复用。
  */
-export default function SpecBadge({ name, role, color }: SpecBadgeProps) {
+export default function SpecBadge({ name, role, color, icon }: SpecBadgeProps) {
   const roleLabel = role ? (ROLE_LABELS[role] ?? role) : null;
   const roleStyle = role ? (ROLE_STYLES[role] ?? ROLE_STYLES.dps) : "";
 
   return (
-    <span className="flex w-full items-center gap-2.5 rounded-md border border-base-700 bg-base-800/50 px-3 py-2 transition-colors group-hover:border-base-600 group-hover:bg-base-800">
-      <span
-        aria-hidden
-        className="h-2 w-2 shrink-0 rounded-full"
-        style={{ backgroundColor: color }}
-      />
+    <span className="flex w-full items-center gap-2.5 rounded-md border border-base-700 bg-base-800/50 px-2.5 py-2 transition-colors group-hover:border-base-600 group-hover:bg-base-800">
+      <ClassIcon src={icon} color={color} alt={name} size={22} />
       <span className="min-w-0 flex-1 truncate text-sm text-base-200 transition-colors group-hover:text-base-100">
         {name}
       </span>

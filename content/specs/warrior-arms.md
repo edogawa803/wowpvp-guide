@@ -9,7 +9,7 @@ order: 4
 
 # 武器战士
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：侏儒>至高岭>>其他
 
@@ -49,7 +49,7 @@ CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMzMDAAAghJMmZGLMzMDzYmZAAAAAMWMDslZGLbDsBGwMMhMz
 PVP：常驻[打磨利刃][毁灭]，对面有需要缴械的出[缴械]，有毁灭术\奥法触[弹反]，打贼X\法X\猎X可以出[狂战士咆哮]，拆对面顺劈爆发（湮灭\暗牧\元素）出[决斗]
 
 
-## （二）套装属性
+## 二、装备属性
 
 1. 全能>急速（1.2GCD，大概750=20%急速）>精通
 
@@ -79,7 +79,7 @@ PVP：常驻[打磨利刃][毁灭]，对面有需要缴械的出[缴械]，有�
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -142,6 +142,12 @@ b3.致死不要等，虽然压制\斩杀都会给致死增伤，但是不要等�
 b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优先级根据局势阵容来，不用按照伤害优先级来判断
 
 
+（4）爆发期-屠戮
+
+0帧起手：冲锋-断筋（可选）-撕裂（可选）-天神巨人-风车-致死-破裂投掷-平伤优先级
+
+### 宏
+
 ~~有英勇打英勇，没英勇致死\压制~~
 
 **（PVP不好用，被缴械控制会卡技能）**
@@ -156,10 +162,7 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 /cast [known:英勇打击]英勇打击;压制
 ```
 
-（4）爆发期-屠戮
-
-0帧起手：冲锋-断筋（可选）-撕裂（可选）-天神巨人-风车-致死-破裂投掷-平伤优先级
-
+## 四、CD技能解析
 
 2. 丝滑小连招
 
@@ -169,11 +172,7 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWE1ZTQyNTQ3Yjg0NzYxYTA1ZGUwYmZmNzc3ZTUxZmRfNmFjYWJhNDFmYTJjYzAxZTZjOGM0NDgwMGI5NmE3ZThfSUQ6NzYxMjE3NzU3MDQwNjEyNDc2M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-（2）快速风车-屠戮：巨人给打磨，风车送致死，直接巨人风车就能启动；面对盗贼\野德等先手队伍，以及喜欢死缠战士的术士，可以择机裸风车档控反击
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Yzk2OWY1NDE2ZDA1NTUyNGVhNWE0MjVlZWM4MmZmNWVfZTE2ZTIxYzhlNGNmZWU3ZWQ1MmQ5OGFkODljMmM1YzRfSUQ6NzYxMjE3NzU2NjcxMTMwMzEwOV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzAzODY5MmEwOGY5YTIyZWVkNDkxNjI0ZjY3MmI2OTBfNWE5YWY0ZTgxODgwNzgxZTE3MWMwYWMwOWM3Y2FkMWJfSUQ6NzYxMjE5MDY4MzcwOTExNTU3M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+## 五、位置追击与风筝
 
 （3）三角杀：勇士之矛集火目标，焦点冲锋\大跳治疗恐惧，勇士之矛二段超远距离贴身
 
@@ -190,5 +189,15 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 （4）铁胆火车侠：PVP天赋点巨龙冲锋，跑！
 
 [c851901e2ed8c3e816d1782859b203c5.mp4]
+
+## 六、专精对位技巧
+
+（2）快速风车-屠戮：巨人给打磨，风车送致死，直接巨人风车就能启动；面对盗贼\野德等先手队伍，以及喜欢死缠战士的术士，可以择机裸风车档控反击
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Yzk2OWY1NDE2ZDA1NTUyNGVhNWE0MjVlZWM4MmZmNWVfZTE2ZTIxYzhlNGNmZWU3ZWQ1MmQ5OGFkODljMmM1YzRfSUQ6NzYxMjE3NzU2NjcxMTMwMzEwOV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzAzODY5MmEwOGY5YTIyZWVkNDkxNjI0ZjY3MmI2OTBfNWE5YWY0ZTgxODgwNzgxZTE3MWMwYWMwOWM3Y2FkMWJfSUQ6NzYxMjE5MDY4MzcwOTExNTU3M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 七、致胜策略
 
 3. 对局思路

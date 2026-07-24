@@ -9,7 +9,7 @@ order: 36
 
 # 戒律牧师（虚空编织者·黑戒律）
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：亡灵
 
@@ -29,7 +29,7 @@ CAQAAAAAAAAAAAAAAAAAAAAAAADswDY2YMzYmZMbwMzYMzAAAAAAAAAAYmZWmBzMGLzYmxssYamYGmZA
 
 PVP天赋：
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速>全能
 
@@ -57,7 +57,7 @@ PVP天赋：
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -74,10 +74,6 @@ B.黑洞：黑牧的核心加血技能，黑洞由震爆触发，冲击增长（
 
 >吃控时，手动取消黑洞，可以获得黑洞爆炸的大加血
 
-```Plain Text
-/cancelaura 熵能裂隙
-```
-
 
 （1）稳血
 
@@ -89,25 +85,12 @@ a1.黑洞期：苦修>前3发冲击>盾>冲击>快疗
 
 a2.非黑洞期：盾>多目标痛>苦修>快疗>惩击
 
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 心灵震爆
-```
-
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 惩击
-```
 
 a3.黑戒律核心：设法读出震爆，或者，震爆后读出3发虚空冲击+苦修
 
 a4.对位法师、术士，挺怕苦修被断条，最好抱柱子移动苦修
 
 a5.吃控之后醒来，队友半血，对面远程捏了反制，建议先盾-苦修卡视角\夹断骗打断，继续震击进黑洞期
-
-```Plain Text
-/stopcasting
-```
 
 a6.苦修是打人还是加队友？
 
@@ -117,18 +100,9 @@ a6.苦修是打人还是加队友？
 
 >设两个键位，比如E是苦修，alt+E是目标的目标伤害苦修
 
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 苦修
-```
-
 a7.暗影愈合，简单理解对挨打目标使用就是双倍快疗，手里有暗影愈合可以大胆读条，断了暗系还有白系
 
 a8.吃控时，手动取消黑洞，可以获得黑洞爆炸的大加血
-
-```Plain Text
-/cancelaura 熵能裂隙
-```
 
 
 B.黑白双系法术：
@@ -163,6 +137,57 @@ C.开局示范
 ……
 
 
+2. 丝滑小连招
+### 宏
+
+```Plain Text
+/cancelaura 熵能裂隙
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 心灵震爆
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 惩击
+```
+
+```Plain Text
+/stopcasting
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 苦修
+```
+
+```Plain Text
+/cancelaura 熵能裂隙
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 终极苦修
+```
+
+```Plain Text
+/cancelaura 熵能裂隙
+```
+
+```Plain Text
+#showtooltip
+/cancelaura 救赎者之魂
+/cast 灭
+```
+
+```Plain Text
+#showtooltip
+/cancelaura 救赎者之魂
+/cast 渐影术
+```
+## 四、CD技能解析
 （2）急救与免控
 
 A.痛苦压制：被晕可用，第一个早用早CD，第二个配合交章使用
@@ -179,17 +204,8 @@ B.终极苦修：伤害+加血+免控一体，类似于神牧下地（戒律上�
 
 >>黑牧震爆被断，直接拉终极苦修打波大的
 
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 终极苦修
-```
-
 
 C.吃控时，手动取消黑洞，可以获得黑洞爆炸的大加血
-
-```Plain Text
-/cancelaura 熵能裂隙
-```
 
 
 D.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌方灭（省心）
@@ -197,18 +213,6 @@ D.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌
 >最常规就是灭读条羊\恐\妖\梦游\鱼叉冰冻，但越高分段，对方也会跟你博弈骗灭，或者直接连控
 
 >有些法师\猎人不爱注意细节，喜欢乱放冰冻\霜环，或者在神牧下地时放，取消下地灭惩罚他（拿羊递减）
-
-```Plain Text
-#showtooltip
-/cancelaura 救赎者之魂
-/cast 灭
-```
-
-```Plain Text
-#showtooltip
-/cancelaura 救赎者之魂
-/cast 渐影术
-```
 
 >进阶就是灭破胆\群恐\致盲\龙息\群缠日光\冰雨\盲光等等，需要读场面看对方位置动向
 
@@ -219,11 +223,14 @@ E.渐影术：没有GCD的强大免控，类似于隐遁，关键还解减速，
 F.信仰飞跃：拉冰墙、预判拉烟雾弹（比如敏锐凿DPS起手）、拉迪凯的拉人，拉有时候>=痛苦压制
 
 
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
+
 （3）控制与伤害
 
 略，黑牧加血就是打伤害，参考第一部分稳血
-
-
-2. 丝滑小连招
 
 3. 对局思路

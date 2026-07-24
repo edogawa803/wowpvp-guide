@@ -9,7 +9,7 @@ order: 10
 
 # 增强萨满
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：至高岭>>黑铁=兽人
 
@@ -47,7 +47,7 @@ PVP：挨打[天怒图腾]或者[根基图腾]换[钻地]，~~现在[天怒图�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGVlMmFiNWNhMWFhY2QxZGY0ZTRjYmJhNjRkYzU4YTJfZTVkZTNlY2IwYzJmYzg3NjcwMzI2ZDkxNzg5N2M3MTRfSUQ6NzYxNTE3MTc3MzUyMDY0NTA0OV8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
 
-## （二）套装属性
+## 二、装备属性
 
 1. 全能>急速
 
@@ -77,7 +77,7 @@ PVP：挨打[天怒图腾]或者[根基图腾]换[钻地]，~~现在[天怒图�
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -90,16 +90,6 @@ A.火打：核心伤害，涌动图腾之后特别大
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmJlYzI2NjFlMTMzZGUyNThjOTA3YWMyZmY4MWM0NzJfYWQ3NTE3Y2Y3MWNkMmQyZmFkZWQ0YmU2ODM0MjhjYWRfSUQ6NzYxMzk4MDYwODEwMDA3NjczN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
-B.裂地术：小爆发，联动涌动图腾，招火狼，加急速，给一个后续的点爆发
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDc1NjhmYjY4MGE4ZTQ4MGZiODAxMmVmNzU2NGE2MzhfZjEyZmQzYzRkMDgzZDc5NDU2ZDFiNDc0NWU5YWI4ZTZfSUQ6NzYxMzk3MzUzODE3NDYzNTE5N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-
-C.毁灭之风：大爆发，没有GCD
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDgyMTg4ZThjNjM3NjQyYWI5NjYwZTU5N2Q5MDgxZDFfMTFhOTIxYzVlNTk0N2U0ODY1ODY4NGY3MjY2MWUyMjdfSUQ6NzYxMzk3Mzc0MDUxMTE2OTczM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmQ1ZWRmOTBhYjljMDc5OTM4YjcxYTAwZGU2NDkzNGNfNDcwZTE5OTA4YWJhMDVlMGZkNzQ3OTVhODY0ODBhZmFfSUQ6NzYxMzk3OTc5NzkxNTkxMzE1Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 （1）平伤期-火打
 
@@ -112,11 +102,6 @@ C.毁灭之风：大爆发，没有GCD
 
 *火打自动转移涌动图腾宏
 
-```Plain Text
-#showtooltips
-/cast 熔岩猛击
-/cast 涌动图腾
-```
 
 
 A.刮痧阶段
@@ -151,11 +136,6 @@ b2.开爆发：涌动图腾-裂地术-毁灭之风（无GCD）嗜血
 
 b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风打-闪电箭-火打风打-闪电箭……
 
-```Plain Text
-#showtooltips
-/cast 嗜血
-/cast 毁灭之风
-```
 
 **核心逻辑，打出更多的10层闪电箭，延长灼热之手时间
 
@@ -177,11 +157,6 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 
 流电炽焰>裂地术>嗜血+升腾>风打*N>毁灭闪电
 
-```Plain Text
-#showtooltips
-/cast 嗜血
-/cast 升腾
-```
 
 *没有升腾，裂地嗜血卡CD用就行
 
@@ -198,6 +173,27 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 
 （3）投掷电能”秒晕“：远处电能，用图腾投掷诺回来，防止电能被拆或者对面开技能档电能
 
+
+### 宏
+
+```Plain Text
+#showtooltips
+/cast 熔岩猛击
+/cast 涌动图腾
+```
+
+```Plain Text
+#showtooltips
+/cast 嗜血
+/cast 毁灭之风
+```
+
+```Plain Text
+#showtooltips
+/cast 嗜血
+/cast 升腾
+```
+
 ```Plain Text
 #showtooltips
 /cast [@cursor] 图腾投掷
@@ -207,5 +203,28 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 #showtooltips
 /cast [@cursor] 电能图腾
 ```
+
+## 四、CD技能解析
+
+B.裂地术：小爆发，联动涌动图腾，招火狼，加急速，给一个后续的点爆发
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDc1NjhmYjY4MGE4ZTQ4MGZiODAxMmVmNzU2NGE2MzhfZjEyZmQzYzRkMDgzZDc5NDU2ZDFiNDc0NWU5YWI4ZTZfSUQ6NzYxMzk3MzUzODE3NDYzNTE5N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+
+C.毁灭之风：大爆发，没有GCD
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDgyMTg4ZThjNjM3NjQyYWI5NjYwZTU5N2Q5MDgxZDFfMTFhOTIxYzVlNTk0N2U0ODY1ODY4NGY3MjY2MWUyMjdfSUQ6NzYxMzk3Mzc0MDUxMTE2OTczM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmQ1ZWRmOTBhYjljMDc5OTM4YjcxYTAwZGU2NDkzNGNfNDcwZTE5OTA4YWJhMDVlMGZkNzQ3OTVhODY0ODBhZmFfSUQ6NzYxMzk3OTc5NzkxNTkxMzE1Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 五、位置追击与风筝
+
+*（待补充）*
+
+## 六、专精对位技巧
+
+*（待补充）*
+
+## 七、致胜策略
 
 3. 对局思路

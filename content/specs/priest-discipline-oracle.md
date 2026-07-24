@@ -9,7 +9,7 @@ order: 35
 
 # 戒律牧师（神谕者·白戒律）
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：亡灵
 
@@ -37,7 +37,7 @@ CAQAAAAAAAAAAAAAAAAAAAAAAADsMzwyMjZmZGMbzYmZGDzAAAAAAAAAAYmZWMMjxYZmZMssYamYAmZD
 
 PVP天赋：对面法刀\贼法\惩猎双控制，考虑心灵之光换心灵帷幕
 
-## （二）套装属性
+## 二、装备属性
 
 1. 全能>精通
 
@@ -65,7 +65,7 @@ PVP天赋：对面法刀\贼法\惩猎双控制，考虑心灵之光换心灵帷
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -99,9 +99,6 @@ a1.对位法师、术士，挺怕苦修被断条，最好抱柱子移动苦修
 
 a2.吃控之后醒来，队友半血，对面远程捏了反制，建议先盾-苦修卡视角\夹断骗打断-再第二发苦修\终极苦修拉满
 
-```Plain Text
-/stopcasting
-```
 
 a3.苦修是打人还是加队友？
 
@@ -110,11 +107,6 @@ a3.苦修是打人还是加队友？
 需要伤害/团血，打人
 
 >设两个键位，比如E是苦修，alt+E是目标的目标伤害苦修
-
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 苦修
-```
 
 a4.暗影愈合，简单理解对挨打目标使用就是双倍快疗，手里有暗影愈合可以大胆读条，断了暗系还有白系
 
@@ -148,6 +140,39 @@ C.开局示范
 
 ……
 
+2. 丝滑小连招
+### 宏
+
+```Plain Text
+/stopcasting
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 苦修
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 终极苦修
+```
+
+```Plain Text
+#showtooltip
+/cancelaura 救赎者之魂
+/cast 灭
+```
+
+```Plain Text
+#showtooltip
+/cancelaura 救赎者之魂
+/cast 渐影术
+```
+
+```Plain Text
+/cast [@player]天堂之羽
+```
+## 四、CD技能解析
 （2）急救与免控
 
 A.痛苦压制：被晕可用，第一个早用早CD，第二个配合交章使用
@@ -162,11 +187,6 @@ B.终极苦修：伤害+加血+免控一体，类似于神牧下地（戒律上�
 
 >>终极苦修通常打人用，攻防一体
 
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 终极苦修
-```
-
 C.福音：除了PVP天赋后，变成45秒小爆发，蚊子腿增疗同时，方便上三目标救赎
 
 >通常盘中保持三目标救赎用，跟急救不是特别沾边
@@ -180,17 +200,6 @@ D.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌
 
 >有些法师\猎人不爱注意细节，喜欢乱放冰冻\霜环，或者在神牧下地时放，取消下地灭惩罚他（拿羊递减）
 
-```Plain Text
-#showtooltip
-/cancelaura 救赎者之魂
-/cast 灭
-```
-
-```Plain Text
-#showtooltip
-/cancelaura 救赎者之魂
-/cast 渐影术
-```
 
 >进阶就是灭破胆\群恐\致盲\龙息\群缠日光\冰雨\盲光等等，需要读场面看对方位置动向
 
@@ -201,16 +210,17 @@ E.渐影术：没有GCD的强大免控，类似于隐遁，关键还解减速，
 F.信仰飞跃：拉冰墙、预判拉烟雾弹（比如敏锐凿DPS起手）、拉迪凯的拉人，拉有时候>=痛苦压制
 
 
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
+
 （3）控制与伤害
 
 A.天堂之羽给自己，毕竟愈合就能给队友加速（水平不够只给自己）
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDAxZjlkM2Q5ZGQ3MjBiNDkwMTZlODkyNDhhZDhlMTJfZjNlMzljZGEzMDFmMDhhZGM2NzhiYjZmOGQ1OTgyYWJfSUQ6NzYxMzY3OTIxNTM0MDA4MDMxM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-```Plain Text
-/cast [@player]天堂之羽
-```
-
 
 B.恐\心控，戒律牧没办法稳定恐，恐惧要靠走位
 
@@ -235,8 +245,5 @@ C.进攻驱散与大驱散：12版本的白牧CD比较充裕，进攻驱散应�
 
 
 D.伤害：多目标铺痛（苦修也传染痛），触发黑快疗；震爆-苦修*2，民工三连；什么都有就打惩击
-
-
-2. 丝滑小连招
 
 3. 对局思路

@@ -9,7 +9,7 @@ order: 33
 
 # 织雾武僧（鹤僧）
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：亡灵>=至高岭
 
@@ -21,8 +21,7 @@ order: 33
 C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZWYY2mJAAAAACwitZWmlZGAAYwAwMAALyYGA
 ```
 
-
-## （二）套装属性
+## 二、装备属性
 
 1. 急速>全能
 
@@ -50,10 +49,9 @@ C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZW
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 大部分内容参考三十二、龙僧，这里只补充鹤部分
-
 
 1. 技能优先级
 
@@ -65,38 +63,49 @@ C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZW
 
 用神鹤踢代替电和毛线，转！！
 
-```Plain Text
-#showtooltip 神鹤引项踢
-/use !神鹤引项踢
-```
-
-（2）急救与免控
-
-略
-
 （3）控制与伤害伤害
 
 高亮神鹤配合疾风一起打，疾风+神鹤\幻灭 1+1循环
-
 
 2. 丝滑小连招
 
 略
 
-（1）朱鹤伪钢条：使用[朱鹤下凡]后，奶僧施法在”视觉上“是钢条，迷惑敌方不敢断条，实际上可以断（考虑到对局信息差，敌方以为你出了雷茶钢条，而不敢断）
-
 （2）疾风五连踢：利用[晨风拂露][雷光凝聚][朱雀下凡][禅院教诲]打出踢-茶-踢-踢-踢-幻灭-踢的5连大伤害，如果是祥和天赋，还能再打茶-踢-踢-踢，多3个踢
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YjA5Y2NlOTcwZDJlMzllYjczMDM2MjY5NDAyN2RmYjhfYjZkM2I1ZWYxYTRlODEzMWYzOGQ5YWFkMTQzY2IzMDdfSUQ6NzYxMzI0NDU5NzAwNjk2MTg4OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+### 宏
+
+```Plain Text
+#showtooltip 神鹤引项踢
+/use !神鹤引项踢
+```
+
+## 四、CD技能解析
+
+（2）急救与免控
+
+略
+
+## 五、位置追击与风筝
+
+*（待补充）*
+
+## 六、专精对位技巧
+
+（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk0NDRiOWM4OWFhZjc2ZmI4NmEzOTFkODAzYWJmZThfMmM0MTQxODYyMThkMjg2NDgxNzI4MTZiMzhjMTU0YzFfSUQ6NzYxNjI4NDcyNzM2ODIyMzY4OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 七、致胜策略
+
+（1）朱鹤伪钢条：使用[朱鹤下凡]后，奶僧施法在”视觉上“是钢条，迷惑敌方不敢断条，实际上可以断（考虑到对局信息差，敌方以为你出了雷茶钢条，而不敢断）
 
 （3）金刚震强控：僧稳血能力强，可以定身接赤精之歌
 
 （4）先赤精之歌后点：20码左右距离，先对着敌方治疗读条赤精之歌，然后点治疗，让雾飘过去命中
 
 （5）队友是毁灭\暗牧，万不得已不要用点和赤精之歌，会清DOT！！
-
-（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk0NDRiOWM4OWFhZjc2ZmI4NmEzOTFkODAzYWJmZThfMmM0MTQxODYyMThkMjg2NDgxNzI4MTZiMzhjMTU0YzFfSUQ6NzYxNjI4NDcyNzM2ODIyMzY4OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 3. 对局思路

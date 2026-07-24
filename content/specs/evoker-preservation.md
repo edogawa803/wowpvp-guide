@@ -9,7 +9,7 @@ order: 30
 
 # 恩护唤魔师
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 天赋：精通防守流（适配战X）
 
@@ -42,7 +42,7 @@ PVP天赋：面对法师\牧师\奶德\奶僧，出[冲刷之焰]，需要免打
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Y2ExNThhNmFhZWIzNDRjMDc0MmI3ODRhYTE0M2JiOTZfMzc5ZWMxY2ZhMjE4YWQzNTUzNDY0ZjVkMTk1YzA2NTdfSUQ6NzYxNjE3OTMzODg4ODE1NDMxM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速=精通>全能
 
@@ -70,7 +70,7 @@ PVP天赋：面对法师\牧师\奶德\奶僧，出[冲刷之焰]，需要免打
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -201,15 +201,95 @@ E.起手示范：
 
 >看己方近战位置到中场，直接连续拥队友保持废灵遮罩
 
+2. 丝滑小连招
+
+（1）高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下红绿喷，自动1蓄力
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NjZlN2YzNTBiNzUzMGZlNDA0OWVjN2RhYTYyYWZhNjVfNWUzNGU5MDI2MDc3Yjc0YjQ2NjcyODkyNTIwMDAzZDFfSUQ6NzYwODIxNTUzMDA3MTE5ODk0MF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+
+（2）面对对方潜行开局，悬空-压迫怒吼-山崩，三连尝试抓潜行
+
+（3）指向目的地营救宏
+
+
+/cast [@cursor] 营救
+
+### 宏
+
+```Plain Text
+/cancelaura 静滞
+```
+
+```Plain Text
+#showtooltips
+/castsequence reset=1.5 时间膨胀, 0
+```
+
+```Plain Text
+#showtooltips
+/castsequence reset=1.5 黑曜鳞片, 0
+```
+
+```Plain Text
+#showtooltips
+/cast !翡翠交融
+```
+
+```Plain Text
+/stopcasting
+/cancelaura 翡翠交融
+/cancelaura 时间停止
+```
+
+```Plain Text
+/cancelaura 时间停止
+/cast [@player] 时间停止
+```
+
+```Plain Text
+#showtooltips
+/cancelaura 时间停止
+/stopcasting
+/cast [@cursor] 深呼吸
+```
+
+```Plain Text
+#showtooltips
+/stopcasting
+/cast [@cursor] 山崩
+```
+
+```Plain Text
+#showtooltip
+/cancelaura 时间停止
+/stopcasting
+/cast [@cursor]营救
+```
+
+```Plain Text
+/stopcasting
+/cancelaura 翡翠交融
+/cancelaura 时间停止
+```
+
+```Plain Text
+#showtooltips
+/cast [@targettarget,harm][] 时序烈焰
+```
+
+```Plain Text
+#showtooltip
+/cast [@cursor] 营救
+```
+
+## 四、CD技能解析
+
 （2）急救与免控
 
 A.   静滞连招（非开门前）：静滞-青翠之拥-回响-梦境吐息
 
 *自己被控时，取消精滞=释放精滞
 
-```Plain Text
-/cancelaura 静滞
-```
 
 *开门前存静滞
 
@@ -255,36 +335,19 @@ C.时间膨胀：当削弱版牺牲用，用在对方大伤害\自己吃控之�
 
 >膨胀避免误触宏，1.5秒内只能按一次，如果觉得1.5太短，自己改数字
 
-```Plain Text
-#showtooltips
-/castsequence reset=1.5 时间膨胀, 0
-```
 
 >盾墙避免误触宏，1.5秒内只能按一次，如果觉得1.5太短，自己改数字
 
-```Plain Text
-#showtooltips
-/castsequence reset=1.5 黑曜鳞片, 0
-```
 
 D.翡翠交融：PVP天赋，强大的保人技能，被控制且急救时使用
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=N2U1ZTUyYjYzMzQ4YzQ3Y2FiYTk4ZWZhZWNhOTJkM2VfYmVhMDlmMTI4N2UwNjM2MmM5NTE3OWY5MmFiYzk5ODNfSUQ6NzYxMzI4NzMzNDY1MTYyODQ5Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-```Plain Text
-#showtooltips
-/cast !翡翠交融
-```
 
 *交融无法穿透烟雾弹，用回溯应对烟雾弹
 
 >取消翡翠宏（也当作梦游打断宏），我放在鼠标侧键
 
-```Plain Text
-/stopcasting
-/cancelaura 翡翠交融
-/cancelaura 时间停止
-```
 
 *被旋风、钻石冰冻、大禁锢，无法用[翡翠交融]
 
@@ -292,25 +355,10 @@ E.回溯：交章+回溯搭配用最好，最后的底牌，可以穿烟雾弹
 
 F.PVP天赋出时间停止，当作一次灭使用
 
-```Plain Text
-/cancelaura 时间停止
-/cast [@player] 时间停止
-```
 
 G.深呼吸可以免控，当作一次灭使用
 
-```Plain Text
-#showtooltips
-/cancelaura 时间停止
-/stopcasting
-/cast [@cursor] 深呼吸
-```
 
-```Plain Text
-#showtooltips
-/stopcasting
-/cast [@cursor] 山崩
-```
 
 H.青翠之拥小BKB，奶龙上限技能，用来预判躲各种控制
 
@@ -318,13 +366,17 @@ H.青翠之拥小BKB，奶龙上限技能，用来预判躲各种控制
 
 J.鼠标指向抱人宏
 
-```Plain Text
-#showtooltip
-/cancelaura 时间停止
-/stopcasting
-/cast [@cursor]营救
-```
 
+
+## 五、位置追击与风筝
+
+*（待补充）*
+
+## 六、专精对位技巧
+
+*（待补充）*
+
+## 七、致胜策略
 
 （3）控制与伤害
 
@@ -340,11 +392,6 @@ A.梦游：
 
 >骗打断宏
 
-```Plain Text
-/stopcasting
-/cancelaura 翡翠交融
-/cancelaura 时间停止
-```
 
 
 B.五色读条（龙的图标是什么颜色，就是对应的系，红黄蓝绿黑）：
@@ -365,28 +412,7 @@ B.五色读条（龙的图标是什么颜色，就是对应的系，红黄蓝绿
 
 >梦游用来骗打断拿预判最合适
 
-```Plain Text
-#showtooltips
-/cast [@targettarget,harm][] 时序烈焰
-```
 
-
-2. 丝滑小连招
-
-（1）高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下红绿喷，自动1蓄力
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NjZlN2YzNTBiNzUzMGZlNDA0OWVjN2RhYTYyYWZhNjVfNWUzNGU5MDI2MDc3Yjc0YjQ2NjcyODkyNTIwMDAzZDFfSUQ6NzYwODIxNTUzMDA3MTE5ODk0MF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
-
-（2）面对对方潜行开局，悬空-压迫怒吼-山崩，三连尝试抓潜行
-
-（3）指向目的地营救宏
-
-```Plain Text
-#showtooltip
-/cast [@cursor] 营救
-```
-
-/cast [@cursor] 营救
 
 3. 对局思路
 

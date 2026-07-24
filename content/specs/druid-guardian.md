@@ -11,7 +11,7 @@ order: 37
 
 ## 3月14日大砍，退出PVP
 
-## （一）种族天赋
+## 一、种族天赋
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTdiNTNlOTQ1NGI4YWRlZjVhOTIyZDJhZWRhNGUxYmRfNzYzMDQ0MWI4NjAyNTBlMzI2NzBhYzgyMjI5NmVkZmRfSUQ6NzYwODA2MDE1MzMwMDAyODM0OF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
@@ -19,7 +19,7 @@ order: 37
 CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYMjZWmZZMjxyAzmBaammxsZmZmZbMDDAAAAAYmZbGAAAAqZ2mlZmZAAsgZGgFzgBYYAwMbwA
 ```
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速>全能
 
@@ -47,7 +47,7 @@ CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYMjZWmZZMjxyAzmBaammxsZmZmZbMDDAAAAAYm
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 

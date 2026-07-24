@@ -9,7 +9,7 @@ order: 11
 
 # 湮灭唤魔师
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 天赋-鳞长
 
@@ -25,7 +25,7 @@ CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMzMzgZYGmZMzMGDTjZmpZmxyMMzMzYmZGwMzYwMLjZg
 
 PVP天赋：面对双菜刀，法师\术士长打断，可以出盾墙免打断
 
-## （二）套装属性
+## 二、装备属性
 
 1. 急速（25%)>全能
 
@@ -53,7 +53,7 @@ PVP天赋：面对双菜刀，法师\术士长打断，可以出盾墙免打断
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -70,17 +70,6 @@ A.精华迸发：湮灭的豆，更多豆=更多裂解
 耗豆：裂解及群体裂解（鳞长），现在群体裂解不用切目标了，群体裂解可以攒2层
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTMxMGM4N2RhNTk5MjE3NTQwOWE5NWZjMTI3MjEzOWFfZTIyYTliNjNkMmY4MzNmZDBlMTFmNjJiOWZiYmE3Y2JfSUQ6NzYxMzk4OTIyMzQ3Mjk1ODQwN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-
-B.深呼吸：湮灭的爆发，攻防一体
-
->深呼吸可以拐弯，晕3个不是问题，现在18秒内可以再用一次
-
->0秒深呼吸晕3秒-19秒晕递减结束，没办法深呼吸晕两波3秒
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTYxMmQ4MmJjZjVkMzIzYzU1OGVmMjhmZWQwMGZjMjFfNTZiNDU3YzU1MTczZGNmZWE0ODhmMmY5Yzc2YTFmNzVfSUQ6NzYxMzk5NDgzNTc5NTU5NDE2OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmNjZjI2MzE2MTI3ZDE3YzZjYWRjMWM5NTFhNGNkY2FfMzczN2Q5ZDZmNzRmYmVjMWVhY2ExMDI4YzlkMzNmMTBfSUQ6NzYxMzk5NTk2NTA4NDQzNzcyM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
 （1）平伤期
@@ -104,11 +93,6 @@ C.双喷CD结束：蓝喷（一段）-红喷（一段）-裂解*2
 
 D.攒豆技能优先级：大蓝打>瞬发红打>蓝打>读条红打
 
-```Plain Text
-#showtooltips
-/cast 扭转天平
-/cast 永恒之涌
-```
 
 E.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下红蓝喷，自动1蓄力
 
@@ -156,13 +140,25 @@ E.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 >高手可能会断群体裂解，反手梦游，继续裂解
 
 
-（2）七段飞雷神
+### 宏
 
-悬空2次，深呼吸能重置/深呼吸2次/青翠之拥/营救
+```Plain Text
+#showtooltips
+/cast 扭转天平
+/cast 永恒之涌
+```
 
-0帧七段飞雷神：悬空-青翠之拥-深呼吸-悬空-深呼吸-悬空-营救
+## 四、CD技能解析
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGU5NjE2ZTZiOTViOGRiZjVhYTIzNzg2ODE0Y2VkMzRfMjQ2NTM0YjUzZTZmOGE5Y2Y1MTFhNzFlYjEwYWM0MTFfSUQ6NzYxMzk5OTg1NDMxNDAzMjA3MF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+B.深呼吸：湮灭的爆发，攻防一体
+
+>深呼吸可以拐弯，晕3个不是问题，现在18秒内可以再用一次
+
+>0秒深呼吸晕3秒-19秒晕递减结束，没办法深呼吸晕两波3秒
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTYxMmQ4MmJjZjVkMzIzYzU1OGVmMjhmZWQwMGZjMjFfNTZiNDU3YzU1MTczZGNmZWE0ODhmMmY5Yzc2YTFmNzVfSUQ6NzYxMzk5NDgzNTc5NTU5NDE2OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmNjZjI2MzE2MTI3ZDE3YzZjYWRjMWM5NTFhNGNkY2FfMzczN2Q5ZDZmNzRmYmVjMWVhY2ExMDI4YzlkMzNmMTBfSUQ6NzYxMzk5NTk2NTA4NDQzNzcyM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
 （3）一些免控\辅助小巧思
@@ -178,9 +174,26 @@ E.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 >怒吼破潜行
 
 
+## 五、位置追击与风筝
+
+（2）七段飞雷神
+
+悬空2次，深呼吸能重置/深呼吸2次/青翠之拥/营救
+
+0帧七段飞雷神：悬空-青翠之拥-深呼吸-悬空-深呼吸-悬空-营救
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGU5NjE2ZTZiOTViOGRiZjVhYTIzNzg2ODE0Y2VkMzRfMjQ2NTM0YjUzZTZmOGE5Y2Y1MTFhNzFlYjEwYWM0MTFfSUQ6NzYxMzk5OTg1NDMxNDAzMjA3MF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+
+
 （4）后撤步深呼吸，晕身后人
 
 [mmexport1773851729014.mp4]
 
+
+## 六、专精对位技巧
+
+*（待补充）*
+
+## 七、致胜策略
 
 3. 对局思路

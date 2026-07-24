@@ -12,9 +12,9 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 
 1. **启动**：`npm run dev`（dev 脚本是 `scripts/dev-server.mjs` 包装器，负责把 `--host` 翻译成 Next 的 `--hostname`，**不要改回 `next dev`**，否则 Kimi 预览会挂）。双击 `start-dev.bat` 也行。
 2. **Node 环境**：系统 PATH 已配置；若失效，PATH 加 `C:\Users\28293\AppData\Local\Programs\kimi-desktop\resources\resources\runtime`，npm 用 `npm.cmd`，装包用 `--registry=https://registry.npmmirror.com`。
-3. **内容即文件**：攻略在 `content/specs/*.md`（39 篇）和 `content/guides/*.md`（4 篇），改内容不需要动代码。管理员也可在 `/admin` 网页后台编辑（密码在 `data/admin-config.json` 的 adminPassword，默认 `wowpvp-admin`）。
-4. **职业元数据**：`content/meta/classes.json`（13 职业 39 专精，slug 全局唯一，如 `death-knight-unholy`）。新增专精 = 加 md + 在这里登记。
-5. **聚合数据**：`data/aggregation/{patch-notes,nga-threads,bilibili-videos}.json`，由 `npm run aggregate` 抓取（exwind 蓝帖 / NGA 刀锋山 / B 站 UP 主），specIds 用 slug。判定参数在 `data/admin-config.json`（ngaCutoffDate 等，后台可改）。
+3. **内容即文件**：攻略在 `content/specs/*.md`（39 篇，七章标准结构：一、种族天赋 二、装备属性 三、输出循环 四、CD技能解析 五、位置追击与风筝 六、专精对位技巧 七、致胜策略；空章节标 *（待补充）*）和 `content/guides/*.md`（5 篇，含插件指南 addons-guide），改内容不需要动代码。管理员也可在 `/admin` 网页后台编辑（密码在 `data/admin-config.json` 的 adminPassword，默认 `wowpvp-admin`）。
+4. **职业元数据与图标**：`content/meta/classes.json`（13 职业 39 专精，slug 全局唯一）。官方图标已下载到 `public/icons/`（classicon_<class>.jpg + spec_<slug>.jpg），映射在 `components/icons-manifest.ts`，重跑 `scripts/download-icons.mjs` 可补齐/刷新（幂等）。新增专精 = 加 md + classes.json 登记 + 补图标。
+5. **聚合数据**：`data/aggregation/{patch-notes,nga-threads,bilibili-videos}.json`，由 `npm run aggregate` 抓取（exwind 蓝帖 / NGA 刀锋山 / B 站 UP 主），specIds 用 slug。判定参数在 `data/admin-config.json`（ngaCutoffDate 等，后台可改）。`data/skills-table.json` 是全专精关键技能一览表数据（39 专精，/skills-table 页渲染），**当前为 AI 占位数据，待管理员用腾讯文档「PVP一表通」校准替换**（整文件覆盖即可，结构见文件内条目）。
 6. **统一入口**：Markdown 渲染走 `lib/markdown.ts`（已消毒，只放行 player.bilibili.com 的 iframe）；内容读取走 `lib/content.ts`；后台读写走 `lib/admin.ts`。**不要在新页面里另写解析逻辑**。
 7. **设计系统**：`app/globals.css`，暗色暖调（bg-base-900、border-base-700、accent-400 琥珀、13 个职业色工具类、.prose-wow 排版）。**禁止蓝紫渐变**。
 8. **已知坑**：

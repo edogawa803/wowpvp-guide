@@ -9,7 +9,7 @@ order: 34
 
 # 神圣牧师
 
-## （一）种族天赋
+## 一、种族天赋
 
 1. 种族：亡灵
 
@@ -37,7 +37,7 @@ PVP天赋：常驻[救赎者之魂]和[相位变换]，面对毁灭\痛苦\暗�
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGQ2ZmU4NzNjNTZiMTYzOWE5ZWMxZjQxYzI4M2I4ZDhfZGQyNWI3ZDQ2ZDU1YWI4ZWQ5NDJlOWZmYWVlNDIxZDdfSUQ6NzYxNjIzOTA2MjY4NDYxNzY3M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
-## （二）套装属性
+## 二、装备属性
 
 1. 精通>全能
 
@@ -65,7 +65,7 @@ PVP天赋：常驻[救赎者之魂]和[相位变换]，面对毁灭\痛苦\暗�
 
 武器：附魔武器 - 朗多雷之锐
 
-## （三）玩法策略
+## 三、输出循环
 
 1. 技能优先级
 
@@ -116,23 +116,19 @@ F.神牧打伤害（神谕）
 
 >……以此类推
 
-（2）急救与免控
+2. 丝滑小连招
 
-A.下地唱歌：唱歌能吃到能量灌注全部增益（能量灌注最后一秒唱歌，也是快速唱歌），下地唱歌是不吃控制的，通常应对起手的大爆发轮次，非常强大，守备神牧在下地结束前2秒读光晕（如果没有下地就在柱子后面读）
+（1）钢条静：点出神圣之地、至静化身后，真言术静送5秒站定钢条（待录屏）
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjU4NmUxMzg4NjgwZDVlNjZlZjhhODFjNWE0NzkwZWFfZWVmYmFkMDkwNzVmYWM0NDFlNTdlYmQyMTQxZGM5NDJfSUQ6NzYxNjI0NTA4NzQ1ODI5ODgyMl8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+
+### 宏
 
 ```Plain Text
 #showtooltip
 /castsequence reset=15 救赎之魂(PvP天赋),神圣赞美诗
 /cqs
 ```
-
-B.徽章（可选）+守护之魂+静：常用急救连招，守护之魂CD短（1分钟），不要省不要怕浪费，活下来再说
-
-C.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌方灭（省心）
-
->最常规就是灭读条羊\恐\妖\梦游\鱼叉冰冻，但越高分段，对方也会跟你博弈骗灭，或者直接连控
-
->有些法师\猎人不爱注意细节，喜欢乱放冰冻\霜环，或者在神牧下地时放，取消下地灭惩罚他（拿羊递减）
 
 ```Plain Text
 #showtooltip  
@@ -148,6 +144,23 @@ C.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌
 /cast 渐隐术
 ```
 
+```Plain Text
+/cast [@player]天堂之羽
+```
+## 四、CD技能解析
+（2）急救与免控
+
+A.下地唱歌：唱歌能吃到能量灌注全部增益（能量灌注最后一秒唱歌，也是快速唱歌），下地唱歌是不吃控制的，通常应对起手的大爆发轮次，非常强大，守备神牧在下地结束前2秒读光晕（如果没有下地就在柱子后面读）
+
+
+B.徽章（可选）+守护之魂+静：常用急救连招，守护之魂CD短（1分钟），不要省不要怕浪费，活下来再说
+
+C.灭：经典免控技能，推荐打开自动瞄准，自动对正面最近敌方灭（省心）
+
+>最常规就是灭读条羊\恐\妖\梦游\鱼叉冰冻，但越高分段，对方也会跟你博弈骗灭，或者直接连控
+
+>有些法师\猎人不爱注意细节，喜欢乱放冰冻\霜环，或者在神牧下地时放，取消下地灭惩罚他（拿羊递减）
+
 >进阶就是灭破胆\群恐\致盲\龙息\群缠日光\冰雨\盲光等等，需要读场面看对方位置动向
 
 
@@ -157,15 +170,17 @@ D.渐影术：没有GCD的强大免控，类似于隐遁，关键还解减速，
 E.信仰飞跃：拉冰墙、预判拉烟雾弹（比如敏锐凿DPS起手）、拉迪凯的拉人，拉有时候>=一个守护之魂
 
 
+## 五、位置追击与风筝
+*（待补充）*
+## 六、专精对位技巧
+*（待补充）*
+## 七、致胜策略
+
 （3）控制与伤害
 
 A.天堂之羽给自己，毕竟愈合就能给队友加速（水平不够只给自己）
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGEwNTljYmMyN2FmNDgxMmNhYjM5MGZkNWZjMGFjOThfN2JmYmQ2NzljZWY3OGY4NDM0M2IyOGY4NjdlMzA0MmNfSUQ6NzYxMzY0MDY2NDc1NjQ4OTE4NF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-```Plain Text
-/cast [@player]天堂之羽
-```
 
 
 B.罚接恐\心控，神牧强大瞬发控制，如果对面是奶僧，常驻羊罚
@@ -191,13 +206,5 @@ C.进攻驱散与大驱散：12版本的神牧GCD比较充裕，进攻驱散应�
 
 
 D.伤害：经典罚火火，神谕伤害高很多，罚火火开了化身刷新罚，继续罚火火
-
-
-2. 丝滑小连招
-
-（1）钢条静：点出神圣之地、至静化身后，真言术静送5秒站定钢条（待录屏）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjU4NmUxMzg4NjgwZDVlNjZlZjhhODFjNWE0NzkwZWFfZWVmYmFkMDkwNzVmYWM0NDFlNTdlYmQyMTQxZGM5NDJfSUQ6NzYxNjI0NTA4NzQ1ODI5ODgyMl8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
-
 
 3. 对局思路
