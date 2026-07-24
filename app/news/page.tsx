@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -164,6 +165,20 @@ export default function NewsPage() {
             </span>
           </span>
         </div>
+        <Link
+          href="/changes"
+          className="group flex items-center justify-between rounded-lg border border-accent-600/40 bg-accent-600/10 px-4 py-3 transition-colors hover:border-accent-500 hover:bg-accent-600/20"
+        >
+          <span className="text-sm text-base-100">
+            <span className="mr-2 inline-block rounded bg-accent-600/30 px-1.5 py-0.5 text-xs text-accent-300">
+              PTR
+            </span>
+            PVP 近期改动（12.1 PTR 前瞻）—— 通用改动与各专精调整时间线
+          </span>
+          <span className="text-accent-400 transition-transform group-hover:translate-x-1">
+            →
+          </span>
+        </Link>
       </header>
 
       {/* 分区一：职业版本改动 */}

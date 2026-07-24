@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { SkillType, SpecSkillGroup } from "./page";
+import type { SkillCategory, SpecSkillGroup } from "./page";
 
 interface ClassInfo {
   id: string;
@@ -15,26 +15,27 @@ interface Props {
   groups: SpecSkillGroup[];
 }
 
-/** 技能类型徽章配色（暗色暖调，低饱和，不使用蓝紫渐变） */
-const TYPE_BADGE: Record<SkillType, string> = {
-  爆发: "border-accent-500/40 bg-accent-500/10 text-accent-400",
-  控制: "border-rose-400/40 bg-rose-400/10 text-rose-300",
-  减伤: "border-emerald-400/40 bg-emerald-400/10 text-emerald-300",
-  驱散: "border-teal-400/40 bg-teal-400/10 text-teal-300",
-  打断: "border-red-400/40 bg-red-400/10 text-red-300",
-  位移: "border-sky-400/40 bg-sky-400/10 text-sky-300",
-  其他: "border-base-600 bg-base-800 text-base-300",
-};
+/** 由数据推导类别列（保持首个专精的类别顺序，并合并 hint） */
+function deriveCategories(groups: SpecSkillGroup[]): SkillCategory[] {
+  const result: SkillCategory[] = [];
+  const seen = new Map<string, SkillCategory>();
+  for (const g of groups) {
+    for (const cat of g.categories) {
+      const existing = seen.get(cat.name);
+      if (!existing) {
+        const entry = { name: cat.name, hint: cat.hint, skills: [] };
+        seen.set(cat.name, entry);
+        result.push(entry);
+      } else if (!existing.hint && cat.hint) {
+        existing.hint = cat.hint;
+      }
+    }
+  }
+  return result;
+}
 
-function TypeBadge({ type }: { type: SkillType }) {
-  const cls = TYPE_BADGE[type] ?? TYPE_BADGE["其他"];
-  return (
-    <span
-      className={`inline-block rounded-full border px-2 py-0.5 text-xs whitespace-nowrap ${cls}`}
-    >
-      {type}
-    </span>
-  );
+function skillsOf(spec: SpecSkillGroup, catName: string) {
+  return spec.categories.find((c) => c.name === catName)?.skills ?? [];
 }
 
 export default function SkillsTableClient({ classes, groups }: Props) {
@@ -44,6 +45,8 @@ export default function SkillsTableClient({ classes, groups }: Props) {
     () => new Map(classes.map((c) => [c.id, c.color])),
     [classes]
   );
+
+  const categories = useMemo(() => deriveCategories(groups), [groups]);
 
   const visibleGroups = useMemo(
     () =>
@@ -104,7 +107,7 @@ export default function SkillsTableClient({ classes, groups }: Props) {
         </div>
       </div>
 
-      {/* 按职业分组的技能表 */}
+      {/* 按职业分组的矩阵表：行=专精，列=技能类别 */}
       {byClass.map(({ cls, specs }) => (
         <section key={cls.id} className="space-y-4">
           <h2
@@ -121,62 +124,72 @@ export default function SkillsTableClient({ classes, groups }: Props) {
             </span>
           </h2>
 
-          <div className="space-y-4">
-            {specs.map((spec) => (
-              <div
-                key={spec.specSlug}
-                className="overflow-hidden rounded-lg border border-base-700 bg-base-900"
-              >
-                {/* 专精表头 */}
-                <div className="flex items-center justify-between border-b border-base-700 bg-base-800/60 px-4 py-2.5">
-                  <Link
-                    href={`/specs/${spec.specSlug}`}
-                    className="text-sm font-semibold transition-colors hover:text-accent-400"
-                    style={{ color: colorMap.get(spec.classId) }}
-                  >
-                    {spec.specName}
-                  </Link>
-                  <span className="text-xs text-base-400">
-                    {spec.skills.length} 个关键技能
-                  </span>
-                </div>
-
-                {/* 技能表 */}
-                <div className="overflow-x-auto">
-                  <table className="w-full min-w-[560px] text-sm">
-                    <thead>
-                      <tr className="border-b border-base-700 text-left text-xs text-base-400">
-                        <th className="px-4 py-2 font-medium">技能</th>
-                        <th className="px-4 py-2 font-medium">类型</th>
-                        <th className="px-4 py-2 font-medium">冷却</th>
-                        <th className="px-4 py-2 font-medium">备注</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {spec.skills.map((skill, i) => (
-                        <tr
-                          key={`${spec.specSlug}-${skill.name}-${i}`}
-                          className="border-b border-base-800 last:border-0 hover:bg-base-800/40"
+          <div className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[1200px] table-fixed text-sm">
+                <thead>
+                  <tr className="border-b border-base-700 bg-base-800/60 text-left text-xs text-base-400">
+                    <th className="w-32 px-4 py-2.5 font-medium">专精</th>
+                    {categories.map((cat) => (
+                      <th
+                        key={cat.name}
+                        className="px-3 py-2.5 font-medium whitespace-nowrap"
+                        title={cat.hint || undefined}
+                      >
+                        {cat.name}
+                        {cat.hint && (
+                          <span className="ml-1 cursor-help text-base-600">
+                            ⓘ
+                          </span>
+                        )}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {specs.map((spec) => (
+                    <tr
+                      key={spec.specSlug}
+                      className="border-b border-base-800 align-top last:border-0 hover:bg-base-800/30"
+                    >
+                      <th className="px-4 py-3 text-left font-semibold whitespace-nowrap">
+                        <Link
+                          href={`/specs/${spec.specSlug}`}
+                          className="transition-colors hover:text-accent-400"
+                          style={{ color: colorMap.get(spec.classId) }}
                         >
-                          <td className="px-4 py-2.5 font-medium whitespace-nowrap text-base-100">
-                            {skill.name}
+                          {spec.specName}
+                        </Link>
+                      </th>
+                      {categories.map((cat) => {
+                        const skills = skillsOf(spec, cat.name);
+                        return (
+                          <td
+                            key={cat.name}
+                            className="px-3 py-3 text-xs leading-relaxed"
+                          >
+                            {skills.length === 0 ? (
+                              <span className="text-base-600">—</span>
+                            ) : (
+                              <ul className="space-y-1">
+                                {skills.map((skill, i) => (
+                                  <li
+                                    key={`${spec.specSlug}-${cat.name}-${i}`}
+                                    className="text-base-300"
+                                  >
+                                    {skill.text}
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
                           </td>
-                          <td className="px-4 py-2.5">
-                            <TypeBadge type={skill.type} />
-                          </td>
-                          <td className="px-4 py-2.5 whitespace-nowrap text-base-300">
-                            {skill.cd}
-                          </td>
-                          <td className="px-4 py-2.5 text-xs leading-relaxed text-base-400">
-                            {skill.note}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            ))}
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
       ))}

@@ -6,6 +6,7 @@ const navItems = [
   { href: "/classes", label: "职业攻略" },
   { href: "/guides/addons-guide", label: "插件指南" },
   { href: "/skills-table", label: "技能一览" },
+  { href: "/changes", label: "近期改动" },
   { href: "/news", label: "资讯聚合" },
   { href: "/guides/pvp-gearing", label: "装备指南" },
   { href: "/admin", label: "管理" },

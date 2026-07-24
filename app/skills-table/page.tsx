@@ -7,33 +7,29 @@ import SkillsTableClient from "./SkillsTableClient";
 export const metadata: Metadata = {
   title: "技能一览",
   description:
-    "魔兽世界 PVP 全 39 专精关键技能一览：爆发、控制、减伤、驱散、打断与位移技能的冷却与用途速查。",
+    "魔兽世界 PVP 全专精关键技能一览：位移、打断、控制、免控解控、爆发、减伤、致死驱散与 S2 四件套效果速查。",
 };
 
 /* ================= 数据契约（与 data/skills-table.json 对应） ================= */
 
-export type SkillType =
-  | "爆发"
-  | "控制"
-  | "减伤"
-  | "驱散"
-  | "打断"
-  | "位移"
-  | "其他";
+export interface SkillLine {
+  /** 单元格内按行拆出的原文（保留「（2次/25）」等原始注记） */
+  text: string;
+}
 
-export interface SkillEntry {
+export interface SkillCategory {
+  /** 类别主名：位移 / 打断 / 控制 / 免控解控 / 爆发 / 减伤 / 致死驱散类 / S2四件套 */
   name: string;
-  type: SkillType;
-  cd: string;
-  note: string;
+  /** 列头说明文字（颜色图例等），用于 title 提示 */
+  hint: string;
+  skills: SkillLine[];
 }
 
 export interface SpecSkillGroup {
   specSlug: string;
   classId: string;
   specName: string;
-  updated?: string;
-  skills: SkillEntry[];
+  categories: SkillCategory[];
 }
 
 function readSkillsTable(): SpecSkillGroup[] {
@@ -54,7 +50,6 @@ export default function SkillsTablePage() {
     color: c.color,
   }));
   const groups = readSkillsTable();
-  const updated = groups.find((g) => g.updated)?.updated ?? "未知";
 
   return (
     <div className="space-y-8">
@@ -64,14 +59,16 @@ export default function SkillsTablePage() {
           全专精关键技能<span className="text-accent-400">一览</span>
         </h1>
         <p className="text-sm text-base-400">
-          39 个专精的爆发、控制、减伤、驱散、打断与位移技能速查，按职业分组。
+          各专精的位移、打断、控制、免控解控、爆发、减伤、致死驱散与 S2
+          四件套效果速查，按职业分组。列头悬停可查看颜色图例说明。
         </p>
         <div className="rounded-lg border border-accent-500/30 bg-accent-500/5 px-4 py-3 text-xs leading-relaxed text-base-300">
-          <span className="font-semibold text-accent-400">数据持续校准中</span>
+          <span className="font-semibold text-accent-400">数据来源</span>
           <span className="mx-2 text-base-600">|</span>
-          当前更新：<span className="text-accent-400">{updated}</span>
+          腾讯文档《至暗之夜12.1S2赛季 PVP一表通》关键技能一览表，更新于{" "}
+          <span className="text-accent-400">2026-07-24</span>
           <span className="mx-2 text-base-600">|</span>
-          来源：人工占位整理，部分数值可能随版本热修变化，管理员将依据腾讯文档源表持续校准替换。
+          括号内为（效果/冷却秒数）等源表原始注记，部分数值可能随版本热修变化。
         </div>
       </header>
 
