@@ -55,9 +55,7 @@ PVP：确定不挨打，钻地可以换成[闪电磁索]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -72,6 +70,10 @@ B.先祖召唤（先祖天赋）：风暴+1、迅捷+1，其他随机
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGZlZjM1YWM3NTZhMzU4MmEzZmY5OGNhZTEwOWEwNDZfMThjZmYxZDYzNWM0ODcwMDgzYzQwNjYyZjYzNjE0NGNfSUQ6NzYxMzk1NjkzNDY3MDA2MDc3MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -111,18 +113,18 @@ A.0帧起手大爆发：土元素-风暴守护者-升腾-嗜血-自然迅捷火�
 /cast 粉碎
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 *（待补充）*
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 *（待补充）*
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

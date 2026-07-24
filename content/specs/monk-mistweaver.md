@@ -128,9 +128,7 @@ PVP天赋：常驻[静心法球][静心织魂]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -151,6 +149,10 @@ D.疾风踢：数值美丽3号，中场控球大师，全攻全守
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Njg0OGQ1MzcxZTY1YjNkMTM5NWM2NjFhYzBiYzg3MzNfYTdmZDYzMzI1M2NjZTQ3NjkyYWE5OWQ0MWZmZGQzNjNfSUQ6NzYxMzQzNjMyODEzNDU0NDMyOF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Njc2Nzk1ODNhNDBmYTUxZGQ3YmE1MmVkZDNjZjg5ODlfZWMxOTk1MjJhMDA3ZjM2ZWY5MTgyYzgyMDIyNTFkZmRfSUQ6NzYxMzQzNjU2MjczMDE3NTY3N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）稳血
 
@@ -242,7 +244,7 @@ A.秒断电线，上10%易伤
 /cast [@targettarget,harm][] 碎玉闪电
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 （2）急救与免控
 
@@ -276,7 +278,7 @@ G.魂体双分来躲晕接控制\转火，很强大
 
 >天神还可以打伤害，天神-疾风踢-雷光-疾风踢*3
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （7）左侧底层天赋：二段跳-水上行走几秒
 
@@ -284,7 +286,7 @@ G.魂体双分来躲晕接控制\转火，很强大
 
 [7d2f36fa26bdf10d02b87d86cc86b887.mp4]
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 （6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
 
@@ -294,7 +296,7 @@ G.魂体双分来躲晕接控制\转火，很强大
 
 （12）面对开场会起自己的贼鸟\贼法组合，开场先雷茶疾风踢，拿全能BUFF保命
 
-## 七、致胜策略
+## 八、致胜策略
 
 在3月14日调整后，奶僧衍生出各种流派，各种玩法，令人~~头晕目眩~~
 

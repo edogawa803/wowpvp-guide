@@ -86,9 +86,7 @@ PVP：常驻，不需要缴械可以出天降杀机追人
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -138,6 +136,10 @@ C.命运骨骰：尽量用在冲动之后，尽可能保持
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDVhNTc4NjY5OTRkOTNjZGM4YzRmMmUxZjE5ZWFiMzZfMWU5YmU1ZmNjMzljN2Q3ZjZlNTM1Y2JiZTI3YmIxNWVfSUQ6NzYxNzgzNjUwNzMyMzQxOTg3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -194,11 +196,11 @@ C.命运骨骰：尽量用在冲动之后，尽可能保持
 2. 丝滑小连招
 
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路

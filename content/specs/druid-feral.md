@@ -66,9 +66,7 @@ PVP天赋：如果不需要致死效果，或者不要远距离吹风（一直�
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -97,6 +95,10 @@ F.捕食者的渴望机制：
 G. 藤蔓机制：
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODIzNWY2NTI3NDI3MDkxNjkyYWI0ODZlZTk3MTE3MWRfMWE5OGMzMDQxYjI4MzM4Zjk0OGQyNTQ4ZGUyNGE4Y2ZfSUQ6NzYwODEwNTY4MDA3MDkzNzgxOF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -173,13 +175,13 @@ C.30秒爆发
 
 2. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路
 
 （1）猫德不是一个埋头猛砍的专精，高质量3DOT后，就应该去控制\拆伙，用处定身\吹风\击晕，不断干扰敌方消耗敌方防守打断资源，来保证队友大哥位舒服输出

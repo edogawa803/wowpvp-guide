@@ -77,9 +77,7 @@ PVP：挨打[天怒图腾]或者[根基图腾]换[钻地]，~~现在[天怒图�
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -90,6 +88,10 @@ A.火打：核心伤害，涌动图腾之后特别大
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmJlYzI2NjFlMTMzZGUyNThjOTA3YWMyZmY4MWM0NzJfYWQ3NTE3Y2Y3MWNkMmQyZmFkZWQ0YmU2ODM0MjhjYWRfSUQ6NzYxMzk4MDYwODEwMDA3NjczN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期-火打
 
@@ -204,7 +206,7 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 /cast [@cursor] 电能图腾
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 B.裂地术：小爆发，联动涌动图腾，招火狼，加急速，给一个后续的点爆发
 
@@ -217,14 +219,14 @@ C.毁灭之风：大爆发，没有GCD
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmQ1ZWRmOTBhYjljMDc5OTM4YjcxYTAwZGU2NDkzNGNfNDcwZTE5OTA4YWJhMDVlMGZkNzQ3OTVhODY0ODBhZmFfSUQ6NzYxMzk3OTc5NzkxNTkxMzE1Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 *（待补充）*
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

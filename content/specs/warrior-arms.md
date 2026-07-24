@@ -79,9 +79,7 @@ PVP：常驻[打磨利刃][毁灭]，对面有需要缴械的出[缴械]，有�
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -94,6 +92,10 @@ PVP：常驻[打磨利刃][毁灭]，对面有需要缴械的出[缴械]，有�
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTliMzkxOGE4ODcyZTEzYzJjODUzODBkMGY5ZWFlYmJfNDRjODcyZTAxNDRkYThlODFlNzdmOGEyYzUwYWZlMmNfSUQ6NzYxMjE3Njc3NjYyNTg2Nzk5NF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 *开了横扫打双目标，致死打击双倍叠层+刷崩摧CD
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期-崩摧
 
@@ -162,7 +164,7 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 /cast [known:英勇打击]英勇打击;压制
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 2. 丝滑小连招
 
@@ -172,7 +174,7 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWE1ZTQyNTQ3Yjg0NzYxYTA1ZGUwYmZmNzc3ZTUxZmRfNmFjYWJhNDFmYTJjYzAxZTZjOGM0NDgwMGI5NmE3ZThfSUQ6NzYxMjE3NzU3MDQwNjEyNDc2M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （3）三角杀：勇士之矛集火目标，焦点冲锋\大跳治疗恐惧，勇士之矛二段超远距离贴身
 
@@ -190,7 +192,7 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 
 [c851901e2ed8c3e816d1782859b203c5.mp4]
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 （2）快速风车-屠戮：巨人给打磨，风车送致死，直接巨人风车就能启动；面对盗贼\野德等先手队伍，以及喜欢死缠战士的术士，可以择机裸风车档控反击
 
@@ -198,6 +200,6 @@ b4.起手断筋撕裂致死，在按优先级打，群体撕裂和断筋的优�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzAzODY5MmEwOGY5YTIyZWVkNDkxNjI0ZjY3MmI2OTBfNWE5YWY0ZTgxODgwNzgxZTE3MWMwYWMwOWM3Y2FkMWJfSUQ6NzYxMjE5MDY4MzcwOTExNTU3M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

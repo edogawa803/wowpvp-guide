@@ -65,9 +65,7 @@ PVP天赋：对面法刀\贼法\惩猎双控制，考虑心灵之光换心灵帷
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -88,6 +86,10 @@ D.伤害：神谕的苦修惩戒非常疼，多打人
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjNkZTRlMjgwOGI4NTExMjdjYzIyZDZhYmVhYTA5NTZfZjBlNDljZWQ3MTU0NjhhZDExNmRjOGQ4ODUxOTJlNzJfSUQ6NzYxMzY3NjcwODA5NzI5NzM1NV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGNhOWIxNmQzNmM1YWViN2M3YzczNWVhZjdkNGE0ZDhfMGNiMDQxZDNlY2UyZDA2NzI2MGNkNjUzYWFjYjNiNjdfSUQ6NzYxMzY3NzU5NDk2MTkyMzI1N18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）稳血
 
@@ -172,7 +174,7 @@ C.开局示范
 ```Plain Text
 /cast [@player]天堂之羽
 ```
-## 四、CD技能解析
+## 五、CD技能解析
 （2）急救与免控
 
 A.痛苦压制：被晕可用，第一个早用早CD，第二个配合交章使用
@@ -210,11 +212,11 @@ E.渐影术：没有GCD的强大免控，类似于隐遁，关键还解减速，
 F.信仰飞跃：拉冰墙、预判拉烟雾弹（比如敏锐凿DPS起手）、拉迪凯的拉人，拉有时候>=痛苦压制
 
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 
 （3）控制与伤害
 

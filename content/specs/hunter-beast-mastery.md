@@ -99,9 +99,7 @@ https://www.wow-petopia.com/index.php
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzU3NDVhNDkxZTY1NTRjNjc1Mjc1NDU5NDBjNDE2OGZfZjdmMDY4N2JmMTY1MmFhM2IxZjczZmVmMjJmM2ZkZmRfSUQ6NzYxMzY1OTgyMTIyNTQ2Mjk3M18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -115,6 +113,10 @@ https://www.wow-petopia.com/index.php
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTQxYjFjYjMxOGU3ZjE0MDIxNTg3NzczODY0ZWQyNDdfNjRmODE3MzlkYTVlOWZlZDYwNDI2NGY4NGUyODBlNGVfSUQ6NzYxMzQ2NDgyMzg1OTg5MTM5OF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -154,7 +156,7 @@ https://www.wow-petopia.com/index.php
 /cast [@mouseover,exists][@player] 主人的召唤(狡诈技能)
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 （2）假死
 
@@ -165,7 +167,7 @@ https://www.wow-petopia.com/index.php
 >除了读条技能，敌方菜刀贴身的爆发技能，也可以直接用假死减伤，早用早CD，也可以是治疗被控开
 
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 （6）战斗中假死可以不读条直接上坐骑，快速风筝
 
 
@@ -177,7 +179,7 @@ A.永远不要卡队友治疗的视角，以队友治疗的柱子绕大圈
 B.把敌方近战带离敌方治疗，让敌方近战卡治疗视野吃伤害\控制，把敌方治疗拉出柱子
 
 C.用主人的召唤和震荡射击拉开距离，用后跳交换近战位移
-## 六、专精对位技巧
+## 七、专精对位技巧
 （2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
 
 （3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
@@ -213,7 +215,7 @@ C.用主人的召唤和震荡射击拉开距离，用后跳交换近战位移
 >>>方案二，队友定身，接冰冻
 
 >>>方案三，沉默、减速，骗完技能后，贴身裸冰
-## 七、致胜策略
+## 八、致胜策略
 2. 丝滑小连招
 
 3. 对局思路

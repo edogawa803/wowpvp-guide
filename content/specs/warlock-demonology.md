@@ -67,9 +67,7 @@ PVP天赋：打纯法刀[夺魂]换[传送门大师]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -111,6 +109,10 @@ b2.灵魂盛宴>>命运项链
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTEyYTAzZmM1ZGY1N2Y0MGI4NjJhYWQ1Zjc1MjAwY2JfYmM4ZjM1ZTc0YTRlYWE3N2ZhYTYwM2RjZTg4NzUwYWVfSUQ6NzYxNjU5NDA0NjczMTI0MjQ1N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -155,11 +157,11 @@ a.使用条件：暴君持续结束，且6秒<阿古斯门剩余时间<狗持续
 b.不会解散魔典狗和末日守卫
 
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路

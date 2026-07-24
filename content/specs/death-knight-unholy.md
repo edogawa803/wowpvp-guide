@@ -77,9 +77,7 @@ CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZmZYWGzMTz2MGjhZAAAAAAAAMzYmZAwyMmZYmxMzA2MbGGyAzG
 
 武器：天启符文
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -115,6 +113,10 @@ C.致死机制：腐化也能叠天启符文，黑暗突变爆发期稳定18%致
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGMxYjVjYzQ0Y2U5MWZjNjAxYTNmMTg5ZWQ0YzVhODVfN2QwZjg3Y2NmMjA1MmNmNmJjNjkwOWMyNmYwZDA4MzNfSUQ6NzYxMDcyMTE0MzQ1MTg4MDM5NV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -166,19 +168,19 @@ b3.等不了末日降临，直接高位能量打3凋零也可以
 /cqs
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 *（待补充）*
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （2）脓疮可以对附近宠物\图腾\召唤物用，一样攒豆，剩余时间用30码技能冰链\天打\凋零当远程打\风筝
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 2. 丝滑小连招
 

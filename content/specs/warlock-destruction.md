@@ -58,9 +58,7 @@ PVP天赋：打纯法刀[夺魂]换[邪能裂痕]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -116,6 +114,10 @@ C-3.天赋触发急速
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjE5ZTRkMDIwZGYwZTZmNWViOWNiNGMxZmIwYWU2ZmVfYjEwNjRiYmFlZGIwNDIwYzcxNDVmMjZiOTAyNzA0NzZfSUQ6NzYxMTU0OTgwMTk1OTY4OTQzMF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -191,11 +193,11 @@ c.有法萨德，死缠波次2豆，其他波次要3豆
 
 2. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路

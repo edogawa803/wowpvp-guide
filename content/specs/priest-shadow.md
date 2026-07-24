@@ -58,9 +58,7 @@ PVP天赋：~~不挨打（好像不太可能），~~[坠入疯狂]换[倾泻恐�
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -81,6 +79,10 @@ c.PVP环境中占位分散（超过8码），分散读触后，1发触须=幻灵
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmJjYmIxN2U4ZTdhMjFjMjg5MmQ2MDY2MzA1ZTc3YTRfMDA5ZGJjOGJkYzQwOTkyZmNiZTk1YmQ4NzQ0YzE5NDRfSUQ6NzYxMjg4MjcwMDY1NTA3MDE3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZGE2NzEwZjA0N2I1M2I2MTg0MzhkNTM2ZTQ4ZjM2ZDhfYWY4ZDA2ODY4ZTZkNzIwNjI0NGRiZDFjMWRiMGI2NzBfSUQ6NzYwODA0MzcxNTY5MjY0NTMyOV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期-黑洞
 
@@ -148,11 +150,11 @@ B.无虚空形态小爆发：多目标触-触须猛击-光晕-灵能魔-按爆�
 ```Plain Text
 /stopcasting
 ```
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路

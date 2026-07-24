@@ -67,9 +67,7 @@ PVP天赋：
 
 武器（双手）：堕落的十字军符文（常规天赋）/冰锋符文（核弹秒人天赋）
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -81,6 +79,10 @@ C.爆发机制：围绕死神印记-断裂之痕联动做爆发
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzVmODU3N2UzYWU4ZjAxMDEwYzQxMWUyMGJjMGVlMWZfMjUzNTViMTI3N2EzMDg4MWY5MzU4NjcyODNmNzMxOTJfSUQ6NzYwNzQxNzIzMzgzMjIxNzgxN18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -124,19 +126,19 @@ B.单冰柱印记小爆发
 
 *沉默对齐冰柱，给击杀目标或者治疗
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 *（待补充）*
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 *（待补充）*
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 2. 丝滑小连招
 

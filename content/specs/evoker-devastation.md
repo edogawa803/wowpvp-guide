@@ -53,9 +53,7 @@ PVP天赋：面对双菜刀，法师\术士长打断，可以出盾墙免打断
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -71,6 +69,10 @@ A.精华迸发：湮灭的豆，更多豆=更多裂解
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTMxMGM4N2RhNTk5MjE3NTQwOWE5NWZjMTI3MjEzOWFfZTIyYTliNjNkMmY4MzNmZDBlMTFmNjJiOWZiYmE3Y2JfSUQ6NzYxMzk4OTIyMzQ3Mjk1ODQwN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -148,7 +150,7 @@ E.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 /cast 永恒之涌
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 B.深呼吸：湮灭的爆发，攻防一体
 
@@ -174,7 +176,7 @@ B.深呼吸：湮灭的爆发，攻防一体
 >怒吼破潜行
 
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （2）七段飞雷神
 
@@ -190,10 +192,10 @@ B.深呼吸：湮灭的爆发，攻防一体
 [mmexport1773851729014.mp4]
 
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

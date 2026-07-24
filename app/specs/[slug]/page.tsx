@@ -66,12 +66,11 @@ function matchesSpec(specIds: unknown, specId: string, slug: string): boolean {
   );
 }
 
-/* ============ 章节导航：从 Markdown 提取 h2，生成 01/02/03 锚点目录 ============ */
+/* ============ 章节导航：从 Markdown 提取 h2，生成锚点目录 ============ */
 
 interface TocItem {
   id: string;
   text: string;
-  index: number;
 }
 
 function extractH2(markdown: string): TocItem[] {
@@ -91,7 +90,7 @@ function extractH2(markdown: string): TocItem[] {
         .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
         .trim();
       if (text) {
-        items.push({ id: `sec-${items.length + 1}`, text, index: items.length + 1 });
+        items.push({ id: `sec-${items.length + 1}`, text });
       }
     }
   }
@@ -319,11 +318,8 @@ export default async function SpecPage({
                   <li key={item.id}>
                     <a
                       href={`#${item.id}`}
-                      className="group flex items-baseline gap-2.5 rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
+                      className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
                     >
-                      <span className="shrink-0 font-mono text-xs text-base-400 group-hover:text-accent-400">
-                        {String(item.index).padStart(2, "0")}
-                      </span>
                       <span className="min-w-0 truncate">{item.text}</span>
                     </a>
                   </li>

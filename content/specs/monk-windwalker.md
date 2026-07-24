@@ -63,9 +63,7 @@ C0QAAAAAAAAAAAAAAAAAAAAAAMzMjBjBbzMz2MAAAAAAAAAAAAbDjwMz2wAwMmZMzYWmFGmlZCAYzMLj
 
 双手武器在获取疾风拳势上为每次攻击获得双倍于双持武器的层数，但是双持武器仍然占有攻速优势(2.6秒一次vs1.7秒两次)，于是设计师为双持武器增加了惩罚机制，表现为并非每次攻击都能获取拳势。
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -90,6 +88,10 @@ B.连击机制：不要连续使用同一个伤害技能2次（猛虎、旭日�
 C.爆发机制：风领主\高亮赤精-高亮幻灭踢-疾风呼啸踢，疾风呼啸踢不消耗真气，且刷新旭日东升踢CD，可以打出超大爆发：旭日-乾元-旭日-风领主-幻灭-疾风-旭日的超强爆发
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzYwNDZjNDhlM2RhMjVmN2UzNTVlZWQzYmUyNDQ4YjlfYTZkYzAzMGNlYmM5M2EwYzUzMWFlZTMzYjI3NjM5MmZfSUQ6NzYwODAyMTQ3OTYxMDk0NDQ3Ml8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -134,20 +136,20 @@ A.优先级：
 /cast 旭日东升踢
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 *（待补充）*
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （2）中距离赤精之歌：20码调整朝向读赤精之歌，接点穴，或者翔龙在天+金刚震定身
 
 [fda71026785410ca291802c2819217cd.mp4]
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

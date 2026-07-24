@@ -57,9 +57,7 @@ PVP天赋：常驻[大盾]、[群隐]，反之出[冰墙]，用不好冰墙，�
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -88,6 +86,10 @@ B.平伤机制：靠反斩杀、火冲传点燃、触发灼烧来凑括号，靠
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MzY4MjMxODAyYWIyMTNhM2EyYjdkNDM3OTMzN2JjMDRfMGE3NTQxZGMzMTMwMGJhY2I4NjIyNDZiNDEyYjU2YWVfSUQ6NzYxMzYxMDY3Njk4NDA1Njc3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
+## 四、输出循环
+
+1. 技能优先级
+
 （1）平伤期
 
 A.优先级：
@@ -114,7 +116,7 @@ B.逻辑判断：
 
 2. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 （2）群体隐身=群体隐遁
 
@@ -124,7 +126,7 @@ B.逻辑判断：
 
 日怒火天赋，燃烧后下一个闪现\闪光可以击飞附近的人，配合霜环\冰墙，可以地形杀
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （1）五段飞雷神
 
@@ -140,10 +142,10 @@ B.逻辑判断：
 
 （5）~~遛狗~~小妙招：上下楼地图出闪回，闪光后下楼，再闪回上楼
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 *（待补充）*

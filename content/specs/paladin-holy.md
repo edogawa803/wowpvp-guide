@@ -124,9 +124,7 @@ PVP天赋：常驻[神圣视野]\[破咒祝福]\[拂晓的黑暗]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -236,6 +234,10 @@ g3.军备刷灌注，灌注减军备
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Yjk1MDY4ZDhmMTIyNTUwNWVhYWUyNDUwNTVjYjJlYmVfZDBjNWVkMzU1ZTk3ZThjMzI1ZjVkYjYxNjQ3NWU4NDNfSUQ6NzYxNjU3MTQzMTA4MTY3NTk3NF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）稳血-军备
 
@@ -374,7 +376,7 @@ C.驱散*：联动左侧天赋[公正嘉奖]，驱散加血效率高，面对一
 ```
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDgxYmZjNjYwMDgxNDNhMmUyMzQwNWQ1MzdmMmYwY2ZfMjAzMzA0OWUwMmIzNzg0MWE3YmIzYTI3YzNmZDIwM2RfSUQ6NzYxMzQxNzk5ODM0NjUzNzkzNl8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-## 四、CD技能解析
+## 五、CD技能解析
 
 
 （3）急救与免控
@@ -387,9 +389,9 @@ C.驱散*：联动左侧天赋[公正嘉奖]，驱散加血效率高，面对一
 
 >徽章\无敌接圣疗\破咒
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 （4）控制与伤害
 
@@ -401,7 +403,7 @@ C.驱散*：联动左侧天赋[公正嘉奖]，驱散加血效率高，面对一
 
 >奶骑的伤害全靠翅膀期飞锤，记得震级刷飞锤CD，翅膀期多飞锤震击
 
-## 七、致胜策略
+## 八、致胜策略
 
 （3）在队友是惩戒骑防骑有自律的，可以通过军备盾转移治疗特性，圣疗给有军备的自己加惩戒血，不触发/绕开惩戒的自律
 

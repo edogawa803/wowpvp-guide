@@ -57,9 +57,7 @@ PVP天赋：双菜刀，高天狂风换精灵虫群
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -83,6 +81,10 @@ C.星落星涌互刷机制（熊咕）
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDA0ZDYyY2E5MTFkZTJlMDZjMTNjNDU5NDQxMmE2NDFfM2Q2OTVjN2VjNmFhYWIyZjkzNTc3YzIzM2NhNTBkMzFfSUQ6NzYxNDE0MTM4NjA0NTY4ODc3OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -117,11 +119,11 @@ B.爆发的穿插，在两个化身之间的控制窗口期，穿插一波日月
 
 2. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路

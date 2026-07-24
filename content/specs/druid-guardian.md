@@ -47,9 +47,7 @@ CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYMjZWmZZMjxyAzmBaammxsZmZmZbMDDAAAAAYm
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -76,6 +74,10 @@ b.熊每30秒有一波猫肾5秒+蛮力冲锋3秒，强大的双晕，再配合1
 
 c.2分钟的猫形态野性狂乱，属于熊的一波爆发（配合狂暴）
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 

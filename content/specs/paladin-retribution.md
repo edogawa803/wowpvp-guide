@@ -67,9 +67,7 @@ PVP：常驻[庇护][奉献]，打菜刀出[灼热之光]，打法刀出[破咒]
 
 武器（双手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -82,6 +80,10 @@ B.爆发机制-晨光：在翅膀期间打出最多个审判+裁决，翅膀期�
 C.爆发机制-大锤：觉醒（触发翅膀）大锤（触发苍穹-触发圣洁庇护）-敲钟开启转转锤大伤害
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmVkOGJiM2YzOWMzM2VmZDRkMGU1NjIwYjU5YjM2NWJfYWFlNGI1OWQyZDcyMWI0YWRjM2JiNzFmZmMyMjE0MjJfSUQ6NzYxMDc4MTA5OTg3NDE3NjIxNF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -102,13 +104,13 @@ B.0帧起手大爆发-晨光：【翅膀（无GCD）飞锤-裁决-觉醒-裁决-
 *翅膀期间被控，直接打飞锤，豆子可以溢出，2层飞锤不能等
 
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 2. 丝滑小连招
 
 3. 对局思路

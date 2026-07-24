@@ -78,9 +78,7 @@ PVP天赋：常驻[祸不单行]
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -111,6 +109,10 @@ G.吸魂：
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MWQzM2Y0NWE5ZjM4YzE4Yjg4Y2RlNzY2MjdiZDIyYzBfYzU2YjM5MGUzZDY5ZDBlMzkzMDI0ZjQwMTQxNTU1YjdfSUQ6NzYzMDY2NTU1Nzc4MDU5NzkzOF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -145,7 +147,7 @@ b.45~50秒死缠爆发：2dot-鬼影（如有）-死缠-幽冥收割-夜幕吸�
 
 2. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 D.幽冥收割：痛苦术的45~60秒爆发【待测试视野距离机制，补充图】
 
@@ -157,10 +159,10 @@ D.幽冥收割：痛苦术的45~60秒爆发【待测试视野距离机制，补�
 E.黑眼：痛苦术的120秒爆发
 
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

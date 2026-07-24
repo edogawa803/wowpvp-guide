@@ -74,9 +74,7 @@ PVP：常驻[屠宰场][无尽之怒][毁灭]，对面有需要缴械的出[缴�
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -100,6 +98,10 @@ E.斩杀期：狂暴的斩杀是35%
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmQ3YTRmNzI2NTZhYTdkZGYwOTI5YjE2ZTEyMmY4OWVfYTYyYjMyZmM1ZmYwNjliNzE2MDRjOGFmNWI5M2Q2MThfSUQ6NzYxMTkxNTYzNDM5NzU4MDUxMF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期-山丘
 
@@ -160,7 +162,7 @@ b4.唯一注意的剑刃风暴尽量打在暴露（激怒）之后，保持好�
 
 0帧起手：冲锋-可选断筋（根据阵容）-鲁莽奥丁-暴怒*2（叠满屠宰场）-剑刃风暴-暴怒-破裂投掷
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 2. 丝滑小连招
 
@@ -170,7 +172,7 @@ b4.唯一注意的剑刃风暴尽量打在暴露（激怒）之后，保持好�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzhhMjkyZGQ4ZjkyODdkNmY1YmFjNDE5ZTBmNzc1NjJfMTVhNzRjZjBlMjMyNjFlNjI4NjJiODM3NWZjMzJlNmRfSUQ6NzYxMTE2MDM1MDEyNTQyNzY3OF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （3）三角杀：勇士之矛集火目标，焦点冲锋\大跳治疗恐惧，勇士之矛二段超远距离贴身
 
@@ -184,12 +186,12 @@ b4.唯一注意的剑刃风暴尽量打在暴露（激怒）之后，保持好�
 
 [魔兽世界 2026-03-09 20-55-11.mp4]
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 （2）裸风车激怒-屠戮：风车送嗜血大概率触发激怒，面对盗贼\野德等先手队伍，以及喜欢死缠战士的术士，可以择机裸风车档控反击
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODkyNmZjZmJmMmRmZDcwZGIzNmFhMzZkN2I1YTI2YzBfNWE5YTdiMzNhNjIxYjY2Y2I4NjY5Mzc3YmJiOGQ4ODFfSUQ6NzYxMTk0MTc4MzIxNTM5Mzk4MF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-## 七、致胜策略
+## 八、致胜策略
 
 3. 对局思路

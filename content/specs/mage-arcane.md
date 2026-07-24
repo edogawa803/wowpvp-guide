@@ -64,9 +64,7 @@ C4DAAAAAAAAAAAAAAAAAAAAAAMstMzyMzML2mZGawMAAAGAAEwMzMLbzMxCAALDzMjxilZmZMzMjxMzM
 
 武器：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级-日怒奥
+## 三、核心机制
 
 （0）机制理解
 
@@ -88,6 +86,27 @@ C.奥术弹幕：
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=N2E1ZjVhNGM3ZDI4YWE4MjU0NDcwNDhkMTRkMjM2YTFfYTNlZGY2NjAyN2IwZGZhYjQ2NDZlMmI5OGIwZjY4M2ZfSUQ6NzYyMDM4MzYxODU4NjEzNTUwM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+（0）机制理解-极昼奥
+
+极咒奥的核心资源是齐射，只需要关注20层齐射-弹幕即可
+
+用节能施法宝珠叠齐射
+
+到20层齐射用弹幕消耗
+
+1发节能施法奥术宝珠=7.5齐射
+
+1发奥冲=2齐射
+
+涌动期间奥术裂片多齐射回的快\宝珠刷得快，宝珠不用等节能施法
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2ViNzMxNjhkNGU3YTdhZTU5NWQ4ZmQyYWM1ZmZlNjBfYjkwMjFiNGY0MGI1ZjZjY2JhY2ZhODM3ZTRhNWM3OWRfSUQ6NzYwNTk4ODc5MjQxMTAzMjU0NF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+
+## 四、输出循环
+
+1. 技能优先级-日怒奥
 
 （1）平伤期-日怒奥
 
@@ -135,23 +154,6 @@ B.单触爆发（偏向于平伤）
 卡CD用，拿到预判后或者控制后，果断触-弹幕-飞弹-平伤优先级
 
 2. 技能优先级-极昼奥
-
-（0）机制理解-极昼奥
-
-极咒奥的核心资源是齐射，只需要关注20层齐射-弹幕即可
-
-用节能施法宝珠叠齐射
-
-到20层齐射用弹幕消耗
-
-1发节能施法奥术宝珠=7.5齐射
-
-1发奥冲=2齐射
-
-涌动期间奥术裂片多齐射回的快\宝珠刷得快，宝珠不用等节能施法
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2ViNzMxNjhkNGU3YTdhZTU5NWQ4ZmQyYWM1ZmZlNjBfYjkwMjFiNGY0MGI1ZjZjY2JhY2ZhODM3ZTRhNWM3OWRfSUQ6NzYwNTk4ODc5MjQxMTAzMjU0NF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
 
 （1）平伤期
 A.优先级角度
@@ -201,7 +203,7 @@ b.有20层齐射，有一层节能施法【用平伤期手法叠20层，不现�
 
 3. 丝滑小连招
 
-## 四、CD技能解析
+## 五、CD技能解析
 
 （2）群体隐身=群体隐遁
 
@@ -215,7 +217,7 @@ b.有20层齐射，有一层节能施法【用平伤期手法叠20层，不现�
 
 读出控制=进攻防守号角
 
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 
 （1）五段飞雷神
 
@@ -231,10 +233,10 @@ b.有20层齐射，有一层节能施法【用平伤期手法叠20层，不现�
 
 （5）~~遛狗~~小妙招：上下楼地图出闪回，闪光后下楼，再闪回上楼
 
-## 六、专精对位技巧
+## 七、专精对位技巧
 
 *（待补充）*
 
-## 七、致胜策略
+## 八、致胜策略
 
 *（待补充）*

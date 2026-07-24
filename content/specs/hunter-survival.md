@@ -144,9 +144,7 @@ https://www.wow-petopia.com/index.php
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmNlNmM1ODE4N2RmOWFlNDg4ZjgzODY5MTU3MGMyYzNfZTJjMDk4MjE2ZjhiMDBjM2UwYTFmNzU5MDJmZDk0ODdfSUQ6NzYxMzY2MDA5ODk2Nzg4MjcwMF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -163,6 +161,10 @@ B.爆发机制：朴实无华的数值，杀戮-狩魂-杀戮-火铳
 C.猎群领袖流血增伤
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTk0YWVjMjM4MDNjZGM2MThmOGFjOGU1M2YxZDMyZjJfMjNkZTU5Njc3Zjk4OTlhZWM0M2JjMjM4ZGI4YWJhZjZfSUQ6NzYxMjY0NjU4ODQ0Mzc0MTQwNV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -213,18 +215,18 @@ C.猎群领袖流血增伤
 /cast [nochanneling:爆裂火铳] 爆裂火铳
 ```
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 （2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
 
 （3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
 
 （4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF
 
-## 七、致胜策略
+## 八、致胜策略
 2. 丝滑小连招
 
 （7）生存猎被缴械了，还是可以释放 杀戮、猛禽横扫、火铳，不要浪费缴械给生存猎

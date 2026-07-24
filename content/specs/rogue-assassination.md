@@ -51,9 +51,7 @@ CMQAAAAAAAAAAAAAAAAAAAAAAMzsMmNzAAAAAAYWmxsNDAAAAAollxMYmxYmZmZbmlZmhZmZGMjZMjhB
 
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、输出循环
-
-1. 技能优先级
+## 三、核心机制
 
 （0）机制理解
 
@@ -73,6 +71,10 @@ C.君王死猎：刺杀现在有君王死猎就是神，没有就是刮
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmFjYWNjN2YxZjIyNTg3YjQ1MWE3ZTA4OWFhOWQzMWNfYWJiN2UxY2E4YTQyNDQwNjI1YmJkN2ZlNDM2MGU5ZDVfSUQ6NzYxNDU2MjMzNzgzNTUwMjUzMF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
+
+## 四、输出循环
+
+1. 技能优先级
 
 （1）平伤期
 
@@ -162,11 +164,11 @@ B.盘中爆发
 （1）法神联动：法师群体隐身可以触发盗贼的诡诈，有法师队友，刺杀相当于多一张1分钟一次消失牌
 
 
-## 四、CD技能解析
+## 五、CD技能解析
 *（待补充）*
-## 五、位置追击与风筝
+## 六、位置追击与风筝
 *（待补充）*
-## 六、专精对位技巧
+## 七、专精对位技巧
 *（待补充）*
-## 七、致胜策略
+## 八、致胜策略
 3. 对局思路
