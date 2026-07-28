@@ -21,7 +21,7 @@ order: 33
 C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZWYY2mJAAAAACwitZWmlZGAAYwAwMAALyYGA
 ```
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速>全能
 
@@ -84,23 +84,17 @@ C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZW
 /use !神鹤引项踢
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 （2）急救与免控
 
 略
 
-## 六、位置追击与风筝
+## 六、位置
 
 *（待补充）*
 
-## 七、专精对位技巧
-
-（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk0NDRiOWM4OWFhZjc2ZmI4NmEzOTFkODAzYWJmZThfMmM0MTQxODYyMThkMjg2NDgxNzI4MTZiMzhjMTU0YzFfSUQ6NzYxNjI4NDcyNzM2ODIyMzY4OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-## 八、致胜策略
+## 七、致胜策略
 
 （1）朱鹤伪钢条：使用[朱鹤下凡]后，奶僧施法在”视觉上“是钢条，迷惑敌方不敢断条，实际上可以断（考虑到对局信息差，敌方以为你出了雷茶钢条，而不敢断）
 
@@ -111,3 +105,9 @@ C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWGLjZz2MmZsYsstMjZ2Mz2y2MjFmRzYGwgZBGmZmhZZW
 （5）队友是毁灭\暗牧，万不得已不要用点和赤精之歌，会清DOT！！
 
 3. 对局思路
+
+## 八、对位技巧
+
+（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk0NDRiOWM4OWFhZjc2ZmI4NmEzOTFkODAzYWJmZThfMmM0MTQxODYyMThkMjg2NDgxNzI4MTZiMzhjMTU0YzFfSUQ6NzYxNjI4NDcyNzM2ODIyMzY4OV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)

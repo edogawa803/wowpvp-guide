@@ -19,7 +19,7 @@ order: 37
 CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYMjZWmZZMjxyAzmBaammxsZmZmZbMDDAAAAAYmZbGAAAAqZ2mlZmZAAsgZGgFzgBYYAwMbwA
 ```
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速>全能
 

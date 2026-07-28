@@ -100,7 +100,7 @@ PVP天赋：常驻[静心法球][静心织魂]
 
 巅峰天赋被动提供20%的旭日和氤氲加成，当灵泉毛线激活时提高为30%
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速>全能
 
@@ -244,7 +244,7 @@ A.秒断电线，上10%易伤
 /cast [@targettarget,harm][] 碎玉闪电
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 （2）急救与免控
 
@@ -278,7 +278,7 @@ G.魂体双分来躲晕接控制\转火，很强大
 
 >天神还可以打伤害，天神-疾风踢-雷光-疾风踢*3
 
-## 六、位置追击与风筝
+## 六、位置
 
 （7）左侧底层天赋：二段跳-水上行走几秒
 
@@ -286,17 +286,7 @@ G.魂体双分来躲晕接控制\转火，很强大
 
 [7d2f36fa26bdf10d02b87d86cc86b887.mp4]
 
-## 七、专精对位技巧
-
-（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YThmOTBlNGE2OWRiYzdmYjA3ODk2Yzg2NjhjYmJhZDNfMmI4MDY0NTUzMDRjYzgxNGU2MzUyYmFkNGNhODM1NTRfSUQ6NzYxNjI4NDY5MDQ3OTc0NjI3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-（11）青龙雕像：队友是盗贼，奶僧开局不要乱放雕像（甚至可以出被动雕像），对面治疗可以驱散\攻击雕像进战斗；反之有雕像尽快进战斗
-
-（12）面对开场会起自己的贼鸟\贼法组合，开场先雷茶疾风踢，拿全能BUFF保命
-
-## 八、致胜策略
+## 七、致胜策略
 
 在3月14日调整后，奶僧衍生出各种流派，各种玩法，令人~~头晕目眩~~
 
@@ -329,3 +319,13 @@ D.用毛线\电线\赤精之歌骗打断，可以考虑先赤精骗打断，然�
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWI0MThiYzM4NjBlOTM0YmEwNDU3YWU2ZGRmNzI1ZTNfY2RiOWI2ZDhiMTg2MDllNGI2OTBjOTY4MWUwYzBiMWRfSUQ6NzYxNzY3Nzg5MDQ1NzA2MjYwNl8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
 3. 对局思路
+
+## 八、对位技巧
+
+（6）在面对迪凯\暗牧\鸟德时，点出8-6[散魔攻]，吃沉默\日光，可以用物理技能[壮胆酒]，反转沉默
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YThmOTBlNGE2OWRiYzdmYjA3ODk2Yzg2NjhjYmJhZDNfMmI4MDY0NTUzMDRjYzgxNGU2MzUyYmFkNGNhODM1NTRfSUQ6NzYxNjI4NDY5MDQ3OTc0NjI3Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+
+（11）青龙雕像：队友是盗贼，奶僧开局不要乱放雕像（甚至可以出被动雕像），对面治疗可以驱散\攻击雕像进战斗；反之有雕像尽快进战斗
+
+（12）面对开场会起自己的贼鸟\贼法组合，开场先雷茶疾风踢，拿全能BUFF保命

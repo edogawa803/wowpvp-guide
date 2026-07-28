@@ -42,7 +42,7 @@ PVP天赋：面对法师\牧师\奶德\奶僧，出[冲刷之焰]，需要免打
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Y2ExNThhNmFhZWIzNDRjMDc0MmI3ODRhYTE0M2JiOTZfMzc5ZWMxY2ZhMjE4YWQzNTUzNDY0ZjVkMTk1YzA2NTdfSUQ6NzYxNjE3OTMzODg4ODE1NDMxM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速=精通>全能
 
@@ -284,7 +284,7 @@ E.起手示范：
 /cast [@cursor] 营救
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 （2）急救与免控
 
@@ -370,15 +370,11 @@ J.鼠标指向抱人宏
 
 
 
-## 六、位置追击与风筝
+## 六、位置
 
 *（待补充）*
 
-## 七、专精对位技巧
-
-*（待补充）*
-
-## 八、致胜策略
+## 七、致胜策略
 
 （3）控制与伤害
 
@@ -435,3 +431,7 @@ B.五色读条（龙的图标是什么颜色，就是对应的系，红黄蓝绿
 >>你手里有天平+30%急速，直接天平之后打断裸读，对方GCD没你快，免控不出来
 
 >>你没有30急速，那就只能/stopcasting去骗牌，或者接连控
+
+## 八、对位技巧
+
+*（待补充）*

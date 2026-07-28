@@ -17,7 +17,7 @@ order: 12
 CEcBAAAAAAAAAAAAAAAAAAAAAwMzMbzMzM2GYmtZMGmBAAAAAmBAAmZMzMGD1YmZGAAAAMzMGMzyYmBmZZYwGsMGGbDgZiYDzMwMDgB
 ```
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速>全能
 
@@ -138,7 +138,7 @@ D.高效放1蓄力：选项-战斗-蓄力法术（按下后放开），按一下
 /cast 地壳激变
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 B.亘古吐息：增辉爆发核心，增辉通过刷亘古CD，来获得胜利
 
@@ -149,7 +149,7 @@ B.亘古吐息：增辉爆发核心，增辉通过刷亘古CD，来获得胜利
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTExMzBhMDk4MzBjMGU4Yzk5NmU5M2I3Yjg3ZjA0OTFfNTkzMmIwNmI0ZmQ4YjlhZGQ1YzRmZmI4M2M4NzM1OTFfSUQ6NzYxNDAwOTMxOTI0NzM4Mzc1MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
-## 六、位置追击与风筝
+## 六、位置
 
 （2）七段飞雷神
 
@@ -161,10 +161,10 @@ B.亘古吐息：增辉爆发核心，增辉通过刷亘古CD，来获得胜利
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTQ1YjJiZmE4MWI0ZGYwZWUyODQ1OGM3ZDkyMTAzOGZfYTAyZjk5OTFlZTI3NjlkZjU1MjUyZTJkMGUyODA4NDNfSUQ6NzYxNDA3NTA4NzgzMDYwMDY1NV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-## 七、专精对位技巧
-
-*（待补充）*
-
-## 八、致胜策略
+## 七、致胜策略
 
 4. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*

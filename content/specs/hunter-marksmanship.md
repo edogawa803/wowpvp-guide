@@ -37,7 +37,7 @@ PVP天赋：射击猎出游侠灵巧，可以刷龟壳CD，极大提升站桩对
 
 4月24日已修复
 
-## 二、装备属性
+## 二、套装属性
 
 1. 精通>全能
 
@@ -236,23 +236,17 @@ B.无百发小爆发：平伤期打法，触发哨兵后，根据剩余CD决定�
 /cast [@mouseover,exists][@player] 主人的召唤(狡诈技能)
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 *（待补充）*
-## 六、位置追击与风筝
+## 六、位置
 C.风筝机制：
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk0MGMwMzNlZWVhOTZmMjE1OTBmYmYzZDFjYzAyODVfM2U2NjgxNTcyOWQ1YTczNTMyY2U5NmZkNTBmOGJlYWFfSUQ6NzYwODIwNTk4MDM3NDkyODM1MF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
 （5）射击猎的减速[震荡射击]高达80%，堪比晕，风筝拉扯\减速治疗接冰冻\追击都是顶级
 
-## 七、专精对位技巧
-（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
+## 七、致胜策略
 
-（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
-
-（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF
-
-## 八、致胜策略
 2. 丝滑小连招
 
 ~~（7）9%被动减伤，超级肉盾~~
@@ -269,3 +263,11 @@ C.风筝机制：
 
 
 3. 对局思路
+
+## 八、对位技巧
+
+（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
+
+（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
+
+（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF

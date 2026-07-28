@@ -50,7 +50,7 @@ PVP天赋：常驻[祸不单行]
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWQ5MzM1ZjBmODhkYTg2OTgwZmRlYTc1MWQ4ZDQzZmRfY2U4NWE0NzNjZDIzYzIxNTk3ZGViYTI3NzgyNTVmMGRfSUQ6NzYxMDg0NzExMTY4MDE1MDc0NV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速~>全能
 
@@ -147,7 +147,7 @@ b.45~50秒死缠爆发：2dot-鬼影（如有）-死缠-幽冥收割-夜幕吸�
 
 2. 丝滑小连招
 
-## 五、CD技能解析
+## 五、技能解析
 
 D.幽冥收割：痛苦术的45~60秒爆发【待测试视野距离机制，补充图】
 
@@ -159,10 +159,12 @@ D.幽冥收割：痛苦术的45~60秒爆发【待测试视野距离机制，补�
 E.黑眼：痛苦术的120秒爆发
 
 
-## 六、位置追击与风筝
+## 六、位置
 *（待补充）*
-## 七、专精对位技巧
-*（待补充）*
-## 八、致胜策略
+## 七、致胜策略
 
 3. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*

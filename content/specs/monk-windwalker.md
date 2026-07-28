@@ -21,7 +21,7 @@ order: 20
 C0QAAAAAAAAAAAAAAAAAAAAAAMzMjBjBbzMz2MAAAAAAAAAAAAbDjwMz2wAwMmZMzYWmFGmlZCAYzMLjxMmZGAAbAwsNLNzMzCwwAzMAwCjJGwHA
 ```
 
-## 二、装备属性
+## 二、套装属性
 
 1. 全能>精通
 
@@ -136,20 +136,20 @@ A.优先级：
 /cast 旭日东升踢
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 *（待补充）*
 
-## 六、位置追击与风筝
+## 六、位置
 
 （2）中距离赤精之歌：20码调整朝向读赤精之歌，接点穴，或者翔龙在天+金刚震定身
 
 [fda71026785410ca291802c2819217cd.mp4]
 
-## 七、专精对位技巧
-
-*（待补充）*
-
-## 八、致胜策略
+## 七、致胜策略
 
 3. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*

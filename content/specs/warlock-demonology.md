@@ -39,7 +39,7 @@ PVP天赋：打纯法刀[夺魂]换[传送门大师]
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTFmMWQzYWQzYjViYjE1ZDZiMjdhOTkxNTEwZDBkYjhfMGQ0MjJkMmYwMWQxYjM0NDJiZjk3NWRlMWEyYmY4NDBfSUQ6NzYxMTczNDc5MTAyMTAzODU0NV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
 
-## 二、装备属性
+## 二、套装属性
 
 1. 急速~>全能
 
@@ -157,11 +157,14 @@ a.使用条件：暴君持续结束，且6秒<阿古斯门剩余时间<狗持续
 b.不会解散魔典狗和末日守卫
 
 
-## 五、CD技能解析
+## 五、技能解析
 *（待补充）*
-## 六、位置追击与风筝
+## 六、位置
 *（待补充）*
-## 七、专精对位技巧
-*（待补充）*
-## 八、致胜策略
+## 七、致胜策略
+
 3. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*

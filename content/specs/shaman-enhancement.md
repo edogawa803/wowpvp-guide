@@ -47,7 +47,7 @@ PVP：挨打[天怒图腾]或者[根基图腾]换[钻地]，~~现在[天怒图�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGVlMmFiNWNhMWFhY2QxZGY0ZTRjYmJhNjRkYzU4YTJfZTVkZTNlY2IwYzJmYzg3NjcwMzI2ZDkxNzg5N2M3MTRfSUQ6NzYxNTE3MTc3MzUyMDY0NTA0OV8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
 
-## 二、装备属性
+## 二、套装属性
 
 1. 全能>急速
 
@@ -206,7 +206,7 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 /cast [@cursor] 电能图腾
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 
 B.裂地术：小爆发，联动涌动图腾，招火狼，加急速，给一个后续的点爆发
 
@@ -219,14 +219,14 @@ C.毁灭之风：大爆发，没有GCD
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmQ1ZWRmOTBhYjljMDc5OTM4YjcxYTAwZGU2NDkzNGNfNDcwZTE5OTA4YWJhMDVlMGZkNzQ3OTVhODY0ODBhZmFfSUQ6NzYxMzk3OTc5NzkxNTkxMzE1Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 六、位置追击与风筝
+## 六、位置
 
 *（待补充）*
 
-## 七、专精对位技巧
-
-*（待补充）*
-
-## 八、致胜策略
+## 七、致胜策略
 
 3. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*

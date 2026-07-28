@@ -74,7 +74,7 @@ PVP：如果没有需要缴械的，[焦油炸弹]换[追踪者之网]增加控�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjFhMTZlZWMwMGYxMGM2ZjI3NzNjMDViYjRiZGM5MmVfMDQwMjc1ODdlZjNiODlhMTljZjUxZDE0NTA4YjFkN2FfSUQ6NzYxMjY1NDMwOTU1MzI5NDI3Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-## 二、装备属性
+## 二、套装属性
 
 1. 精通~>全能>急速（1.25GCD，大概750+急速）
 
@@ -215,21 +215,23 @@ C.猎群领袖流血增伤
 /cast [nochanneling:爆裂火铳] 爆裂火铳
 ```
 
-## 五、CD技能解析
+## 五、技能解析
 *（待补充）*
-## 六、位置追击与风筝
+## 六、位置
 *（待补充）*
-## 七、专精对位技巧
-（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
+## 七、致胜策略
 
-（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
-
-（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF
-
-## 八、致胜策略
 2. 丝滑小连招
 
 （7）生存猎被缴械了，还是可以释放 杀戮、猛禽横扫、火铳，不要浪费缴械给生存猎
 
 
 3. 对局思路
+
+## 八、对位技巧
+
+（2）照明弹：面对法师，在控到敌方治疗后，提前铺照明弹\猎人印记，来反制隐身
+
+（3）面对恶魔术（出小鬼驱散冰的），冰冻前补猎人印记
+
+（4）面对奶牧出恐惧免控的，提前宁神射击驱散免控BUFF

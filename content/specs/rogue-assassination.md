@@ -21,7 +21,7 @@ order: 16
 CMQAAAAAAAAAAAAAAAAAAAAAAMzsMmNzAAAAAAYWmxsNDAAAAAollxMYmxYmZmZbmlZmhZmZGMjZMjhBGYBmxoxsAy2A2mhNgZmBD
 ```
 
-## 二、装备属性
+## 二、套装属性
 
 1. 精通>急速（10%，保持手感）>=全能
 
@@ -164,11 +164,14 @@ B.盘中爆发
 （1）法神联动：法师群体隐身可以触发盗贼的诡诈，有法师队友，刺杀相当于多一张1分钟一次消失牌
 
 
-## 五、CD技能解析
+## 五、技能解析
 *（待补充）*
-## 六、位置追击与风筝
+## 六、位置
 *（待补充）*
-## 七、专精对位技巧
-*（待补充）*
-## 八、致胜策略
+## 七、致胜策略
+
 3. 对局思路
+
+## 八、对位技巧
+
+*（待补充）*
