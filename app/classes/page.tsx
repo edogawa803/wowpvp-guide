@@ -5,7 +5,7 @@ import ClassCard from "@/components/ClassCard";
 export const metadata: Metadata = {
   title: "职业攻略",
   description:
-    "魔兽世界 12.1 至暗之夜 S1 赛季 13 职业 39 专精 PVP 攻略总览：天赋、配装、手法与对局思路。",
+    "魔兽世界 12.1 至暗之夜 S2 赛季 13 职业 39 专精 PVP 攻略总览：天赋、配装、手法与对局思路。",
 };
 
 export default function ClassesPage() {
@@ -17,7 +17,7 @@ export default function ClassesPage() {
       <header>
         <h1 className="text-2xl font-bold text-base-100">职业攻略总览</h1>
         <p className="mt-2 text-sm text-base-400">
-          12.1 至暗之夜 S1 赛季 · {classes.length} 个职业 · {specCount}{" "}
+          12.1 至暗之夜 S2 赛季 · {classes.length} 个职业 · {specCount}{" "}
           个专精，点击专精查看完整攻略。
         </p>
       </header>

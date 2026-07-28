@@ -9,7 +9,7 @@ const navItems = [
   { href: "/changes", label: "近期改动" },
   { href: "/news", label: "资讯聚合" },
   { href: "/guides/pvp-gearing", label: "装备指南" },
-  { href: "/admin", label: "管理" },
+  // 管理后台不在导航展示，管理员直接访问 /admin
 ];
 
 export default function SiteHeader() {

@@ -158,7 +158,7 @@ export async function generateMetadata({
   const className = cls?.name ?? spec.frontmatter.classId;
   return {
     title: `${spec.frontmatter.title} PVP 攻略`,
-    description: `魔兽世界 12.1 至暗之夜 S1 赛季${spec.frontmatter.title}（${className} · ${roleLabel(
+    description: `魔兽世界 12.1 至暗之夜 S2 赛季${spec.frontmatter.title}（${className} · ${roleLabel(
       spec.frontmatter.role
     )}）PVP 中文指南：天赋加点、属性优先级、输出手法与竞技场思路，更新于 ${formatDate(
       spec.frontmatter.updated
@@ -287,7 +287,7 @@ export default async function SpecPage({
               </div>
 
               <p className="mt-2.5 text-sm text-base-400">
-                12.1 至暗之夜 · S1 赛季 · 更新于{" "}
+                12.1 至暗之夜 · S2 赛季 · 更新于{" "}
                 {formatDate(frontmatter.updated)}
               </p>
             </div>

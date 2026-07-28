@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | 魔兽PVP指南",
   },
   description:
-    "中文魔兽世界 PVP 攻略网站：12.1 至暗之夜 S1 赛季全专精指南、蓝帖改动、NGA 精华帖与 B 站视频聚合。",
+    "中文魔兽世界 PVP 攻略网站：12.1 至暗之夜 S2 赛季全专精指南、蓝帖改动、NGA 精华帖与 B 站视频聚合。",
 };
 
 export default function RootLayout({

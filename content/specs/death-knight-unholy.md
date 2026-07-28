@@ -15,7 +15,7 @@ order: 1
 
 2. 天赋
 
-> 📷 天赋树截图待补充
+![邪恶死亡骑士天赋树](/uploads/talents/death-knight-unholy-talents.png)
 
 ```
 CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZmZYWGzMTz2MGjhZAAAAAAAAMzYmZAwyMmZYmxMzA2MbGGyAzGDNWYAmBgxMzYGgZmxMG
