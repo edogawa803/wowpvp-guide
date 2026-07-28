@@ -9,6 +9,16 @@ export default function SiteFooter() {
           本站为玩家社区攻略站点，与暴雪娱乐无关。World of Warcraft 及暴雪娱乐是
           Blizzard Entertainment, Inc. 的商标。
         </p>
+        <p className="mt-2 text-xs text-base-600">
+          <a
+            href="https://beian.miit.gov.cn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-base-400"
+          >
+            渝ICP备2026016835号-1
+          </a>
+        </p>
       </div>
     </footer>
   );
