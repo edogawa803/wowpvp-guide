@@ -23,7 +23,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
    - NGA 抓取靠 guestJs cookie，若失效需更新 `scripts/aggregate/fetch-nga.mjs`。
    - 批处理文件（.bat）必须是纯 ASCII，cmd 不认 UTF-8 中文。
 9. **验证纪律**：改完跑 `npm run build`；dev server 测试完必须 kill（taskkill /T /F），不留后台进程。Git 已关联私有远程 `github.com/edogawa803/wowpvp-guide`（main 分支），改动验证通过后可提交推送。
-10. **部署**：`DEPLOY.md` 有完整公网部署指南（域名/服务器/ICP备案/pm2/nginx），`ecosystem.config.js` 和 `deploy/nginx-wowpvp.conf` 已备好。尚未购买服务器和域名。
+10. **部署**：已上线！腾讯云轻量服务器 Ubuntu 24.04（119.45.127.176，大陆机房），代码在 `/opt/wowpvp-guide`，PM2 守护（`pm2 status`），Nginx 反代 80→3000，cron 每天 04:23 跑聚合。域名 wowpvp.top（大陆机房需 ICP 备案后域名才可访问，HTTPS 证书待备案通过后配置，见 DEPLOY.md）。更新流程：本地提交推送 → 服务器 `cd /opt/wowpvp-guide && git pull`（或用 paramiko 重新打包上传）→ `npm ci && npm run build && pm2 restart wowpvp-guide`。注意：public/uploads 和 data/admin-config.json 不入 git，服务器上单独维护；服务器后台密码是独立强密码（不是 wowpvp-admin）。
 
 ## 典型迭代场景怎么改
 
