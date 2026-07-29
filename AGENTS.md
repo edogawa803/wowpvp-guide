@@ -33,12 +33,13 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 加聚合源 → `scripts/aggregate/` 加脚本，写 JSON 进 `data/aggregation/`，在 `app/news/page.tsx` 加分区
 - 飞书源文档更新 → 替换根目录源 md，重跑 `node scripts/migrate-content.mjs`（会覆盖 content/，先备份后台手改过的内容）
 
-## 技能数据库链接（大金井 tooltip）
+## 技能 tooltip（自建官方数据卡片）
 
-- `data/spell-ids.json`：技能中文名 → 大金井技能ID（当前收录 120 个，已用 `scripts/verify-spell-ids.py` 全部验证）。
-- `lib/markdown.ts` 的 `linkifySpells()` 在渲染前把正文中的【技能名】替换为 `<a href="https://db.damijing.com/spell/{id}">` 链接；代码块/行内代码不替换；未收录名称保持纯文本。
-- 悬停 tooltip 由大金井官方脚本实现，`app/layout.tsx` 引入 `https://static.damijing.com/wow/open/tooltips.min.js`（API 在 open.damijing.com，CORS 为 *）。
-- 样式用 href 属性选择器（`.prose-wow a[href*="db.damijing.com/spell/"]`），不要给链接加 class（rehype-sanitize 会清空）。
-- 新增技能映射：编辑 `data/spell-ids.json` 后跑 `python scripts/verify-spell-ids.py` 验证名称匹配，再构建部署。
-- 部分 Midnight 新技能（腐化、死灵缠绕、乾元之巅等）大金井尚未收录，暂时不链接，待数据库更新后补 ID。
-- 注意：大金井要求域名白名单才能显示部分图片，需站长邮件联系 db.damijing.com 开通 wowpvp.top。
+- 数据来源：wago.tools 的游戏客户端 DBC 数据（12.1 最新 build，zhCN 简体中文，与 wowhead 同源；wowhead 在大陆被墙不可用）。**大金井方案已废弃**（错误多、ID 过期，如痛苦无常旧 ID 316099 在 12.1 已不存在）。
+- `data/spell-ids.json`：技能中文名 → 官方 spell ID（当前 133 个，含 15 个 Midnight 新技能；`data/spell-ids-resolved.json` 记录反查候选供复核）。注意 key 是攻略原文用词，可能与官方名不同（如 魂割索命→割魂索命 377514、棱光冲击→棱彩飞弹 1295923）；tooltip 卡片显示官方名。
+- `data/spell-tooltips.json`：每个 ID 的 {name, desc, cost, castTime, range, cooldown, duration, icon}，由 `scripts/fetch-spell-tooltips.py` 生成。
+- 渲染链路：`lib/markdown.ts` 的 `linkifySpells()` 把【技能名】转成 `<span data-spell-id="{id}" class="spell-tip">`（代码块不替换）→ 客户端组件 `components/SpellTooltips.tsx`（挂在 app/layout.tsx，事件委托）悬停显示卡片。样式在 globals.css 的 `.spell-tip` / `.spell-tip-card`。
+- 图标：spellmisc.SpellIconFileDataID → ManifestInterfaceData 查图标名 → `https://render.worldofwarcraft.com/us/icons/56/{name}.jpg`（暴雪官方 CDN，大陆直连）。
+- 更新数据：重跑 `python scripts/fetch-spell-tooltips.py`（断点续跑，缓存在 scripts/spell-cache/，不在 git 内；支持 `--max-seconds N` 限时）；新增技能先跑 `python scripts/resolve-missing-spells.py` 按名反查 ID 并人工复核。wago 接口要点：`/api/db2-find/{table}?filter[{field}]=exact:{值}&locale=zhCN` 快；`/db2/{table}` 需 X-Inertia 头（version 从页面 data-page JSON 提取）；filter 默认模糊匹配，必须加 `exact:` 前缀，否则小 ID 会卡死。
+- 描述变量已渲染：$s/$t/$d/$<id>s/${算式}/$?条件[]/$@spelldesc 递归引用；伤害类技能显示 AP/SP 系数（如"211.8%攻击强度"），因 12.1 客户端不再存绝对数值。个别描述仍有空值缺口（官方数据本身如此）。
+- 已知取舍：消耗只显示主消耗行；符文能量/恶魔之怒/痛苦值 ÷10；瞄准射击图标手工兜底（ICON_OVERRIDES）。
