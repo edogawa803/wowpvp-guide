@@ -6,6 +6,68 @@ import rehypeRaw from "rehype-raw";
 import rehypeSanitize, { defaultSchema } from "rehype-sanitize";
 import rehypeStringify from "rehype-stringify";
 import type { Root, Element, RootContent } from "hast";
+import fs from "node:fs";
+import path from "node:path";
+
+/* ============ 技能书名号 -> 大金井数据库 tooltip 链接 ============ */
+
+/**
+ * data/spell-ids.json：技能中文名 -> 大金井技能ID。
+ * 构建期读取；缺文件时为空表（不做任何替换）。
+ */
+function loadSpellIds(): Record<string, number> {
+  try {
+    const p = path.join(process.cwd(), "data", "spell-ids.json");
+    if (!fs.existsSync(p)) return {};
+    const parsed: unknown = JSON.parse(fs.readFileSync(p, "utf8"));
+    return parsed && typeof parsed === "object"
+      ? (parsed as Record<string, number>)
+      : {};
+  } catch {
+    return {};
+  }
+}
+
+const SPELL_IDS = loadSpellIds();
+
+/**
+ * 将正文中的【技能名】替换为大金井数据库链接（悬停显示技能 tooltip）。
+ * 仅处理非代码片段：按 ``` 围栏与 `行内代码` 切分，代码内容原样保留。
+ * 未收录在 spell-ids.json 中的名称保持纯文本。
+ */
+function linkifySpells(markdown: string): string {
+  const names = Object.keys(SPELL_IDS);
+  if (names.length === 0) return markdown;
+  // 名称按长度降序，避免短名抢占长名匹配
+  const pattern = new RegExp(
+    `【(${names
+      .slice()
+      .sort((a, b) => b.length - a.length)
+      .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+      .join("|")})】`,
+    "g"
+  );
+  // 先按代码围栏切分，再在非围栏段内按行内代码切分
+  return markdown
+    .split(/(```[\s\S]*?```)/g)
+    .map((chunk, i) => {
+      if (i % 2 === 1) return chunk; // 代码围栏段原样保留
+      return chunk
+        .split(/(`[^`\n]*`)/g)
+        .map((seg, j) => {
+          if (j % 2 === 1) return seg; // 行内代码原样保留
+          return seg.replace(pattern, (m, name: string) => {
+            const id = SPELL_IDS[name];
+            return id
+              ? `<a href="https://db.damijing.com/spell/${id}" target="_blank" rel="noopener noreferrer">【${name}】</a>`
+              : m;
+          });
+        })
+        .join("");
+    })
+    .join("");
+}
+
 
 /**
  * 白名单消毒策略：在 rehype-sanitize 默认白名单基础上
@@ -17,6 +79,12 @@ const sanitizeSchema = {
   tagNames: [...(defaultSchema.tagNames ?? []), "iframe"],
   attributes: {
     ...defaultSchema.attributes,
+    a: [
+      ...(defaultSchema.attributes?.a ?? []),
+      "target",
+      "rel",
+      "className",
+    ],
     img: [
       ...(defaultSchema.attributes?.img ?? []),
       "src",
@@ -89,6 +157,6 @@ export async function markdownToHtml(markdown: string): Promise<string> {
     .use(rehypeSanitize, sanitizeSchema)
     .use(rehypeBilibiliOnly)
     .use(rehypeStringify)
-    .process(markdown);
+    .process(linkifySpells(markdown));
   return String(file);
 }

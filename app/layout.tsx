@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -25,6 +26,11 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
+        {/* 大金井数据库官方 tooltip：悬停 db.damijing.com 链接显示技能/物品信息 */}
+        <Script
+          src="https://static.damijing.com/wow/open/tooltips.min.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

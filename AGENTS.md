@@ -32,3 +32,13 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 改版式/样式 → 只动 `app/` 页面组件和 `globals.css`，不动 lib
 - 加聚合源 → `scripts/aggregate/` 加脚本，写 JSON 进 `data/aggregation/`，在 `app/news/page.tsx` 加分区
 - 飞书源文档更新 → 替换根目录源 md，重跑 `node scripts/migrate-content.mjs`（会覆盖 content/，先备份后台手改过的内容）
+
+## 技能数据库链接（大金井 tooltip）
+
+- `data/spell-ids.json`：技能中文名 → 大金井技能ID（当前收录 120 个，已用 `scripts/verify-spell-ids.py` 全部验证）。
+- `lib/markdown.ts` 的 `linkifySpells()` 在渲染前把正文中的【技能名】替换为 `<a href="https://db.damijing.com/spell/{id}">` 链接；代码块/行内代码不替换；未收录名称保持纯文本。
+- 悬停 tooltip 由大金井官方脚本实现，`app/layout.tsx` 引入 `https://static.damijing.com/wow/open/tooltips.min.js`（API 在 open.damijing.com，CORS 为 *）。
+- 样式用 href 属性选择器（`.prose-wow a[href*="db.damijing.com/spell/"]`），不要给链接加 class（rehype-sanitize 会清空）。
+- 新增技能映射：编辑 `data/spell-ids.json` 后跑 `python scripts/verify-spell-ids.py` 验证名称匹配，再构建部署。
+- 部分 Midnight 新技能（腐化、死灵缠绕、乾元之巅等）大金井尚未收录，暂时不链接，待数据库更新后补 ID。
+- 注意：大金井要求域名白名单才能显示部分图片，需站长邮件联系 db.damijing.com 开通 wowpvp.top。

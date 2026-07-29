@@ -137,6 +137,19 @@ body {
   text-decoration-color: var(--accent);
 }
 
+/* 技能数据库链接（大金井 tooltip）：点线下划线提示可悬停 */
+.prose-wow a[href*="db.damijing.com/spell/"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+.prose-wow a[href*="db.damijing.com/spell/"]:hover {
+  color: #e8c36a;
+}
+
 .prose-wow strong {
   color: var(--foreground-strong);
 }
