@@ -18,3 +18,11 @@ data/aggregation/*.json
 至暗之夜12.1S2赛季 PVP一表通.xlsx
 ~$*.xlsx
 12.1至暗之夜S1赛季PVP布局插件建议.md
+
+# 抓取缓存与调研中间产物（可再生）
+scripts/__pycache__/
+scripts/spell-cache/
+scripts/wago-app.js
+scripts/wago-spell.html
+scripts/fetch*.log
+scripts/resolve*.log

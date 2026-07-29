@@ -9,10 +9,10 @@ import type { Root, Element, RootContent } from "hast";
 import fs from "node:fs";
 import path from "node:path";
 
-/* ============ 技能书名号 -> 大金井数据库 tooltip 链接 ============ */
+/* ============ 技能书名号 -> 自建 tooltip 锚点 ============ */
 
 /**
- * data/spell-ids.json：技能中文名 -> 大金井技能ID。
+ * data/spell-ids.json：技能中文名 -> spell ID（暴雪官方 DBC 数据，经 wago.tools 校验）。
  * 构建期读取；缺文件时为空表（不做任何替换）。
  */
 function loadSpellIds(): Record<string, number> {
@@ -31,7 +31,8 @@ function loadSpellIds(): Record<string, number> {
 const SPELL_IDS = loadSpellIds();
 
 /**
- * 将正文中的【技能名】替换为大金井数据库链接（悬停显示技能 tooltip）。
+ * 将正文中的【技能名】替换为 <span data-spell-id> 锚点，
+ * 由客户端组件 SpellTooltips 悬停展示自建技能卡片（官方客户端数据）。
  * 仅处理非代码片段：按 ``` 围栏与 `行内代码` 切分，代码内容原样保留。
  * 未收录在 spell-ids.json 中的名称保持纯文本。
  */
@@ -59,7 +60,7 @@ function linkifySpells(markdown: string): string {
           return seg.replace(pattern, (m, name: string) => {
             const id = SPELL_IDS[name];
             return id
-              ? `<a href="https://db.damijing.com/spell/${id}" target="_blank" rel="noopener noreferrer">【${name}】</a>`
+              ? `<span data-spell-id="${id}" class="spell-tip">【${name}】</span>`
               : m;
           });
         })
@@ -94,6 +95,11 @@ const sanitizeSchema = {
       "height",
       "loading",
       "decoding",
+      "className",
+    ],
+    span: [
+      ...(defaultSchema.attributes?.span ?? []),
+      "dataSpellId",
       "className",
     ],
     iframe: [
