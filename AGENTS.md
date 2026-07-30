@@ -43,3 +43,12 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 更新数据：重跑 `python scripts/fetch-spell-tooltips.py`（断点续跑，缓存在 scripts/spell-cache/，不在 git 内；支持 `--max-seconds N` 限时）；新增技能先跑 `python scripts/resolve-missing-spells.py` 按名反查 ID 并人工复核。wago 接口要点：`/api/db2-find/{table}?filter[{field}]=exact:{值}&locale=zhCN` 快；`/db2/{table}` 需 X-Inertia 头（version 从页面 data-page JSON 提取）；filter 默认模糊匹配，必须加 `exact:` 前缀，否则小 ID 会卡死。
 - 描述变量已渲染：$s/$t/$d/$<id>s/${算式}/$?条件[]/$@spelldesc 递归引用；伤害类技能显示 AP/SP 系数（如"211.8%攻击强度"），因 12.1 客户端不再存绝对数值。个别描述仍有空值缺口（官方数据本身如此）。
 - 已知取舍：消耗只显示主消耗行；符文能量/恶魔之怒/痛苦值 ÷10；瞄准射击图标手工兜底（ICON_OVERRIDES）。
+
+## 划线评论（匿名划词评论）
+
+- 用法：攻略正文（`[data-article]` 区域）选中 4–200 字 → 气泡 → 写评论（昵称可选，默认"匿名玩家"，存 localStorage）；高亮带角标，点击看该处评论；右下角浮动按钮开全部评论抽屉；原文改动后孤立高亮标"原文已更新"。
+- API：`app/api/comments/route.ts` — GET(?page=specs/xxx) / POST{page,quote,text,nickname?} / DELETE(?page&id，需管理员 cookie)。page 白名单正则 `^(specs|guides)/[a-z0-9][a-z0-9-]*$`；quote 4–200、text 1–500、昵称≤20。
+- 数据存服务器 `data/comments/<pageKey>.json`（`/` 换成 `--`），运行期生成、不入 git（.gitignore 已排除）、部署不覆盖。PM2 重启后内存限流清零（可接受）。
+- 限流/违禁词在 route.ts 顶部常量（IP 10 分钟 5 条 + 每天 30 条；违禁词表含代练/外挂/博彩等）。
+- 前端组件 `components/HighlightComments.tsx`：划词气泡、跨 DOM 节点高亮（归一化空白匹配、splitText 包裹 sup.hl-count 角标、unwrap 重建）、抽屉。样式 globals.css `.hl-*`；z-index 9000，低于 spell-tip-card 的 9999，与技能 tooltip 共存（只操作文本节点，不用 innerHTML）。
+- 管理入口：`/admin/comments`（未登录 307 到 /admin），可按页删除评论。部署用 `python scripts/deploy-comments.py`。
