@@ -1,38 +1,39 @@
-# 魔兽世界PVP攻略中文网站 — 执行计划
+# 划线评论功能实施计划（2026-07-30）
 
 ## 目标
-纯中文 WoW PVP 攻略网站（12.1 至暗之夜 S1），包含：
-- 按职业/专精分类的攻略（39 个专精，内容来自 `12.1至暗之夜S1赛季PVP全专精指南.md`）
-- 管理员可在浏览器中便捷更新攻略（文字 / 图片 / 视频）
-- 信息聚合：exwind 蓝帖职业改动（专精页单独栏目）、NGA 刀锋山精华帖（管理员设定时间判定）、B站特定UP主视频更新
-- UI 参考 skill-capped（职业分类）/ mvqdh（章节排布）/ rudarz（落地页质感），全中文
-- 代码可迭代、避免冗余
+为 wowpvp.top 攻略文章页增加类似微信公众号的"划线评论"：读者选中正文文字 → 弹出"划线评论"气泡 → 匿名提交评论 → 被评论段落显示下划线标记+评论数 → 点击查看评论列表。匿名可评，带反垃圾与管理员删除能力。
 
-## 技术选型
-- Next.js (App Router) + TypeScript + Tailwind CSS，纯自托管，`npm run dev` 可预览
-- 内容即数据：`content/` 下 Markdown + frontmatter，管理员通过 /admin 页面在浏览器编辑保存（API route 写文件）
-- 聚合脚本：`scripts/aggregate/` 抓取 exwind / NGA / bilibili → `data/aggregation/*.json`，管理员可在 /admin 手动增补与设置判定参数
-- 低饱和暖色暗色设计，避免蓝紫渐变
+## 架构决策（已定，不可更改）
+- 存储：服务器文件系统 `data/comments/<pageKey>.json`（运行期数据，不入 git；pageKey = `specs--<slug>` / `guides--<slug>`）。沿用 lib/admin.ts 的 readJsonFile/writeJsonFile 容错模式。
+- API：Next.js Route Handler（服务器 PM2 `next start` 支持），`export const dynamic = "force-dynamic"`。
+- 前端：单客户端组件 `components/HighlightComments.tsx`，挂载在 specs/guides 文章页；客户端 DOM 高亮（不动 SSG 渲染管线）。
+- 鉴权：公开读/匿名写；删除走现有 `isAdminAuthed()` cookie。
+- 反垃圾：IP 内存限流（PM2 单进程有效）+ 长度限制 + 基础违禁词。
 
-## 数据契约（所有子代理必须遵守）
-- `content/specs/<slug>.md` — 每专精一个文件，frontmatter: `title, classId, specId, role(dps/healer/tank), updated, order`
-- `content/guides/<slug>.md` — 通用攻略（装备获取、常用网站、种族选择、强度排行）
-- `content/meta/classes.json` — 13 职业元数据（id、中文名、颜色、专精列表、slug 映射）
-- `data/aggregation/patch-notes.json` — `[{id,date,title,url,source,specIds[],contentHtml/summary}]`
-- `data/aggregation/nga-threads.json` — `[{id,title,url,author,date,specIds[],digest}]`
-- `data/aggregation/bilibili-videos.json` — `[{bvid,title,url,cover,upName,mid,date,duration}]`
-- `data/admin-config.json` — `{ ngaCutoffDate, currentSeason, bilibiliUps:[{name,mid}] }`
-- 共享组件（由首页代理创建，其他代理直接 import）：`components/ClassCard.tsx`, `components/SpecBadge.tsx`, `components/SiteHeader.tsx`, `components/SiteFooter.tsx`
-- Markdown 渲染统一走 `lib/markdown.ts`（scaffold 提供）；内容读取统一走 `lib/content.ts`
+## Stage 1 — 实现（委派 coder：划线评论开发）
+新建：
+1. `app/api/comments/route.ts` — GET(page) 返回分组评论；POST(page, quote, text, nickname?) 匿名提交（校验+限流+违禁词）；DELETE(page, id) 管理员删除。
+2. `components/HighlightComments.tsx` — 全部交互：划词气泡、评论表单弹层、高亮渲染、评论查看弹层、右下角"评论"浮动按钮（含孤立评论兜底）。
+3. `app/admin/comments/page.tsx` + `app/admin/comments/CommentList.tsx` — 管理端评论列表与删除。
+修改：
+4. `app/specs/[slug]/page.tsx`、`app/guides/[slug]/page.tsx` — 正文容器加 `data-article`，挂载 `<HighlightComments page="...">`。
+5. `app/globals.css` — 高亮/气泡/弹层样式（沿用暗色暖调 base/accent 变量）。
+6. `.gitignore` — 加 `data/comments/`。
 
-## 阶段划分
-- 阶段1（并行）：
-  - A. 项目脚手架 + 设计系统 + 布局 + lib（markdown/content）
-  - B. 内容管线：解析 MD → content/（39 专精 + 通用攻略 + classes.json）
-- 阶段2（并行，依赖阶段1）：
-  - C. 首页 + 职业/专精导航 + 共享卡片组件
-  - D. 专精详情页（章节化 + 版本改动栏目 + NGA帖 + B站视频区块）
-  - E. 管理后台 /admin（Markdown 编辑、图片/视频嵌入、聚合数据管理、参数设置）
-  - F. 聚合脚本（exwind / NGA / bilibili）+ 资讯聚合页
-  - G. 通用攻略页（装备/排行/种族/网站）+ 全站搜索
-- 阶段3：集成审查 + 修复 + `npm run build` 验证 + 去冗余
+## Stage 2 — 验证（Orchestrator 自验，二元门禁）
+- `npm run build` 通过
+- dev server 起服 → curl 测 POST/GET/DELETE 全链路（含限流触发、违禁词拦截、非管理员删除 401）
+- 测试后 taskkill 干净 dev server
+
+## Stage 3 — 部署（Orchestrator 执行）
+- git 提交推送（GitHub 偶发被墙，失败重试）
+- paramiko 上传改动文件 → 服务器 npm run build + pm2 restart wowpvp-guide
+- curl 验证线上 API 与页面
+
+## 行为细则
+- 选中正文 4–200 字符才出现气泡；选区必须在 [data-article] 内。
+- 高亮按 quote 精确匹配（空白归一化），支持跨 DOM 文本节点；重叠跳过；找不到的 quote 不高亮但评论仍列在浮动面板。
+- 昵称可填（≤20字，localStorage 记忆），默认"匿名玩家"；评论 ≤500 字。
+- 限流：同 IP 10 分钟 5 条、每天 30 条（超限返回 429 中文提示）。
+- 时间显示相对时间（x分钟前/x小时前/x天前）。
+- 样式：暗色暖调，高亮用 accent 虚线下划线+评论数小角标，不破坏现有排版与 SpellTooltips（[data-spell-id] 悬停）共存。

@@ -26,3 +26,4 @@ scripts/wago-app.js
 scripts/wago-spell.html
 scripts/fetch*.log
 scripts/resolve*.log
+data/comments/

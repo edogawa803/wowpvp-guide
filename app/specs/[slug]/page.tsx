@@ -12,6 +12,7 @@ import {
 import { markdownToHtml } from "@/lib/markdown";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById, specIconBySlug } from "@/components/icons-manifest";
+import HighlightComments from "@/components/HighlightComments";
 
 /* ============ 聚合数据类型（与数据契约一致） ============ */
 
@@ -300,6 +301,7 @@ export default async function SpecPage({
         <article className="min-w-0 rounded-xl border border-base-700 bg-base-900 px-6 py-7 sm:px-8">
           <div
             className="prose-wow"
+            data-article
             dangerouslySetInnerHTML={{ __html: html }}
           />
         </article>
@@ -511,6 +513,7 @@ export default async function SpecPage({
           </ul>
         </section>
       )}
+      <HighlightComments page={`specs/${slug}`} />
     </div>
   );
 }

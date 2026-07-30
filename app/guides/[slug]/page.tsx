@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllGuideSlugs, getGuideBySlug } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
+import HighlightComments from "@/components/HighlightComments";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -53,7 +54,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
 
       <div className="flex flex-col gap-8 lg:flex-row">
         <article className="min-w-0 flex-1">
-          <div className="prose-wow" dangerouslySetInnerHTML={{ __html: html }} />
+          <div className="prose-wow" data-article dangerouslySetInnerHTML={{ __html: html }} />
           {guide.frontmatter.updated && (
             <p className="mt-8 border-t border-base-700 pt-4 text-xs text-base-400">
               最后更新：{String(guide.frontmatter.updated)}
@@ -83,6 +84,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
           </aside>
         )}
       </div>
+      <HighlightComments page={`guides/${slug}`} />
     </div>
   );
 }
