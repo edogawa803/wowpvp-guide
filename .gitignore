@@ -27,3 +27,4 @@ scripts/wago-spell.html
 scripts/fetch*.log
 scripts/resolve*.log
 data/comments/
+.tmp/

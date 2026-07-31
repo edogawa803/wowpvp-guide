@@ -1,6 +1,6 @@
 # AGENTS.md — 给 AI 的项目上下文（每次新对话先读我）
 
-> 你是接手「魔兽PVP指南」网站的 AI。本文件 + README.md 就是你的全部记忆，
+> 你是接手「魔兽世界PVP竞技场指南」网站的 AI。本文件 + README.md 就是你的全部记忆，
 > 读完即可开始工作，不要推翻已有架构另起炉灶。
 
 ## 一句话现状
@@ -13,8 +13,8 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 1. **启动**：`npm run dev`（dev 脚本是 `scripts/dev-server.mjs` 包装器，负责把 `--host` 翻译成 Next 的 `--hostname`，**不要改回 `next dev`**，否则 Kimi 预览会挂）。双击 `start-dev.bat` 也行。
 2. **Node 环境**：系统 PATH 已配置；若失效，PATH 加 `C:\Users\28293\AppData\Local\Programs\kimi-desktop\resources\resources\runtime`，npm 用 `npm.cmd`，装包用 `--registry=https://registry.npmmirror.com`。
 3. **内容即文件**：攻略在 `content/specs/*.md`（39 篇，八章标准结构：一、种族天赋 二、装备属性 三、核心机制 四、输出循环 五、CD技能解析 六、位置追击与风筝 七、专精对位技巧 八、致胜策略；空章节标 *（待补充）*）和 `content/guides/*.md`（5 篇，含插件指南 addons-guide），改内容不需要动代码。管理员也可在 `/admin` 网页后台编辑（密码在 `data/admin-config.json` 的 adminPassword，默认 `wowpvp-admin`）。
-4. **职业元数据与图标**：`content/meta/classes.json`（13 职业 39 专精，slug 全局唯一）。官方图标已下载到 `public/icons/`（classicon_<class>.jpg + spec_<slug>.jpg），映射在 `components/icons-manifest.ts`，重跑 `scripts/download-icons.mjs` 可补齐/刷新（幂等）。新增专精 = 加 md + classes.json 登记 + 补图标。
-5. **聚合数据**：`data/aggregation/{patch-notes,nga-threads,bilibili-videos}.json`，由 `npm run aggregate` 抓取（exwind 蓝帖 / NGA 刀锋山 / B 站 UP 主），specIds 用 slug。判定参数在 `data/admin-config.json`（ngaCutoffDate 等，后台可改）。`data/skills-table.json` 是全专精关键技能一览表数据（/skills-table 页渲染，已导入腾讯文档真实数据，38/39 专精——源表无防战；更新方式：替换工作区 xlsx 后重跑 `node scripts/import-skills-table.mjs`）。`data/ptr-changes.json` 是 12.1 PTR 前瞻改动数据（/changes 页渲染，通用PVP+32专精 × 6个PTR日期；重跑 `node scripts/import-ptr-changes.mjs` 更新）。插件指南图片在 `public/uploads/addons/`（90 张已压缩，重跑 `python scripts/import-addons-guide.py` 可重新导入）。
+4. **职业元数据与图标**：`content/meta/classes.json`（13 职业 39 专精，slug 全局唯一）。官方图标已下载到 `public/icons/`（classicon_<class>.jpg + spec_<slug>.jpg），映射在 `components/icons-manifest.ts`。专精图标已改为**官方 DBC 数据**（ChrSpecialization.SpellIconFileID → ManifestInterfaceData.FileName → render CDN），重跑 `python scripts/fix-spec-icons.py` 可全部刷新（脚本内含 slug→官方 SpecID 映射，噬灭 DH=1480 按中文名反查）；`scripts/download-icons.mjs` 的旧“猜技能图标”方案已废弃。新增专精 = 加 md + classes.json 登记 + 在 fix-spec-icons.py 加 SpecID 后重跑。
+5. **聚合数据**：`data/aggregation/{patch-notes,nga-threads,bilibili-videos}.json`，由 `npm run aggregate` 抓取（exwind 蓝帖 / NGA 刀锋山精华（recommend=1）/ B 站 UP 主），specIds 用 slug。判定参数在 `data/admin-config.json`（ngaCutoffDate 等，后台可改）。/news 页**展示限量**：exwind 最近 4 条、NGA 精华最近 3 条、B 站按 UP 主分组各取最近 3 个（在 `app/news/page.tsx` 顶部 slice/分组逻辑）。**注意 /news 是构建期静态页，聚合数据更新后必须重新 `npm run build` 才生效**（服务器 cron 聚合后需跟 build+restart）。`data/skills-table.json` 是全专精关键技能一览表数据（/skills-table 页渲染，已导入腾讯文档真实数据，38/39 专精——源表无防战；更新方式：替换工作区 xlsx 后重跑 `node scripts/import-skills-table.mjs`）。`data/ptr-changes.json` 是 12.1 PTR 前瞻改动数据（/changes 页渲染，通用PVP+32专精 × 6个PTR日期；重跑 `node scripts/import-ptr-changes.mjs` 更新）。插件指南图片在 `public/uploads/addons/`（90 张已压缩，重跑 `python scripts/import-addons-guide.py` 可重新导入）。
 6. **统一入口**：Markdown 渲染走 `lib/markdown.ts`（已消毒，只放行 player.bilibili.com 的 iframe）；内容读取走 `lib/content.ts`；后台读写走 `lib/admin.ts`。**不要在新页面里另写解析逻辑**。
 7. **设计系统**：`app/globals.css`，暗色暖调（bg-base-900、border-base-700、accent-400 琥珀、13 个职业色工具类、.prose-wow 排版）。**禁止蓝紫渐变**。
 8. **已知坑**：
@@ -30,6 +30,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 改攻略文字/图片/视频 → 让用户用 `/admin`，或直接编辑 `content/` 下 md
 - 加新专精/新攻略 → content 加 md + classes.json 登记 + `npm run build` 验证
 - 改版式/样式 → 只动 `app/` 页面组件和 `globals.css`，不动 lib
+- 改导航 → `components/SiteHeader.tsx` 的 navItems（当前顺序：首页/职业攻略/装备指南/插件指南/技能一览/近期改动/资讯聚合）；移动端汉堡菜单是客户端组件 `components/MobileNav.tsx`（md 断点切换）
 - 加聚合源 → `scripts/aggregate/` 加脚本，写 JSON 进 `data/aggregation/`，在 `app/news/page.tsx` 加分区
 - 飞书源文档更新 → 替换根目录源 md，重跑 `node scripts/migrate-content.mjs`（会覆盖 content/，先备份后台手改过的内容）
 

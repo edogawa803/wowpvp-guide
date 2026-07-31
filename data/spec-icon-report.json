@@ -1,0 +1,230 @@
+{
+  "death-knight-unholy": {
+    "specId": 252,
+    "specName": "邪恶",
+    "fileId": 135775,
+    "icon": "spell_deathknight_unholypresence"
+  },
+  "death-knight-frost": {
+    "specId": 251,
+    "specName": "冰霜",
+    "fileId": 135773,
+    "icon": "spell_deathknight_frostpresence"
+  },
+  "warrior-arms": {
+    "specId": 71,
+    "specName": "武器",
+    "fileId": 132355,
+    "icon": "ability_warrior_savageblow"
+  },
+  "warrior-fury": {
+    "specId": 72,
+    "specName": "狂怒",
+    "fileId": 132347,
+    "icon": "ability_warrior_innerrage"
+  },
+  "warrior-protection": {
+    "specId": 73,
+    "specName": "防护",
+    "fileId": 132341,
+    "icon": "ability_warrior_defensivestance"
+  },
+  "paladin-holy": {
+    "specId": 65,
+    "specName": "神圣",
+    "fileId": 135920,
+    "icon": "spell_holy_holybolt"
+  },
+  "paladin-protection": {
+    "specId": 66,
+    "specName": "防护",
+    "fileId": 236264,
+    "icon": "ability_paladin_shieldofthetemplar"
+  },
+  "paladin-retribution": {
+    "specId": 70,
+    "specName": "惩戒",
+    "fileId": 135873,
+    "icon": "spell_holy_auraoflight"
+  },
+  "hunter-beast-mastery": {
+    "specId": 253,
+    "specName": "野兽控制",
+    "fileId": 461112,
+    "icon": "ability_hunter_bestialdiscipline"
+  },
+  "hunter-marksmanship": {
+    "specId": 254,
+    "specName": "射击",
+    "fileId": 236179,
+    "icon": "ability_hunter_focusedaim"
+  },
+  "hunter-survival": {
+    "specId": 255,
+    "specName": "生存",
+    "fileId": 461113,
+    "icon": "ability_hunter_camouflage"
+  },
+  "shaman-elemental": {
+    "specId": 262,
+    "specName": "元素",
+    "fileId": 136048,
+    "icon": "spell_nature_lightning"
+  },
+  "shaman-enhancement": {
+    "specId": 263,
+    "specName": "增强",
+    "fileId": 237581,
+    "icon": "spell_shaman_improvedstormstrike"
+  },
+  "shaman-restoration": {
+    "specId": 264,
+    "specName": "恢复",
+    "fileId": 136052,
+    "icon": "spell_nature_magicimmunity"
+  },
+  "evoker-devastation": {
+    "specId": 1467,
+    "specName": "湮灭",
+    "fileId": 4511811,
+    "icon": "classicon_evoker_devastation"
+  },
+  "evoker-preservation": {
+    "specId": 1468,
+    "specName": "恩护",
+    "fileId": 4511812,
+    "icon": "classicon_evoker_preservation"
+  },
+  "evoker-augmentation": {
+    "specId": 1473,
+    "specName": "增辉",
+    "fileId": 5198700,
+    "icon": "classicon_evoker_augmentation"
+  },
+  "druid-balance": {
+    "specId": 102,
+    "specName": "平衡",
+    "fileId": 136096,
+    "icon": "spell_nature_starfall"
+  },
+  "druid-feral": {
+    "specId": 103,
+    "specName": "野性",
+    "fileId": 132115,
+    "icon": "ability_druid_catform"
+  },
+  "druid-guardian": {
+    "specId": 104,
+    "specName": "守护",
+    "fileId": 132276,
+    "icon": "ability_racial_bearform"
+  },
+  "druid-restoration": {
+    "specId": 105,
+    "specName": "恢复",
+    "fileId": 136041,
+    "icon": "spell_nature_healingtouch"
+  },
+  "rogue-assassination": {
+    "specId": 259,
+    "specName": "奇袭",
+    "fileId": 236270,
+    "icon": "ability_rogue_deadlybrew"
+  },
+  "rogue-outlaw": {
+    "specId": 260,
+    "specName": "狂徒",
+    "fileId": 236286,
+    "icon": "ability_rogue_waylay"
+  },
+  "rogue-subtlety": {
+    "specId": 261,
+    "specName": "敏锐",
+    "fileId": 132320,
+    "icon": "ability_stealth"
+  },
+  "demon-hunter-havoc": {
+    "specId": 577,
+    "specName": "浩劫",
+    "fileId": 1247264,
+    "icon": "ability_demonhunter_specdps"
+  },
+  "monk-windwalker": {
+    "specId": 269,
+    "specName": "踏风",
+    "fileId": 608953,
+    "icon": "spell_monk_windwalker_spec"
+  },
+  "monk-mistweaver": {
+    "specId": 270,
+    "specName": "织雾",
+    "fileId": 608952,
+    "icon": "spell_monk_mistweaver_spec"
+  },
+  "monk-fistweaver": {
+    "specId": 270,
+    "specName": "织雾",
+    "fileId": 608952,
+    "icon": "spell_monk_mistweaver_spec"
+  },
+  "mage-fire": {
+    "specId": 63,
+    "specName": "火焰",
+    "fileId": 135810,
+    "icon": "spell_fire_firebolt02"
+  },
+  "mage-frost": {
+    "specId": 64,
+    "specName": "冰霜",
+    "fileId": 135846,
+    "icon": "spell_frost_frostbolt02"
+  },
+  "warlock-affliction": {
+    "specId": 265,
+    "specName": "痛苦",
+    "fileId": 136145,
+    "icon": "spell_shadow_deathcoil"
+  },
+  "warlock-demonology": {
+    "specId": 266,
+    "specName": "恶魔学识",
+    "fileId": 136172,
+    "icon": "spell_shadow_metamorphosis"
+  },
+  "warlock-destruction": {
+    "specId": 267,
+    "specName": "毁灭",
+    "fileId": 136186,
+    "icon": "spell_shadow_rainoffire"
+  },
+  "priest-discipline-oracle": {
+    "specId": 256,
+    "specName": "戒律",
+    "fileId": 135940,
+    "icon": "spell_holy_powerwordshield"
+  },
+  "priest-discipline-voidweaver": {
+    "specId": 256,
+    "specName": "戒律",
+    "fileId": 135940,
+    "icon": "spell_holy_powerwordshield"
+  },
+  "priest-holy": {
+    "specId": 257,
+    "specName": "神圣",
+    "fileId": 237542,
+    "icon": "spell_holy_guardianspirit"
+  },
+  "priest-shadow": {
+    "specId": 258,
+    "specName": "暗影",
+    "fileId": 136207,
+    "icon": "spell_shadow_shadowwordpain"
+  },
+  "demon-hunter-devourer": {
+    "specId": 1480,
+    "specName": "噬灭",
+    "fileId": 7455385,
+    "icon": "classicon_demonhunter_void"
+  }
+}

@@ -6,8 +6,8 @@ import SpellTooltips from "@/components/SpellTooltips";
 
 export const metadata: Metadata = {
   title: {
-    default: "魔兽PVP指南",
-    template: "%s | 魔兽PVP指南",
+    default: "魔兽世界PVP竞技场指南",
+    template: "%s | 魔兽世界PVP竞技场指南",
   },
   description:
     "中文魔兽世界 PVP 攻略网站：12.1 至暗之夜 S2 赛季全专精指南、蓝帖改动、NGA 精华帖与 B 站视频聚合。",

@@ -35,10 +35,10 @@ export default function HomePage() {
       <section className="rounded-xl border border-base-700 bg-base-900 px-6 py-12 text-center sm:py-16">
         <p className="inline-flex items-center gap-2 rounded-full border border-accent-600/40 bg-accent-600/10 px-4 py-1 text-xs font-medium tracking-widest text-accent-300">
           <span className="h-1.5 w-1.5 rounded-full bg-accent-400" />
-          12.1 至暗之夜 · 第 1 赛季
+          12.1 至暗之夜 · 第 2 赛季
         </p>
         <h1 className="mt-6 text-3xl font-bold tracking-wide text-base-100 sm:text-4xl">
-          魔兽<span className="text-accent-400">PVP</span>指南
+          魔兽世界<span className="text-accent-400">PVP</span>竞技场指南
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-base-400 sm:text-base">
           中文魔兽世界 PVP 攻略站：覆盖 {classes.length} 个职业、{specCount}{" "}

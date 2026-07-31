@@ -21,11 +21,14 @@ const UA =
 
 /** 多个候选入口：bbs.nga.cn 与镜像域名，__output=8 JSON 接口与 lite=js */
 const CANDIDATE_URLS = [
+  "https://bbs.nga.cn/thread.php?fid=272&recommend=1&order_by=postdatedesc&admin=1&__output=8",
+  "https://ngabbs.com/thread.php?fid=272&recommend=1&order_by=postdatedesc&admin=1&__output=8",
+  "https://nga.178.com/thread.php?fid=272&recommend=1&order_by=postdatedesc&admin=1&__output=8",
+  "https://bbs.nga.cn/thread.php?fid=272&recommend=1&order_by=postdatedesc&admin=1&lite=js",
+  "https://ngabbs.com/thread.php?fid=272&recommend=1&order_by=postdatedesc&admin=1&lite=js",
+  // 兜底：不带精华过滤的版块列表
   "https://bbs.nga.cn/thread.php?fid=272&__output=8",
   "https://ngabbs.com/thread.php?fid=272&__output=8",
-  "https://nga.178.com/thread.php?fid=272&__output=8",
-  "https://bbs.nga.cn/thread.php?fid=272&lite=js",
-  "https://ngabbs.com/thread.php?fid=272&lite=js",
 ];
 
 function readConfig() {

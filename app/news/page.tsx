@@ -136,10 +136,28 @@ function SpecBadges({
 
 export default function NewsPage() {
   const config = readJsonSafe<AdminConfig>("data/admin-config.json", {});
-  const patchNotes = readArray<PatchNote>("data/aggregation/patch-notes.json");
-  const ngaThreads = readArray<NgaThread>("data/aggregation/nga-threads.json");
+  // exwind 只展示最近 4 条；NGA 精华帖展示最近 3 条
+  const patchNotes = readArray<PatchNote>("data/aggregation/patch-notes.json").slice(0, 4);
+  const ngaThreads = readArray<NgaThread>("data/aggregation/nga-threads.json").slice(0, 3);
   const biliVideos = readArray<BiliVideo>("data/aggregation/bilibili-videos.json");
   const nameMap = buildSpecNameMap();
+
+  // B站：按 UP 主分组，每位 UP 主取最近 3 个视频
+  const biliGroups: { upName: string; videos: BiliVideo[] }[] = [];
+  const byUp = new Map<string, BiliVideo[]>();
+  for (const v of biliVideos) {
+    const key = v.upName || "未知UP主";
+    if (!byUp.has(key)) byUp.set(key, []);
+    byUp.get(key)!.push(v);
+  }
+  for (const [upName, videos] of byUp) {
+    videos.sort((a, b) => (a.date < b.date ? 1 : -1));
+    biliGroups.push({ upName, videos: videos.slice(0, 3) });
+  }
+  // UP 组按各自最新视频日期排序
+  biliGroups.sort((a, b) =>
+    (a.videos[0]?.date || "") < (b.videos[0]?.date || "") ? 1 : -1
+  );
 
   return (
     <div className="space-y-10">
@@ -185,7 +203,7 @@ export default function NewsPage() {
       <section className="space-y-4">
         <SectionHeader
           title="职业版本改动"
-          desc="来自 exwind 的蓝帖与热修，自动标记相关专精。"
+          desc="来自 exwind 的蓝帖与热修，展示最近 4 条并自动标记相关专精。"
         />
         {patchNotes.length === 0 ? (
           <EmptyHint />
@@ -225,7 +243,7 @@ export default function NewsPage() {
       <section className="space-y-4">
         <SectionHeader
           title="NGA 刀锋山精华帖"
-          desc="刀锋山竞技场版块精华讨论，按判定起始日期筛选。"
+          desc="刀锋山竞技场版块最近 3 篇精华帖，按判定起始日期筛选。"
         />
         {ngaThreads.length === 0 ? (
           <EmptyHint />
@@ -257,57 +275,65 @@ export default function NewsPage() {
         )}
       </section>
 
-      {/* 分区三：B站 UP 主更新 */}
-      <section className="space-y-4">
+      {/* 分区三：B站 UP 主更新（每位 UP 主最近 3 个视频） */}
+      <section className="space-y-6">
         <SectionHeader
           title="B站 UP 主更新"
-          desc="关注 UP 主的最新 PVP 视频。"
+          desc="关注 UP 主的最新 PVP 视频，每位展示最近 3 个。"
         />
-        {biliVideos.length === 0 ? (
+        {biliGroups.length === 0 ? (
           <EmptyHint />
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {biliVideos.map((video) => (
-              <a
-                key={video.bvid}
-                href={video.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group overflow-hidden rounded-lg border border-base-700 bg-base-900 transition-colors hover:border-accent-400/60 hover:bg-base-800"
-              >
-                {video.cover ? (
-                  <div className="relative aspect-video w-full overflow-hidden bg-base-800">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={video.cover}
-                      alt={video.title}
-                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                    />
-                    {video.duration && (
-                      <span className="absolute bottom-1.5 right-1.5 rounded bg-black/70 px-1.5 py-0.5 text-xs text-base-100">
-                        {video.duration}
-                      </span>
+          biliGroups.map((group) => (
+            <div key={group.upName} className="space-y-3">
+              <h3 className="flex items-center gap-2 text-base font-semibold text-base-100">
+                <span className="inline-block h-3.5 w-1 rounded-full bg-accent-500" />
+                {group.upName}
+              </h3>
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {group.videos.map((video) => (
+                  <a
+                    key={video.bvid}
+                    href={video.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group overflow-hidden rounded-lg border border-base-700 bg-base-900 transition-colors hover:border-accent-400/60 hover:bg-base-800"
+                  >
+                    {video.cover ? (
+                      <div className="relative aspect-video w-full overflow-hidden bg-base-800">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={video.cover}
+                          alt={video.title}
+                          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          loading="lazy"
+                          referrerPolicy="no-referrer"
+                        />
+                        {video.duration && (
+                          <span className="absolute bottom-1.5 right-1.5 rounded bg-black/70 px-1.5 py-0.5 text-xs text-base-100">
+                            {video.duration}
+                          </span>
+                        )}
+                      </div>
+                    ) : (
+                      <div className="flex aspect-video w-full items-center justify-center bg-base-800 text-sm text-base-400">
+                        无封面
+                      </div>
                     )}
-                  </div>
-                ) : (
-                  <div className="flex aspect-video w-full items-center justify-center bg-base-800 text-sm text-base-400">
-                    无封面
-                  </div>
-                )}
-                <div className="space-y-2 p-4">
-                  <h3 className="line-clamp-2 text-sm font-semibold text-base-100 transition-colors group-hover:text-accent-400">
-                    {video.title}
-                  </h3>
-                  <div className="flex items-center justify-between text-xs text-base-400">
-                    <span className="text-accent-400">{video.upName}</span>
-                    <time>{video.date}</time>
-                  </div>
-                </div>
-              </a>
-            ))}
-          </div>
+                    <div className="space-y-2 p-4">
+                      <h4 className="line-clamp-2 text-sm font-semibold text-base-100 transition-colors group-hover:text-accent-400">
+                        {video.title}
+                      </h4>
+                      <div className="flex items-center justify-between text-xs text-base-400">
+                        <span className="text-accent-400">{video.upName}</span>
+                        <time>{video.date}</time>
+                      </div>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))
         )}
       </section>
     </div>
