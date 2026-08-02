@@ -10,6 +10,7 @@ interface HlComment {
   text: string;
   nickname: string;
   ts: number;
+  likes: number;
 }
 
 interface QuoteGroup {
@@ -47,6 +48,33 @@ function relativeTime(ts: number): string {
 
 function truncate(s: string, n: number): string {
   return s.length > n ? s.slice(0, n) + "…" : s;
+}
+
+/* ---- 点赞状态（localStorage，每浏览器每评论一次，可再点取消） ---- */
+
+const LIKES_KEY = "hl_likes";
+
+function readLikedIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(LIKES_KEY);
+    const arr: unknown = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? (arr as string[]) : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function writeLikedIds(ids: Set<string>) {
+  try {
+    localStorage.setItem(LIKES_KEY, JSON.stringify([...ids]));
+  } catch {
+    // 隐私模式等场景静默失败
+  }
+}
+
+/** 组内评论排序：赞数降序，同赞按时间升序 */
+function sortByLikes(cs: HlComment[]): HlComment[] {
+  return [...cs].sort((a, b) => b.likes - a.likes || a.ts - b.ts);
 }
 
 /* ---- 正文文本节点遍历 ---- */
@@ -179,8 +207,15 @@ export default function HighlightComments({ page }: { page: string }) {
   const [text, setText] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [toast, setToast] = useState("");
+  const [likedIds, setLikedIds] = useState<Set<string>>(new Set());
+  const [liking, setLiking] = useState<string | null>(null);
   const containerRef = useRef<HTMLElement | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // 首次挂载读取本机已点赞记录
+  useEffect(() => {
+    setLikedIds(readLikedIds());
+  }, []);
 
   const total = groups.reduce((n, g) => n + g.comments.length, 0);
 
@@ -343,6 +378,64 @@ export default function HighlightComments({ page }: { page: string }) {
     }
   };
 
+  /* ---- 点赞 / 取消点赞（乐观更新，失败回滚） ---- */
+  const toggleLike = async (c: HlComment) => {
+    if (liking) return;
+    const liked = likedIds.has(c.id);
+    const delta = liked ? -1 : 1;
+    setLiking(c.id);
+    // 乐观更新
+    const prevGroups = groups;
+    setGroups((gs) =>
+      gs.map((g) => ({
+        ...g,
+        comments: g.comments.map((x) =>
+          x.id === c.id ? { ...x, likes: Math.max(0, x.likes + delta) } : x
+        ),
+      }))
+    );
+    const nextIds = new Set(likedIds);
+    if (liked) nextIds.delete(c.id);
+    else nextIds.add(c.id);
+    setLikedIds(nextIds);
+    writeLikedIds(nextIds);
+    try {
+      const res = await fetch("/api/comments", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ page, id: c.id, delta }),
+      });
+      const data = (await res.json()) as {
+        ok?: boolean;
+        likes?: number;
+        error?: string;
+      };
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "点赞失败");
+      }
+      // 以服务器返回的赞数为准
+      setGroups((gs) =>
+        gs.map((g) => ({
+          ...g,
+          comments: g.comments.map((x) =>
+            x.id === c.id ? { ...x, likes: data.likes ?? x.likes } : x
+          ),
+        }))
+      );
+    } catch (err) {
+      // 回滚
+      setGroups(prevGroups);
+      const rb = new Set(nextIds);
+      if (liked) rb.add(c.id);
+      else rb.delete(c.id);
+      setLikedIds(rb);
+      writeLikedIds(rb);
+      showToast(err instanceof Error ? err.message : "网络异常，点赞失败");
+    } finally {
+      setLiking(null);
+    }
+  };
+
   /* ---- 面板点击组：滚动 + 闪烁 + 打开弹层 ---- */
   const jumpToGroup = (g: QuoteGroup) => {
     setPanelOpen(false);
@@ -435,13 +528,24 @@ export default function HighlightComments({ page }: { page: string }) {
               </div>
             ) : (
               <ul className="hl-comment-list">
-                {(modalGroup?.comments ?? []).map((c) => (
+                {sortByLikes(modalGroup?.comments ?? []).map((c) => (
                   <li key={c.id} className="hl-comment-item">
                     <div className="hl-comment-meta">
                       <span className="hl-comment-nick">{c.nickname}</span>
                       <span className="hl-comment-time">
                         {relativeTime(c.ts)}
                       </span>
+                      <button
+                        type="button"
+                        className={`hl-like-btn${
+                          likedIds.has(c.id) ? " hl-like-btn-liked" : ""
+                        }`}
+                        disabled={liking === c.id}
+                        onClick={() => toggleLike(c)}
+                        aria-label={likedIds.has(c.id) ? "取消点赞" : "点赞"}
+                      >
+                        👍 {c.likes > 0 ? c.likes : ""}
+                      </button>
                     </div>
                     <p className="hl-comment-text">{c.text}</p>
                   </li>
@@ -476,29 +580,42 @@ export default function HighlightComments({ page }: { page: string }) {
               </button>
             </div>
             <ul className="hl-drawer-list">
-              {groups.map((g) => {
-                const latest = g.comments[g.comments.length - 1];
-                return (
-                  <li key={g.quote}>
-                    <button
-                      type="button"
-                      className="hl-drawer-group"
-                      onClick={() => jumpToGroup(g)}
-                    >
-                      <p className="hl-drawer-quote">
-                        {truncate(g.quote, 60)}
-                        {g.orphaned && (
-                          <span className="hl-orphan-tag">原文已更新</span>
-                        )}
-                      </p>
-                      <p className="hl-drawer-summary">
-                        {g.comments.length} 条评论 · {latest.nickname}：
-                        {truncate(latest.text, 40)}
-                      </p>
-                    </button>
-                  </li>
-                );
-              })}
+              {[...groups]
+                .sort((a, b) => {
+                  const la = a.comments.reduce((n, c) => n + c.likes, 0);
+                  const lb = b.comments.reduce((n, c) => n + c.likes, 0);
+                  if (lb !== la) return lb - la;
+                  return (
+                    (b.comments[b.comments.length - 1]?.ts ?? 0) -
+                    (a.comments[a.comments.length - 1]?.ts ?? 0)
+                  );
+                })
+                .map((g) => {
+                  // 摘要展示该组获赞最多的评论
+                  const top = sortByLikes(g.comments)[0];
+                  const groupLikes = g.comments.reduce((n, c) => n + c.likes, 0);
+                  return (
+                    <li key={g.quote}>
+                      <button
+                        type="button"
+                        className="hl-drawer-group"
+                        onClick={() => jumpToGroup(g)}
+                      >
+                        <p className="hl-drawer-quote">
+                          {truncate(g.quote, 60)}
+                          {g.orphaned && (
+                            <span className="hl-orphan-tag">原文已更新</span>
+                          )}
+                        </p>
+                        <p className="hl-drawer-summary">
+                          {g.comments.length} 条评论
+                          {groupLikes > 0 && ` · 👍${groupLikes}`} ·{" "}
+                          {top.nickname}：{truncate(top.text, 40)}
+                        </p>
+                      </button>
+                    </li>
+                  );
+                })}
               {groups.length === 0 && (
                 <li className="hl-comment-empty">还没有划线评论，选中正文文字试试</li>
               )}

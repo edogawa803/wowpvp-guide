@@ -16,6 +16,7 @@ interface Comment {
   text: string;
   nickname: string;
   ts: number;
+  likes: number;
 }
 
 function readJsonFile<T>(filePath: string, fallback: T): T {
@@ -45,7 +46,12 @@ function commentsFile(page: string): string {
 
 function readComments(page: string): Comment[] {
   const data = readJsonFile<unknown>(commentsFile(page), []);
-  return Array.isArray(data) ? (data as Comment[]) : [];
+  if (!Array.isArray(data)) return [];
+  // 旧数据没有 likes 字段，读取时补 0
+  return (data as Comment[]).map((c) => ({
+    ...c,
+    likes: typeof c.likes === "number" && c.likes > 0 ? Math.floor(c.likes) : 0,
+  }));
 }
 
 function writeComments(page: string, comments: Comment[]): void {
@@ -81,6 +87,23 @@ const ipRecords = new Map<string, IpRecord>();
 const TEN_MIN = 10 * 60 * 1000;
 const DAY_LIMIT = 30;
 const BURST_LIMIT = 5;
+
+/* 点赞限流更宽松：10 分钟 60 次 */
+const likeRecords = new Map<string, number[]>();
+const LIKE_BURST_LIMIT = 60;
+
+function likeRateLimitError(ip: string): string | null {
+  const now = Date.now();
+  let rec = likeRecords.get(ip) ?? [];
+  rec = rec.filter((t) => now - t < TEN_MIN);
+  if (rec.length >= LIKE_BURST_LIMIT) {
+    likeRecords.set(ip, rec);
+    return "点赞太频繁了，请稍后再试";
+  }
+  rec.push(now);
+  likeRecords.set(ip, rec);
+  return null;
+}
 
 function clientIp(req: Request): string {
   const fwd = req.headers.get("x-forwarded-for");
@@ -189,6 +212,7 @@ export async function POST(req: Request) {
     text: text.trim(),
     nickname,
     ts: Date.now(),
+    likes: 0,
   };
   const comments = readComments(page);
   comments.push(comment);
@@ -215,4 +239,39 @@ export async function DELETE(req: Request) {
   }
   writeComments(page, next);
   return NextResponse.json({ ok: true });
+}
+
+/* ============ PATCH /api/comments  body: { page, id, delta: 1 | -1 }（点赞/取消） ============ */
+
+export async function PATCH(req: Request) {
+  let body: { page?: unknown; id?: unknown; delta?: unknown };
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: "请求体非法" }, { status: 400 });
+  }
+  const { page, id, delta } = body;
+  if (typeof page !== "string" || !isValidPage(page)) {
+    return NextResponse.json({ error: "page 参数非法" }, { status: 400 });
+  }
+  if (typeof id !== "string" || !id) {
+    return NextResponse.json({ error: "id 参数非法" }, { status: 400 });
+  }
+  if (delta !== 1 && delta !== -1) {
+    return NextResponse.json({ error: "delta 只能是 1 或 -1" }, { status: 400 });
+  }
+
+  const rl = likeRateLimitError(clientIp(req));
+  if (rl) {
+    return NextResponse.json({ error: rl }, { status: 429 });
+  }
+
+  const comments = readComments(page);
+  const target = comments.find((c) => c.id === id);
+  if (!target) {
+    return NextResponse.json({ error: "评论不存在" }, { status: 404 });
+  }
+  target.likes = Math.max(0, target.likes + delta);
+  writeComments(page, comments);
+  return NextResponse.json({ ok: true, likes: target.likes });
 }

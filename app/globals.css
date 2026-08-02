@@ -486,6 +486,37 @@ body {
   margin-bottom: 2px;
 }
 
+.hl-like-btn {
+  margin-left: auto;
+  flex-shrink: 0;
+  border: 1px solid var(--color-base-600, #4a4038);
+  background: transparent;
+  color: var(--color-base-400, #a89e90);
+  border-radius: 999px;
+  padding: 1px 10px;
+  font-size: 12px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.hl-like-btn:hover:not(:disabled) {
+  color: var(--color-accent-400, #e8a33d);
+  border-color: var(--color-accent-500, #c9842b);
+}
+
+.hl-like-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.hl-like-btn-liked,
+.hl-like-btn-liked:hover:not(:disabled) {
+  color: #1a1512;
+  background: var(--color-accent-400, #e8a33d);
+  border-color: var(--color-accent-400, #e8a33d);
+}
+
 .hl-comment-nick {
   font-weight: 600;
   color: #efd8a0;

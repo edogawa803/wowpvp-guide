@@ -9,6 +9,7 @@ export interface AdminComment {
   text: string;
   nickname: string;
   ts: number;
+  likes: number;
 }
 
 function truncate(s: string, n: number): string {
@@ -85,6 +86,9 @@ export default function CommentList({
             </a>
             <span className="text-base-300">{c.nickname}</span>
             <time>{formatTime(c.ts)}</time>
+            <span className="rounded bg-base-700 px-1.5 py-0.5 text-accent-400">
+              👍 {c.likes ?? 0}
+            </span>
             <button
               type="button"
               disabled={deleting === c.id}

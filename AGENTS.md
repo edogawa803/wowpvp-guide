@@ -48,8 +48,8 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 ## 划线评论（匿名划词评论）
 
 - 用法：攻略正文（`[data-article]` 区域）选中 4–200 字 → 气泡 → 写评论（昵称可选，默认"匿名玩家"，存 localStorage）；高亮带角标，点击看该处评论；右下角浮动按钮开全部评论抽屉；原文改动后孤立高亮标"原文已更新"。
-- API：`app/api/comments/route.ts` — GET(?page=specs/xxx) / POST{page,quote,text,nickname?} / DELETE(?page&id，需管理员 cookie)。page 白名单正则 `^(specs|guides)/[a-z0-9][a-z0-9-]*$`；quote 4–200、text 1–500、昵称≤20。
+- API：`app/api/comments/route.ts` — GET(?page=specs/xxx) / POST{page,quote,text,nickname?} / PATCH{page,id,delta:±1}（点赞/取消，独立宽松限流 10 分钟 60 次）/ DELETE(?page&id，需管理员 cookie)。page 白名单正则 `^(specs|guides)/[a-z0-9][a-z0-9-]*$`；quote 4–200、text 1–500、昵称≤20。评论含 likes 字段，旧数据读取时自动补 0。
 - 数据存服务器 `data/comments/<pageKey>.json`（`/` 换成 `--`），运行期生成、不入 git（.gitignore 已排除）、部署不覆盖。PM2 重启后内存限流清零（可接受）。
-- 限流/违禁词在 route.ts 顶部常量（IP 10 分钟 5 条 + 每天 30 条；违禁词表含代练/外挂/博彩等）。
-- 前端组件 `components/HighlightComments.tsx`：划词气泡、跨 DOM 节点高亮（归一化空白匹配、splitText 包裹 sup.hl-count 角标、unwrap 重建）、抽屉。样式 globals.css `.hl-*`；z-index 9000，低于 spell-tip-card 的 9999，与技能 tooltip 共存（只操作文本节点，不用 innerHTML）。
-- 管理入口：`/admin/comments`（未登录 307 到 /admin），可按页删除评论。部署用 `python scripts/deploy-comments.py`。
+- 限流/违禁词在 route.ts 顶部常量（评论 IP 10 分钟 5 条 + 每天 30 条；点赞 10 分钟 60 次；违禁词表含代练/外挂/博彩等）。
+- 前端组件 `components/HighlightComments.tsx`：划词气泡、跨 DOM 节点高亮（归一化空白匹配、splitText 包裹 sup.hl-count 角标、unwrap 重建）、抽屉。点赞：localStorage `hl_likes` 记录已赞 id（每浏览器每评论一次、可再点取消），乐观更新失败回滚；**组内评论按赞数降序（同赞按时间），抽屉分组按组总赞数降序**，摘要显示获赞最多的评论。样式 globals.css `.hl-*`（点赞按钮 `.hl-like-btn`）；z-index 9000，低于 spell-tip-card 的 9999，与技能 tooltip 共存（只操作文本节点，不用 innerHTML）。
+- 管理入口：`/admin/comments`（未登录 307 到 /admin），按赞数排序、可删除。部署用 `python scripts/deploy-likes.py`（或旧的 deploy-comments.py）。

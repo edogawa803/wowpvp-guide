@@ -32,13 +32,17 @@ function readAllComments(): AdminComment[] {
       );
       if (!Array.isArray(parsed)) continue;
       for (const c of parsed as Omit<AdminComment, "page">[]) {
-        if (c && typeof c.id === "string") all.push({ ...c, page });
+        if (c && typeof c.id === "string")
+          all.push({ ...c, likes: typeof c.likes === "number" ? c.likes : 0, page });
       }
     } catch {
       // 损坏文件跳过
     }
   }
-  return all.sort((a, b) => b.ts - a.ts).slice(0, 300);
+  // 点赞数降序，同赞按时间倒序
+  return all
+    .sort((a, b) => b.likes - a.likes || b.ts - a.ts)
+    .slice(0, 300);
 }
 
 export default async function AdminCommentsPage() {
@@ -59,7 +63,7 @@ export default async function AdminCommentsPage() {
         </Link>
       </div>
       <p className="text-sm text-base-400">
-        共 {comments.length} 条（按时间倒序，最多显示 300 条）
+        共 {comments.length} 条（按点赞数排序，最多显示 300 条）
       </p>
       <CommentList initialComments={comments} />
     </div>
