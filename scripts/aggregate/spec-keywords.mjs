@@ -1,5 +1,5 @@
 /**
- * 39 个专精的关键词映射表 + 文本匹配函数。
+ * 专精的关键词映射表 + 文本匹配函数。
  * 键使用 content/meta/classes.json 中的 slug（如 death-knight-unholy），
  * 保证跨职业唯一（specId 如 frost / holy / protection 在不同职业间重复）。
  * 聚合数据中的 specIds 字段存的就是这些 slug，
@@ -24,13 +24,11 @@ export const SPEC_KEYWORDS = {
   ],
   "warrior-fury": ["狂暴战", "狂暴战士", "fury warrior", "fury"],
   "warrior-arms": ["武器战", "武器战士", "arms warrior", "arms"],
-  "warrior-protection": ["防战", "防护战士", "protection warrior", "prot warrior"],
   "paladin-retribution": [
     "惩戒骑", "惩戒圣骑士", "惩戒",
     "retribution paladin", "retribution", "ret paladin",
   ],
   "paladin-holy": ["奶骑", "神圣圣骑士", "holy paladin"],
-  "paladin-protection": ["防骑", "防护圣骑士", "protection paladin", "prot paladin"],
   "hunter-beast-mastery": [
     "兽王猎", "野兽控制猎人", "野兽控制", "兽王",
     "beast mastery", "beast-mastery", "bm hunter",
@@ -44,7 +42,6 @@ export const SPEC_KEYWORDS = {
     "restoration shaman", "resto shaman",
   ],
   "evoker-devastation": ["湮灭唤魔师", "湮灭", "devastation evoker", "devastation"],
-  "evoker-augmentation": ["增辉唤魔师", "增辉", "augmentation"],
   "evoker-preservation": ["恩护唤魔师", "恩护", "奶龙", "preservation"],
   "druid-balance": ["平衡德", "平衡德鲁伊", "鸟德", "咕咕", "balance druid", "balance"],
   "druid-feral": ["野德", "野性德鲁伊", "猫德", "feral"],
@@ -52,7 +49,6 @@ export const SPEC_KEYWORDS = {
     "奶德", "恢复德", "恢复德鲁伊",
     "restoration druid", "resto druid",
   ],
-  "druid-guardian": ["熊德", "守护德鲁伊", "熊t", "guardian"],
   "rogue-subtlety": ["敏锐贼", "敏锐潜行者", "敏锐", "subtlety", "sub rogue"],
   "rogue-assassination": [
     "奇袭贼", "奇袭潜行者", "刺杀贼", "奇袭",
@@ -62,8 +58,7 @@ export const SPEC_KEYWORDS = {
   "demon-hunter-devourer": ["噬灭恶魔猎手", "噬灭", "devourer"],
   "demon-hunter-havoc": ["浩劫恶魔猎手", "浩劫", "havoc"],
   "monk-windwalker": ["踏风武僧", "踏风", "windwalker"],
-  "monk-mistweaver": ["织雾武僧", "织雾", "龙僧", "奶僧", "mistweaver"],
-  "monk-fistweaver": ["鹤僧", "fistweaver"],
+  "monk-mistweaver": ["织雾武僧", "织雾", "龙僧", "鹤僧", "奶僧", "mistweaver", "fistweaver"],
   "mage-frost": ["冰法", "冰霜法师", "frost mage"],
   "mage-fire": ["火法", "火焰法师", "fire mage"],
   "mage-arcane": ["奥法", "奥术法师", "arcane mage", "arcane"],
@@ -72,14 +67,13 @@ export const SPEC_KEYWORDS = {
   "warlock-demonology": ["恶魔术", "恶魔术士", "demonology"],
   "priest-shadow": ["暗牧", "暗影牧师", "shadow priest", "shadow"],
   "priest-holy": ["神牧", "神圣牧师", "holy priest"],
-  "priest-discipline-oracle": [
-    "戒律牧", "戒律牧师", "白戒律", "神谕者",
-    "discipline priest", "discipline", "oracle",
+  "priest-discipline": [
+    "戒律牧", "戒律牧师", "白戒律", "黑戒律", "神谕者", "虚空编织者",
+    "discipline priest", "discipline", "oracle", "voidweaver",
   ],
-  "priest-discipline-voidweaver": ["黑戒律", "虚空编织者", "voidweaver"],
 };
 
-/* ---- 启动时与 content/meta/classes.json 对照，确保覆盖全部 39 个专精 ---- */
+/* ---- 启动时与 content/meta/classes.json 对照，确保覆盖全部专精 ---- */
 function loadClassMeta() {
   try {
     const raw = fs.readFileSync(

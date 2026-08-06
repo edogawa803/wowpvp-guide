@@ -34,12 +34,6 @@
         "slug": "warrior-arms",
         "name": "武器战士",
         "role": "dps"
-      },
-      {
-        "specId": "protection",
-        "slug": "warrior-protection",
-        "name": "防护战士",
-        "role": "tank"
       }
     ]
   },
@@ -59,12 +53,6 @@
         "slug": "paladin-holy",
         "name": "神圣圣骑士",
         "role": "healer"
-      },
-      {
-        "specId": "protection",
-        "slug": "paladin-protection",
-        "name": "防护圣骑士",
-        "role": "tank"
       }
     ]
   },
@@ -130,12 +118,6 @@
         "role": "dps"
       },
       {
-        "specId": "augmentation",
-        "slug": "evoker-augmentation",
-        "name": "增辉唤魔师",
-        "role": "dps"
-      },
-      {
         "specId": "preservation",
         "slug": "evoker-preservation",
         "name": "恩护唤魔师",
@@ -165,12 +147,6 @@
         "slug": "druid-restoration",
         "name": "恢复德鲁伊",
         "role": "healer"
-      },
-      {
-        "specId": "guardian",
-        "slug": "druid-guardian",
-        "name": "守护德鲁伊",
-        "role": "tank"
       }
     ]
   },
@@ -232,13 +208,7 @@
       {
         "specId": "mistweaver",
         "slug": "monk-mistweaver",
-        "name": "织雾武僧（龙僧）",
-        "role": "healer"
-      },
-      {
-        "specId": "fistweaver",
-        "slug": "monk-fistweaver",
-        "name": "织雾武僧（鹤僧）",
+        "name": "织雾武僧",
         "role": "healer"
       }
     ]
@@ -311,15 +281,9 @@
         "role": "healer"
       },
       {
-        "specId": "discipline-oracle",
-        "slug": "priest-discipline-oracle",
-        "name": "戒律牧师（神谕者·白戒律）",
-        "role": "healer"
-      },
-      {
-        "specId": "discipline-voidweaver",
-        "slug": "priest-discipline-voidweaver",
-        "name": "戒律牧师（虚空编织者·黑戒律）",
+        "specId": "discipline",
+        "slug": "priest-discipline",
+        "name": "戒律牧师",
         "role": "healer"
       }
     ]
