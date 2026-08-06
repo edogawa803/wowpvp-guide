@@ -33,6 +33,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 改导航 → `components/SiteHeader.tsx` 的 navItems（当前顺序：首页/职业攻略/装备指南/插件指南/技能一览/近期改动/资讯聚合）；移动端汉堡菜单是客户端组件 `components/MobileNav.tsx`（md 断点切换）
 - 加聚合源 → `scripts/aggregate/` 加脚本，写 JSON 进 `data/aggregation/`，在 `app/news/page.tsx` 加分区
 - 飞书源文档更新 → 替换根目录源 md，重跑 `node scripts/migrate-content.mjs`（会覆盖 content/，先备份后台手改过的内容）
+- 飞书在线文档按章导入（推荐，不再靠手动导出 md）→ 用 lark-cli（本地安装在 `.tmp/larkcli/`，`node .tmp/larkcli/scripts/run.js`，已完成应用配置+bot 授权，配置在 ~/.config/lark-cli；二进制重装见 install.js 手动解压流程，npm 全局安装会因缺 powershell 失败）`docs +fetch --api-version v2 --doc <wiki链接> --scope outline` 拿章节目录，再 `--scope section --start-block-id <h1-id> --doc-format markdown` 按章拉取存 `.tmp/feishu/chN.md`，然后跑 `python scripts/import-feishu-ch1-5.py`（章节按关键词映射到网站八章标准，注意飞书"七致胜/八对位"与网站"七对位/八致胜"顺序不同；天赋图自动下载压缩到 public/uploads/talents/<slug>-talents.jpg）。部署用 `scripts/deploy-feishu-ch1-5.py`
 
 ## 技能 tooltip（自建官方数据卡片）
 
