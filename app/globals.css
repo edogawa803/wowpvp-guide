@@ -125,6 +125,27 @@ body {
   margin: 0.9em 0;
 }
 
+/* 列表：全局 reset 可能清掉默认符号，这里显式恢复 */
+.prose-wow ul {
+  list-style-type: disc;
+  padding-left: 1.6em;
+  margin: 0.9em 0;
+}
+
+.prose-wow ol {
+  list-style-type: decimal;
+  padding-left: 1.6em;
+  margin: 0.9em 0;
+}
+
+.prose-wow li {
+  margin: 0.35em 0;
+}
+
+.prose-wow li::marker {
+  color: var(--accent);
+}
+
 .prose-wow a {
   color: var(--accent-strong);
   text-decoration: underline;
