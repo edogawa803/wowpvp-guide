@@ -412,7 +412,7 @@ D.用毛线\电线\赤精之歌骗打断，可以考虑先赤精骗打断，然�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWI0MThiYzM4NjBlOTM0YmEwNDU3YWU2ZGRmNzI1ZTNfY2RiOWI2ZDhiMTg2MDllNGI2OTBjOTY4MWUwYzBiMWRfSUQ6NzYxNzY3Nzg5MDQ1NzA2MjYwNl8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
 
-3. 对局思路
+1. 对局思路
 
 ### 鹤僧（仙鹤之道）
 
@@ -424,7 +424,7 @@ D.用毛线\电线\赤精之歌骗打断，可以考虑先赤精骗打断，然�
 
 （5）队友是毁灭\暗牧，万不得已不要用点和赤精之歌，会清DOT！！
 
-3. 对局思路
+1. 对局思路
 
 ## 八、对位技巧
 
