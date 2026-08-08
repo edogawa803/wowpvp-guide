@@ -300,9 +300,9 @@ export default async function SpecPage({
         </div>
       </header>
 
-      {/* ======== 2) 正文 + 左侧近期改动 + 右侧章节导航 ======== */}
-      <div className="grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)_240px]">
-        <article className="order-1 min-w-0 rounded-xl border border-base-700 bg-base-900 px-6 py-7 sm:px-8 lg:order-2">
+      {/* ======== 2) 正文 + 右侧栏（章节导航 + 近期改动） ======== */}
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_240px]">
+        <article className="order-1 min-w-0 rounded-xl border border-base-700 bg-base-900 px-6 py-7 sm:px-8">
           <div
             className="prose-wow"
             data-article
@@ -310,9 +310,32 @@ export default async function SpecPage({
           />
         </article>
 
-        {/* 左侧栏：近期改动（12.1「乌拉泰克的诅咒」官方蓝贴） */}
-        <aside className="order-2 lg:order-1">
-          <div className="lg:sticky lg:top-20">
+        <aside className="order-2">
+          <div className="space-y-4 lg:sticky lg:top-20">
+            {toc.length > 0 && (
+              <nav
+                aria-label="章节导航"
+                className="rounded-xl border border-base-700 bg-base-900 p-5"
+              >
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                  本章节目录
+                </p>
+                <ol className="mt-3 space-y-1">
+                  {toc.map((item) => (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
+                      >
+                        <span className="min-w-0 truncate">{item.text}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
+            {/* 近期改动：12.1「乌拉泰克的诅咒」官方蓝贴 */}
             <section
               aria-label="近期改动"
               className="rounded-xl border border-base-700 bg-base-900 p-5"
@@ -355,33 +378,6 @@ export default async function SpecPage({
             </section>
           </div>
         </aside>
-
-        {toc.length > 0 && (
-          <aside className="order-3 lg:order-3">
-            <div className="space-y-4 lg:sticky lg:top-20">
-              <nav
-                aria-label="章节导航"
-                className="rounded-xl border border-base-700 bg-base-900 p-5"
-              >
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
-                  本章节目录
-                </p>
-                <ol className="mt-3 space-y-1">
-                  {toc.map((item) => (
-                    <li key={item.id}>
-                      <a
-                        href={`#${item.id}`}
-                        className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
-                      >
-                        <span className="min-w-0 truncate">{item.text}</span>
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
-            </div>
-          </aside>
-        )}
       </div>
 
       {/* ======== 3) 版本改动 ======== */}
