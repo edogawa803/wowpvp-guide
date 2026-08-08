@@ -300,9 +300,9 @@ export default async function SpecPage({
         </div>
       </header>
 
-      {/* ======== 2) 正文 + 章节导航 ======== */}
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_240px]">
-        <article className="min-w-0 rounded-xl border border-base-700 bg-base-900 px-6 py-7 sm:px-8">
+      {/* ======== 2) 正文 + 左侧近期改动 + 右侧章节导航 ======== */}
+      <div className="grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)_240px]">
+        <article className="order-1 min-w-0 rounded-xl border border-base-700 bg-base-900 px-6 py-7 sm:px-8 lg:order-2">
           <div
             className="prose-wow"
             data-article
@@ -310,8 +310,54 @@ export default async function SpecPage({
           />
         </article>
 
+        {/* 左侧栏：近期改动（12.1「乌拉泰克的诅咒」官方蓝贴） */}
+        <aside className="order-2 lg:order-1">
+          <div className="lg:sticky lg:top-20">
+            <section
+              aria-label="近期改动"
+              className="rounded-xl border border-base-700 bg-base-900 p-5"
+            >
+              <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                近期改动
+              </p>
+              {recentChanges.length > 0 ? (
+                <>
+                  <ul className="mt-3 max-h-96 list-disc space-y-2 overflow-y-auto pl-4 marker:text-accent-500">
+                    {recentChanges.map((item, i) => (
+                      <li key={i} className="space-y-1">
+                        {item.text && (
+                          <p className="text-xs leading-relaxed text-base-300">
+                            {item.text}
+                          </p>
+                        )}
+                        {item.note && (
+                          <p className="border-l-2 border-accent-500/50 pl-2 text-xs leading-relaxed text-base-500">
+                            {item.note}
+                          </p>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 border-t border-base-800 pt-3 text-right">
+                    <Link
+                      href="/changes"
+                      className="text-xs text-accent-400 transition-colors hover:text-accent-300"
+                    >
+                      查看全部改动 →
+                    </Link>
+                  </p>
+                </>
+              ) : (
+                <p className="mt-3 text-xs leading-relaxed text-base-400">
+                  本次更新无该专精改动
+                </p>
+              )}
+            </section>
+          </div>
+        </aside>
+
         {toc.length > 0 && (
-          <aside className="lg:order-last">
+          <aside className="order-3 lg:order-3">
             <div className="space-y-4 lg:sticky lg:top-20">
               <nav
                 aria-label="章节导航"
@@ -333,48 +379,6 @@ export default async function SpecPage({
                   ))}
                 </ol>
               </nav>
-
-              {/* 近期改动：12.1「乌拉泰克的诅咒」官方蓝贴 */}
-              <section
-                aria-label="近期改动"
-                className="rounded-xl border border-base-700 bg-base-900 p-5"
-              >
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
-                  近期改动
-                </p>
-                {recentChanges.length > 0 ? (
-                  <>
-                    <ul className="mt-3 max-h-96 list-disc space-y-2 overflow-y-auto pl-4 marker:text-accent-500">
-                      {recentChanges.map((item, i) => (
-                        <li key={i} className="space-y-1">
-                          {item.text && (
-                            <p className="text-xs leading-relaxed text-base-300">
-                              {item.text}
-                            </p>
-                          )}
-                          {item.note && (
-                            <p className="border-l-2 border-accent-500/50 pl-2 text-xs leading-relaxed text-base-500">
-                              {item.note}
-                            </p>
-                          )}
-                        </li>
-                      ))}
-                    </ul>
-                    <p className="mt-3 border-t border-base-800 pt-3 text-right">
-                      <Link
-                        href="/changes"
-                        className="text-xs text-accent-400 transition-colors hover:text-accent-300"
-                      >
-                        查看全部改动 →
-                      </Link>
-                    </p>
-                  </>
-                ) : (
-                  <p className="mt-3 text-xs leading-relaxed text-base-400">
-                    本次更新无该专精改动
-                  </p>
-                )}
-              </section>
             </div>
           </aside>
         )}
