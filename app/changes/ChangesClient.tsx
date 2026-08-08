@@ -2,7 +2,13 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { PtrChangeRow } from "./page";
+import type {
+  ChangeItem,
+  ChangeSection,
+  ClassChanges,
+  ClassChangesData,
+  PvpClassChanges,
+} from "@/lib/changes";
 
 interface ClassInfo {
   id: string;
@@ -12,83 +18,91 @@ interface ClassInfo {
 
 interface Props {
   classes: ClassInfo[];
-  dates: string[];
-  general: PtrChangeRow | null;
-  rows: PtrChangeRow[];
-  changeTotal: number;
+  data: ClassChangesData;
 }
 
-/** 单条改动时间线（按日期倒序，保留原文换行） */
-function ChangeTimeline({
-  row,
-  dates,
-}: {
-  row: PtrChangeRow;
-  dates: string[];
-}) {
-  const dateOrder = useMemo(
-    () => new Map(dates.map((d, i) => [d, i])),
-    [dates]
-  );
-  const sorted = useMemo(
-    () =>
-      [...row.changes].sort(
-        (a, b) => (dateOrder.get(b.date) ?? -1) - (dateOrder.get(a.date) ?? -1)
-      ),
-    [row.changes, dateOrder]
-  );
-
+/** 单条改动：正文 bullet + 可选开发者备注引用块 */
+function Item({ item }: { item: ChangeItem }) {
   return (
-    <ol className="relative space-y-4 border-l border-base-700 pl-4">
-      {sorted.map((change) => (
-        <li key={change.date} className="relative">
-          {/* 时间线圆点 */}
-          <span className="absolute -left-[21px] top-1.5 h-2.5 w-2.5 rounded-full border border-accent-500/60 bg-base-900" />
-          <div className="space-y-1.5">
-            <span className="inline-block rounded-full border border-accent-500/40 bg-accent-500/10 px-2.5 py-0.5 text-xs font-medium whitespace-nowrap text-accent-400">
-              {change.date}
-            </span>
-            <p className="text-sm leading-relaxed whitespace-pre-line text-base-300">
-              {change.content}
-            </p>
-          </div>
-        </li>
+    <li className="space-y-1.5">
+      {item.text && (
+        <p className="text-sm leading-relaxed text-base-300">{item.text}</p>
+      )}
+      {item.note && (
+        <blockquote className="rounded-r-md border-l-2 border-accent-500/60 bg-base-800/60 px-3 py-2 text-xs leading-relaxed text-base-400">
+          {item.note}
+        </blockquote>
+      )}
+    </li>
+  );
+}
+
+function ItemList({ items }: { items: ChangeItem[] }) {
+  if (items.length === 0) return null;
+  return (
+    <ul className="list-disc space-y-2.5 pl-5 marker:text-accent-500">
+      {items.map((item, i) => (
+        <Item key={i} item={item} />
       ))}
-    </ol>
+    </ul>
   );
 }
 
-/** 通用PVP卡片（置顶，琥珀色边框突出） */
-function GeneralCard({
-  row,
-  dates,
+/** 小节（专精/英雄天赋/战场等），含可选开发者备注与嵌套子节 */
+function Section({
+  section,
+  color,
 }: {
-  row: PtrChangeRow;
-  dates: string[];
+  section: ChangeSection;
+  color?: string;
 }) {
+  const items = section.items ?? [];
+  const subs = section.subsections ?? [];
+  if (items.length === 0 && subs.length === 0 && !section.note) return null;
   return (
-    <section className="space-y-3">
-      <h2 className="flex items-center gap-2 text-lg font-bold text-accent-400">
-        <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
-        通用PVP改动
-        <span className="text-xs font-normal text-base-400">
-          {row.changes.length} 条 · 影响所有专精
+    <div className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
+      <div className="border-b border-base-700 bg-base-800/60 px-4 py-2.5">
+        <span
+          className="text-sm font-semibold"
+          style={color ? { color } : undefined}
+        >
+          {section.name}
         </span>
-      </h2>
-      <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
-        <ChangeTimeline row={row} dates={dates} />
+        {section.specSlug && (
+          <Link
+            href={`/specs/${section.specSlug}`}
+            className="ml-3 text-xs text-base-400 transition-colors hover:text-accent-400"
+          >
+            查看攻略 →
+          </Link>
+        )}
       </div>
-    </section>
+      <div className="space-y-4 p-4 sm:p-5">
+        {section.note && (
+          <blockquote className="rounded-r-md border-l-2 border-accent-500/60 bg-base-800/60 px-3 py-2 text-xs leading-relaxed text-base-400">
+            {section.note}
+          </blockquote>
+        )}
+        <ItemList items={items} />
+        {subs.map((sub, i) => (
+          <div key={i} className="space-y-2.5 border-t border-base-800 pt-3">
+            <p className="text-xs font-semibold tracking-wide text-base-200">
+              {sub.name}
+            </p>
+            {sub.note && (
+              <blockquote className="rounded-r-md border-l-2 border-accent-500/60 bg-base-800/60 px-3 py-2 text-xs leading-relaxed text-base-400">
+                {sub.note}
+              </blockquote>
+            )}
+            <ItemList items={sub.items ?? []} />
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 
-export default function ChangesClient({
-  classes,
-  dates,
-  general,
-  rows,
-  changeTotal,
-}: Props) {
+export default function ChangesClient({ classes, data }: Props) {
   const [activeClass, setActiveClass] = useState<string>("all");
 
   const colorMap = useMemo(
@@ -96,36 +110,34 @@ export default function ChangesClient({
     [classes]
   );
 
-  const visibleRows = useMemo(
+  const visibleClasses: ClassChanges[] = useMemo(
     () =>
       activeClass === "all"
-        ? rows
-        : rows.filter((r) => r.classId === activeClass),
-    [rows, activeClass]
+        ? (data.classes ?? [])
+        : (data.classes ?? []).filter((c) => c.classId === activeClass),
+    [data.classes, activeClass]
   );
 
-  /** 按职业分组，保持 classes 传入顺序；空内容专精已在导入时剔除 */
-  const byClass = useMemo(() => {
-    const result: { cls: ClassInfo; specs: PtrChangeRow[] }[] = [];
-    for (const cls of classes) {
-      const specs = visibleRows.filter((r) => r.classId === cls.id);
-      if (specs.length > 0) result.push({ cls, specs });
-    }
-    return result;
-  }, [classes, visibleRows]);
-
-  /** 当前筛选下仍有改动的职业 id 集合（用于置灰无数据职业） */
-  const classIdsWithData = useMemo(
-    () => new Set(rows.map((r) => r.classId)),
-    [rows]
+  const visiblePvpClasses: PvpClassChanges[] = useMemo(
+    () =>
+      activeClass === "all"
+        ? (data.pvp?.classes ?? [])
+        : (data.pvp?.classes ?? []).filter(
+            (c) => c.classId === activeClass
+          ),
+    [data.pvp?.classes, activeClass]
   );
+
+  const classIdsWithData = useMemo(() => {
+    const ids = new Set<string>();
+    for (const c of data.classes ?? []) ids.add(c.classId);
+    for (const c of data.pvp?.classes ?? []) ids.add(c.classId);
+    return ids;
+  }, [data]);
 
   return (
-    <div className="space-y-8">
-      {/* 通用PVP卡片置顶 */}
-      {general && <GeneralCard row={general} dates={dates} />}
-
-      {/* 职业筛选器：全部 + 13 职业，小屏横向滚动（与技能一览页一致） */}
+    <div className="space-y-10">
+      {/* 职业筛选器 */}
       <div className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
         <div className="flex gap-2 sm:flex-wrap">
           <button
@@ -165,62 +177,135 @@ export default function ChangesClient({
         </div>
       </div>
 
-      <p className="text-xs text-base-400">
-        当前显示 {visibleRows.length} 个有改动的专精
-        {activeClass === "all" ? `（全站共 ${changeTotal} 条改动）` : ""}
-        ，未列出的专精在 PTR 周期内暂无改动记录。
-      </p>
+      {/* ======== 第一部分：职业改动 ======== */}
+      <div className="space-y-6">
+        <h2 className="text-xl font-bold text-base-100">
+          <span className="mr-2 inline-block h-4 w-1 rounded-full bg-accent-500 align-middle" />
+          职业改动
+        </h2>
 
-      {/* 按职业分组的改动卡片 */}
-      {byClass.map(({ cls, specs }) => (
-        <section key={cls.id} className="space-y-4">
-          <h2
-            className="flex items-center gap-2 text-lg font-bold"
-            style={{ color: cls.color }}
-          >
-            <span
-              className="inline-block h-3.5 w-3.5 rounded-sm"
-              style={{ backgroundColor: cls.color }}
-            />
-            {cls.name}
-            <span className="text-xs font-normal text-base-400">
-              {specs.length} 个专精有改动
-            </span>
-          </h2>
+        {/* 全职业通用条目置顶 */}
+        {activeClass === "all" && (data.classGeneral ?? []).length > 0 && (
+          <section className="space-y-3">
+            <h3 className="flex items-center gap-2 text-lg font-bold text-accent-400">
+              <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
+              全职业通用
+            </h3>
+            <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
+              <ItemList items={data.classGeneral ?? []} />
+            </div>
+          </section>
+        )}
 
-          <div className="space-y-4">
-            {specs.map((spec) => (
-              <div
-                key={spec.specSlug}
-                className="overflow-hidden rounded-lg border border-base-700 bg-base-900"
+        {visibleClasses.map((cls) => {
+          const color = colorMap.get(cls.classId);
+          return (
+            <section key={cls.classId} className="space-y-4">
+              <h3
+                className="flex items-center gap-2 text-lg font-bold"
+                style={{ color }}
               >
-                {/* 专精表头 */}
-                <div className="flex items-center justify-between border-b border-base-700 bg-base-800/60 px-4 py-2.5">
-                  <Link
-                    href={`/specs/${spec.specSlug}`}
-                    className="text-sm font-semibold transition-colors hover:text-accent-400"
-                    style={{ color: colorMap.get(spec.classId) }}
-                  >
-                    {spec.specName}
-                  </Link>
-                  <span className="text-xs text-base-400">
-                    {spec.changes.length} 次改动
-                  </span>
-                </div>
-                <div className="p-4 sm:p-5">
-                  <ChangeTimeline row={spec} dates={dates} />
+                <span
+                  className="inline-block h-3.5 w-3.5 rounded-sm"
+                  style={{ backgroundColor: color }}
+                />
+                {cls.className}
+              </h3>
+              <div className="space-y-4">
+                {(cls.general ?? []).length > 0 && (
+                  <div className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
+                    <div className="border-b border-base-700 bg-base-800/60 px-4 py-2.5">
+                      <span
+                        className="text-sm font-semibold"
+                        style={{ color }}
+                      >
+                        职业通用
+                      </span>
+                    </div>
+                    <div className="p-4 sm:p-5">
+                      <ItemList items={cls.general ?? []} />
+                    </div>
+                  </div>
+                )}
+                {(cls.sections ?? []).map((section, i) => (
+                  <Section key={i} section={section} color={color} />
+                ))}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+
+      {/* ======== 第二部分：PVP 改动 ======== */}
+      <div className="space-y-6">
+        <h2 className="text-xl font-bold text-base-100">
+          <span className="mr-2 inline-block h-4 w-1 rounded-full bg-accent-500 align-middle" />
+          PVP 改动
+        </h2>
+
+        {(data.pvp?.general ?? []).length > 0 && (
+          <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
+            <ItemList items={data.pvp?.general ?? []} />
+          </div>
+        )}
+
+        {(data.pvp?.sections ?? []).map((section, i) => (
+          <Section key={i} section={section} />
+        ))}
+
+        {visiblePvpClasses.map((cls) => {
+          const color = colorMap.get(cls.classId);
+          const hasContent =
+            (cls.items ?? []).length > 0 ||
+            (cls.subsections ?? []).some(
+              (s) => (s.items ?? []).length > 0 || s.note
+            );
+          if (!hasContent) return null;
+          return (
+            <section key={cls.classId} className="space-y-4">
+              <h3
+                className="flex items-center gap-2 text-lg font-bold"
+                style={{ color }}
+              >
+                <span
+                  className="inline-block h-3.5 w-3.5 rounded-sm"
+                  style={{ backgroundColor: color }}
+                />
+                {cls.className}
+              </h3>
+              <div className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
+                <div className="space-y-4 p-4 sm:p-5">
+                  <ItemList items={cls.items ?? []} />
+                  {(cls.subsections ?? []).map((sub, i) => (
+                    <div
+                      key={i}
+                      className="space-y-2.5 border-t border-base-800 pt-3 first:border-t-0 first:pt-0"
+                    >
+                      <p className="text-xs font-semibold tracking-wide text-base-200">
+                        {sub.name}
+                        {sub.specSlug && (
+                          <Link
+                            href={`/specs/${sub.specSlug}`}
+                            className="ml-3 font-normal text-base-400 transition-colors hover:text-accent-400"
+                          >
+                            查看攻略 →
+                          </Link>
+                        )}
+                      </p>
+                      {sub.note && (
+                        <blockquote className="rounded-r-md border-l-2 border-accent-500/60 bg-base-800/60 px-3 py-2 text-xs leading-relaxed text-base-400">
+                          {sub.note}
+                        </blockquote>
+                      )}
+                      <ItemList items={sub.items ?? []} />
+                    </div>
+                  ))}
                 </div>
               </div>
-            ))}
-          </div>
-        </section>
-      ))}
-
-      {byClass.length === 0 && (
-        <div className="rounded-lg border border-dashed border-base-700 bg-base-900 p-6 text-center text-sm text-base-400">
-          该职业在当前 PTR 周期内暂无改动记录。
-        </div>
-      )}
+            </section>
+          );
+        })}
+      </div>
     </div>
   );
 }

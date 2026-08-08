@@ -13,6 +13,7 @@ import { markdownToHtml } from "@/lib/markdown";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById, specIconBySlug } from "@/components/icons-manifest";
 import HighlightComments from "@/components/HighlightComments";
+import { getSpecChanges } from "@/lib/changes";
 
 /* ============ 聚合数据类型（与数据契约一致） ============ */
 
@@ -203,6 +204,9 @@ export default async function SpecPage({
     (s) => s.slug !== slug
   );
 
+  // 12.1「乌拉泰克的诅咒」该专精近期改动
+  const recentChanges = getSpecChanges(slug, frontmatter.classId);
+
   return (
     <div className="space-y-10">
       {/* 长页锚点平滑滚动（不影响其他页面布局） */}
@@ -308,26 +312,70 @@ export default async function SpecPage({
 
         {toc.length > 0 && (
           <aside className="lg:order-last">
-            <nav
-              aria-label="章节导航"
-              className="rounded-xl border border-base-700 bg-base-900 p-5 lg:sticky lg:top-20"
-            >
-              <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
-                本章节目录
-              </p>
-              <ol className="mt-3 space-y-1">
-                {toc.map((item) => (
-                  <li key={item.id}>
-                    <a
-                      href={`#${item.id}`}
-                      className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
-                    >
-                      <span className="min-w-0 truncate">{item.text}</span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </nav>
+            <div className="space-y-4 lg:sticky lg:top-20">
+              <nav
+                aria-label="章节导航"
+                className="rounded-xl border border-base-700 bg-base-900 p-5"
+              >
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                  本章节目录
+                </p>
+                <ol className="mt-3 space-y-1">
+                  {toc.map((item) => (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
+                      >
+                        <span className="min-w-0 truncate">{item.text}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+
+              {/* 近期改动：12.1「乌拉泰克的诅咒」官方蓝贴 */}
+              <section
+                aria-label="近期改动"
+                className="rounded-xl border border-base-700 bg-base-900 p-5"
+              >
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                  近期改动
+                </p>
+                {recentChanges.length > 0 ? (
+                  <>
+                    <ul className="mt-3 max-h-96 list-disc space-y-2 overflow-y-auto pl-4 marker:text-accent-500">
+                      {recentChanges.map((item, i) => (
+                        <li key={i} className="space-y-1">
+                          {item.text && (
+                            <p className="text-xs leading-relaxed text-base-300">
+                              {item.text}
+                            </p>
+                          )}
+                          {item.note && (
+                            <p className="border-l-2 border-accent-500/50 pl-2 text-xs leading-relaxed text-base-500">
+                              {item.note}
+                            </p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-3 border-t border-base-800 pt-3 text-right">
+                      <Link
+                        href="/changes"
+                        className="text-xs text-accent-400 transition-colors hover:text-accent-300"
+                      >
+                        查看全部改动 →
+                      </Link>
+                    </p>
+                  </>
+                ) : (
+                  <p className="mt-3 text-xs leading-relaxed text-base-400">
+                    本次更新无该专精改动
+                  </p>
+                )}
+              </section>
+            </div>
           </aside>
         )}
       </div>
