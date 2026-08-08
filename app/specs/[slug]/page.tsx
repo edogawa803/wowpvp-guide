@@ -207,6 +207,20 @@ export default async function SpecPage({
   // 12.1「乌拉泰克的诅咒」该专精近期改动
   const recentChanges = getSpecChanges(slug, frontmatter.classId);
 
+  // S2 套装效果（2 件套 / 4 件套）
+  const tierSet = (() => {
+    try {
+      const filePath = path.join(process.cwd(), "data", "tier-set-s2.json");
+      if (!fs.existsSync(filePath)) return null;
+      const parsed = JSON.parse(fs.readFileSync(filePath, "utf8")) as {
+        rows?: Record<string, { two?: string; four?: string }>;
+      };
+      return parsed.rows?.[slug] ?? null;
+    } catch {
+      return null;
+    }
+  })();
+
   return (
     <div className="space-y-10">
       {/* 长页锚点平滑滚动（不影响其他页面布局） */}
@@ -376,6 +390,36 @@ export default async function SpecPage({
                 </p>
               )}
             </section>
+
+            {/* S2 套装效果：2 件套 / 4 件套 */}
+            {tierSet && (tierSet.two || tierSet.four) && (
+              <section
+                aria-label="S2套装效果"
+                className="rounded-xl border border-base-700 bg-base-900 p-5"
+              >
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                  S2套装效果
+                </p>
+                <ul className="mt-3 space-y-2">
+                  {tierSet.two && (
+                    <li className="text-xs leading-relaxed text-base-300">
+                      <span className="font-semibold text-base-100">
+                        2件套：
+                      </span>
+                      {tierSet.two}
+                    </li>
+                  )}
+                  {tierSet.four && (
+                    <li className="text-xs leading-relaxed text-base-300">
+                      <span className="font-semibold text-base-100">
+                        4件套：
+                      </span>
+                      {tierSet.four}
+                    </li>
+                  )}
+                </ul>
+              </section>
+            )}
           </div>
         </aside>
       </div>
