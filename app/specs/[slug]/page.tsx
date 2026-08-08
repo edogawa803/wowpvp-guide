@@ -349,6 +349,36 @@ export default async function SpecPage({
               </nav>
             )}
 
+            {/* S2 套装效果：2 件套 / 4 件套 */}
+            {tierSet && (tierSet.two || tierSet.four) && (
+              <section
+                aria-label="S2套装效果"
+                className="rounded-xl border border-base-700 bg-base-900 p-5"
+              >
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                  S2套装效果
+                </p>
+                <ul className="mt-3 space-y-2">
+                  {tierSet.two && (
+                    <li className="text-xs leading-relaxed text-base-300">
+                      <span className="font-semibold text-base-100">
+                        2件套：
+                      </span>
+                      {tierSet.two}
+                    </li>
+                  )}
+                  {tierSet.four && (
+                    <li className="text-xs leading-relaxed text-base-300">
+                      <span className="font-semibold text-base-100">
+                        4件套：
+                      </span>
+                      {tierSet.four}
+                    </li>
+                  )}
+                </ul>
+              </section>
+            )}
+
             {/* 近期改动：12.1「乌拉泰克的诅咒」官方蓝贴 */}
             <section
               aria-label="近期改动"
@@ -390,36 +420,6 @@ export default async function SpecPage({
                 </p>
               )}
             </section>
-
-            {/* S2 套装效果：2 件套 / 4 件套 */}
-            {tierSet && (tierSet.two || tierSet.four) && (
-              <section
-                aria-label="S2套装效果"
-                className="rounded-xl border border-base-700 bg-base-900 p-5"
-              >
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
-                  S2套装效果
-                </p>
-                <ul className="mt-3 space-y-2">
-                  {tierSet.two && (
-                    <li className="text-xs leading-relaxed text-base-300">
-                      <span className="font-semibold text-base-100">
-                        2件套：
-                      </span>
-                      {tierSet.two}
-                    </li>
-                  )}
-                  {tierSet.four && (
-                    <li className="text-xs leading-relaxed text-base-300">
-                      <span className="font-semibold text-base-100">
-                        4件套：
-                      </span>
-                      {tierSet.four}
-                    </li>
-                  )}
-                </ul>
-              </section>
-            )}
           </div>
         </aside>
       </div>
