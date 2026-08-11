@@ -83,10 +83,10 @@ function collectSectionItems(
 }
 
 /**
- * 汇总某专精的「近期改动」：
+ * 汇总某专精的「近期改动」（仅专精专属条目）：
  * 1. 该专精小节全部条目（含英雄天赋子节、开发者备注）
- * 2. 该职业的职业通用条目
- * 3. PVP 大节中该职业的职业级条目、该专精小节条目、以及英雄天赋等无专精归属的小节
+ * 2. PVP 大节中该专精小节的条目
+ * 不含：全职业通用、职业通用、PVP 通用及无专精归属的职业级条目
  */
 export function getSpecChanges(
   specSlug: string,
@@ -98,7 +98,6 @@ export function getSpecChanges(
 
   const cls = (data.classes ?? []).find((c) => c.classId === classId);
   if (cls) {
-    for (const item of cls.general ?? []) out.push(item);
     for (const section of cls.sections ?? []) {
       if (section.specSlug === specSlug) {
         collectSectionItems(section, out);
@@ -111,9 +110,8 @@ export function getSpecChanges(
   );
   if (pvpCls) {
     const pvpItems: ChangeItem[] = [];
-    for (const item of pvpCls.items ?? []) pvpItems.push(item);
     for (const sub of pvpCls.subsections ?? []) {
-      if (sub.specSlug === specSlug || !sub.specSlug) {
+      if (sub.specSlug === specSlug) {
         collectSectionItems(sub, pvpItems);
       }
     }

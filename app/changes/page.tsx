@@ -6,7 +6,7 @@ import ChangesClient from "./ChangesClient";
 export const metadata: Metadata = {
   title: "12.1 乌拉泰克的诅咒 职业与PVP改动",
   description:
-    "魔兽世界 12.1「乌拉泰克的诅咒」内容更新说明（2026-08-06 暴雪官方蓝贴）职业改动与 PVP 改动简体中文全译，按职业分组列示。",
+    "魔兽世界 12.1「乌拉泰克的诅咒」内容更新说明（2026-08-06 暴雪官方中文蓝贴）职业改动与 PVP 改动，通用改动与职业改动分组列示。",
 };
 
 export default function ChangesPage() {
@@ -33,8 +33,8 @@ export default function ChangesPage() {
           12.1 乌拉泰克的诅咒<span className="text-accent-400">改动</span>
         </h1>
         <p className="text-sm text-base-400">
-          暴雪官方内容更新说明中 CLASSES 与 PLAYER VERSUS PLAYER
-          两节的简体中文全译，按职业分组列示。
+          暴雪官方内容更新说明中「职业」与「PVP」
+          两节的官方简体中文内容，按通用改动与职业分组列示。
         </p>
         <div className="rounded-lg border border-accent-500/30 bg-accent-500/5 px-4 py-3 text-xs leading-relaxed text-base-300">
           <span className="font-semibold text-accent-400">官方蓝贴</span>
@@ -48,7 +48,7 @@ export default function ChangesPage() {
             rel="noopener noreferrer"
             className="text-accent-400 underline decoration-accent-500/50 underline-offset-2 hover:decoration-accent-400"
           >
-            Curse of Ula&apos;tek Content Update Notes（英文原文）
+            「乌拉泰克的诅咒」内容更新说明（官方中文）
           </a>
         </div>
       </header>

@@ -177,25 +177,53 @@ export default function ChangesClient({ classes, data }: Props) {
         </div>
       </div>
 
-      {/* ======== 第一部分：职业改动 ======== */}
+      {/* ======== 第一部分：通用改动（全职业通用 + PVP 通用） ======== */}
+      {activeClass === "all" &&
+        ((data.classGeneral ?? []).length > 0 ||
+          (data.pvp?.general ?? []).length > 0 ||
+          (data.pvp?.sections ?? []).length > 0) && (
+          <div className="space-y-6">
+            <h2 className="text-xl font-bold text-base-100">
+              <span className="mr-2 inline-block h-4 w-1 rounded-full bg-accent-500 align-middle" />
+              通用改动
+            </h2>
+
+            {(data.classGeneral ?? []).length > 0 && (
+              <section className="space-y-3">
+                <h3 className="flex items-center gap-2 text-lg font-bold text-accent-400">
+                  <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
+                  全职业通用
+                </h3>
+                <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
+                  <ItemList items={data.classGeneral ?? []} />
+                </div>
+              </section>
+            )}
+
+            {(data.pvp?.general ?? []).length > 0 && (
+              <section className="space-y-3">
+                <h3 className="flex items-center gap-2 text-lg font-bold text-accent-400">
+                  <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
+                  PVP 通用
+                </h3>
+                <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
+                  <ItemList items={data.pvp?.general ?? []} />
+                </div>
+              </section>
+            )}
+
+            {(data.pvp?.sections ?? []).map((section, i) => (
+              <Section key={i} section={section} />
+            ))}
+          </div>
+        )}
+
+      {/* ======== 第二部分：职业改动 ======== */}
       <div className="space-y-6">
         <h2 className="text-xl font-bold text-base-100">
           <span className="mr-2 inline-block h-4 w-1 rounded-full bg-accent-500 align-middle" />
           职业改动
         </h2>
-
-        {/* 全职业通用条目置顶 */}
-        {activeClass === "all" && (data.classGeneral ?? []).length > 0 && (
-          <section className="space-y-3">
-            <h3 className="flex items-center gap-2 text-lg font-bold text-accent-400">
-              <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
-              全职业通用
-            </h3>
-            <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
-              <ItemList items={data.classGeneral ?? []} />
-            </div>
-          </section>
-        )}
 
         {visibleClasses.map((cls) => {
           const color = colorMap.get(cls.classId);
@@ -236,22 +264,12 @@ export default function ChangesClient({ classes, data }: Props) {
         })}
       </div>
 
-      {/* ======== 第二部分：PVP 改动 ======== */}
+      {/* ======== 第三部分：PVP 改动（仅职业专项） ======== */}
       <div className="space-y-6">
         <h2 className="text-xl font-bold text-base-100">
           <span className="mr-2 inline-block h-4 w-1 rounded-full bg-accent-500 align-middle" />
           PVP 改动
         </h2>
-
-        {(data.pvp?.general ?? []).length > 0 && (
-          <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
-            <ItemList items={data.pvp?.general ?? []} />
-          </div>
-        )}
-
-        {(data.pvp?.sections ?? []).map((section, i) => (
-          <Section key={i} section={section} />
-        ))}
 
         {visiblePvpClasses.map((cls) => {
           const color = colorMap.get(cls.classId);
