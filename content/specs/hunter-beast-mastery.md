@@ -3,7 +3,7 @@ title: "野兽控制猎人"
 classId: "hunter"
 specId: "beast-mastery"
 role: "dps"
-updated: 2026-08-10
+updated: 2026-08-11
 order: 6
 ---
 
@@ -17,7 +17,7 @@ order: 6
 ![野兽控制猎人天赋树](/uploads/talents/hunter-beast-mastery-talents.jpg)
 
 ```Plain Text
-C0PAAAAAAAAAAAAAAAAAAAAAAAMmxwCsAzwQDbAAYGGzsNzwMmZYYmxYmxMzMGzYxMjZGjxMaGAAAAwMAAAMDzMgZ2ILYmFwyAwA
+C0PAAAAAAAAAAAAAAAAAAAAAAAMmxwCsAzwQDbAAYGGzs8AzwMmZMDzMGzMmZmxYGLmZMzYMmRzAAAAAmBAAgZYmBMzGZBzsAWGAG
 ```
 
 （1）左侧天赋：面对盗贼、迪凯、野德，8-3【强化诱捕】换成10-1【紧急药膏】
