@@ -18,7 +18,6 @@ UPLOADS = [
     "content/meta/classes.json",
     "content/specs/monk-mistweaver.md",
     "content/specs/priest-discipline.md",
-    "data/skills-table.json",
     "data/ptr-changes.json",
     "components/icons-manifest.ts",
     "scripts/aggregate/spec-keywords.mjs",

@@ -3,7 +3,7 @@
 - 删除坦克专精（防战/防骑/守护德）与增辉唤魔师
 - 织雾武僧（龙僧+鹤僧）合并为 monk-mistweaver「织雾武僧」
 - 白戒律+黑戒律合并为 priest-discipline「戒律牧师」
-处理：content md 合并、classes.json、skills-table.json、ptr-changes.json、旧文件删除。
+处理：content md 合并、classes.json、ptr-changes.json、旧文件删除。
 """
 import io
 import json
@@ -141,42 +141,7 @@ def main():
     total = sum(len(c["specs"]) for c in classes)
     print(f"✅ classes.json：{len(classes)} 职业 {total} 专精")
 
-    # ---- 4. skills-table.json ----
-    spath = ROOT / "data" / "skills-table.json"
-    table = json.loads(spath.read_text(encoding="utf-8"))
-
-    def merge_rows(slugs, new_slug, new_name, class_id):
-        rows = [r for r in table if r["specSlug"] in slugs]
-        if not rows:
-            return None
-        cats: dict[str, dict] = {}
-        for r in rows:
-            for cat in r["categories"]:
-                slot = cats.setdefault(cat["name"], {"name": cat["name"], "skills": []})
-                seen = {s.get("name") for s in slot["skills"]}
-                for sk in cat.get("skills", []):
-                    if sk.get("name") not in seen:
-                        slot["skills"].append(sk)
-                        seen.add(sk.get("name"))
-        order = [c["name"] for c in rows[0]["categories"]]
-        return {"specSlug": new_slug, "classId": class_id, "specName": new_name,
-                "categories": [cats[n] for n in order if n in cats]}
-
-    new_table = [
-        r for r in table
-        if r["specSlug"] not in {
-            "warrior-protection", "paladin-protection", "druid-guardian",
-            "evoker-augmentation", "monk-mistweaver", "monk-fistweaver",
-            "priest-discipline-oracle", "priest-discipline-voidweaver",
-        }
-    ]
-    monk_row = merge_rows(["monk-mistweaver", "monk-fistweaver"], "monk-mistweaver", "织雾武僧", "monk")
-    priest_row = merge_rows(["priest-discipline-oracle", "priest-discipline-voidweaver"], "priest-discipline", "戒律牧师", "priest")
-    new_table.extend(r for r in (monk_row, priest_row) if r)
-    spath.write_text(json.dumps(new_table, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"✅ skills-table.json：{len(new_table)} 行")
-
-    # ---- 5. ptr-changes.json：删除增辉行 ----
+    # ---- 4. ptr-changes.json：删除增辉行 ----
     ppath = ROOT / "data" / "ptr-changes.json"
     ptr = json.loads(ppath.read_text(encoding="utf-8"))
     before = len(ptr["rows"])

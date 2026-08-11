@@ -14,7 +14,7 @@ data/aggregation/*.json
 # 飞书导出的原始文档（内容已拆分到 content/）
 12.1至暗之夜S1赛季PVP全专精指南.md
 
-# 腾讯文档源表（内容已导入 data/skills-table.json）
+# 腾讯文档源表
 至暗之夜12.1S2赛季 PVP一表通.xlsx
 ~$*.xlsx
 12.1至暗之夜S1赛季PVP布局插件建议.md
