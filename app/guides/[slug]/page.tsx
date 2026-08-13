@@ -28,10 +28,28 @@ function extractH2(markdown: string): string[] {
     .filter((t): t is string => Boolean(t));
 }
 
-/** 按出现顺序给渲染后 HTML 中的 <h2> 注入锚点 id */
-function injectH2Anchors(html: string): string {
+/** 从 Markdown 原文提取 h1 标题（# 开头、非 ##） */
+function extractH1(markdown: string): string[] {
+  return markdown
+    .split("\n")
+    .map((line) => line.match(/^#(?!#)\s+(.+?)\s*$/)?.[1])
+    .filter((t): t is string => Boolean(t));
+}
+
+/** 按出现顺序给渲染后 HTML 中的标题标签注入锚点 id，可跳过首个（文档大标题） */
+function injectAnchors(
+  html: string,
+  tag: "h1" | "h2",
+  skipFirst: boolean,
+): string {
   let i = 0;
-  return html.replace(/<h2>/g, () => `<h2 id="h2-${i++}">`);
+  let seen = 0;
+  const re = new RegExp(`<${tag}>`, "g");
+  return html.replace(re, () => {
+    seen += 1;
+    if (skipFirst && seen === 1) return `<${tag}>`;
+    return `<${tag} id="${tag}-${i++}">`;
+  });
 }
 
 export default async function GuideDetailPage({ params }: PageProps) {
@@ -39,8 +57,15 @@ export default async function GuideDetailPage({ params }: PageProps) {
   const guide = getGuideBySlug(slug);
   if (!guide) notFound();
 
-  const html = injectH2Anchors(await markdownToHtml(guide.content));
-  const toc = extractH2(guide.content);
+  const rawHtml = await markdownToHtml(guide.content);
+  // 有多个 h1（大标题 + 一、二、三…章）时，目录只列章节 h1；否则回退 h2
+  const h1s = extractH1(guide.content);
+  const useH1 = h1s.length >= 2;
+  const html = useH1
+    ? injectAnchors(rawHtml, "h1", true)
+    : injectAnchors(rawHtml, "h2", false);
+  const toc = useH1 ? h1s.slice(1) : extractH2(guide.content);
+  const anchorTag = useH1 ? "h1" : "h2";
 
   return (
     <div className="space-y-6">
@@ -72,7 +97,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 {toc.map((title, i) => (
                   <li key={i}>
                     <a
-                      href={`#h2-${i}`}
+                      href={`#${anchorTag}-${i}`}
                       className="block text-sm leading-snug text-base-300 transition-colors hover:text-accent-400"
                     >
                       {title}
