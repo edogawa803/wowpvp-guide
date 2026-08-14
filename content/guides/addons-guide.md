@@ -1,12 +1,14 @@
 ---
 title: 插件指南
-updated: 2026-08-13
+updated: 2026-08-14
 order: 5
 ---
 
-# 12.1至暗之夜S1赛季PVP布局插件建议
+<title>12.1至暗之夜S1赛季PVP布局插件建议</title>
 
 # 〇、省流版
+
+
 
 ## 按照建议调整系统的界面、游戏增强、姓名版
 
@@ -14,12 +16,16 @@ order: 5
 
 ## 导入编辑模式字符串
 
+治疗模板
+
 ```JavaScript
-2 52 0 0 0 0 6 MultiBarBottomLeft 0.0 -4.0 -1 ##$$%+&('%)$+$,$ 0 1 0 0 0 UIParent 666.3 -782.0 -1 ##$$%+&('%(#,$ 0 2 0 7 7 UIParent 0.0 182.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 0 0 UIParent 476.3 -737.0 -1 ##$&%/&('%(#,# 0 6 0 0 0 UIParent 1044.3 -737.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 0 UIParent 666.3 -880.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -155.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 4 4 UIParent 351.3 199.0 -1 %#&$3# 3 3 0 0 0 UIParent 455.3 -367.1 -1 '$(#)#-Q.C/#1#3#5#6/7L8)90 3 4 0 0 0 UIParent 455.6 -365.0 -1 ,#-S.G/#0#1#2'3&5#6*7-7$8(92 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 4 4 UIParent 258.0 -201.5 -1 3# 4 -1 1 7 7 UIParent 0.0 45.0 -1 # 5 -1 0 4 4 UIParent 0.0 -212.7 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent -22.0 61.6 -1 #$$#%#&(())(+%,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 3 3 UIParent 34.3 -160.5 -1 #%$T%$&V 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 4 4 UIParent 100.0 -100.0 -1 #$$)%#&&'%(-($)%+$,$-# 20 1 0 4 4 UIParent 0.0 -161.5 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 5 5 UIParent -955.3 19.3 -1 #$$$%#&('((-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((U)%*#+$,$-$.-.$ 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%$&#'((()#*-*$+#,$-#.#/(0#1$ 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 4 4 UIParent -700.0 -400.0 -1 ##$#%#&#'Q(#)U+$,$-#.*/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #(
+2 52 0 0 0 0 6 MultiBarBottomLeft 0.0 -4.0 -1 ##$$%+&('%)$+$,$ 0 1 0 0 0 UIParent 666.3 -782.0 -1 ##$$%+&('%(#,$ 0 2 0 7 7 UIParent 0.0 182.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 0 0 UIParent 476.3 -737.0 -1 ##$&%/&('%(#,# 0 6 0 0 0 UIParent 1044.3 -737.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 0 UIParent 666.3 -880.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -155.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 4 4 UIParent 351.3 199.0 -1 %#&$3# 3 3 0 0 0 UIParent 455.6 -363.8 -1 '$(#)#-Y.G/#1#3&5#6/7L8)90 3 4 0 0 0 UIParent 455.6 -365.0 -1 ,#-U.G/#0#1#2'3&5#6*7-7$8(92 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 4 4 UIParent 258.0 -201.5 -1 3# 4 -1 1 7 7 UIParent 0.0 45.0 -1 # 5 -1 0 4 4 UIParent 0.0 -212.7 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent -22.0 61.6 -1 #$$#%#&(())(+%,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 3 3 UIParent 34.3 -160.5 -1 #%$T%$&V 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 4 4 UIParent 100.0 -100.0 -1 #$$)%#&&'%(-($)%+$,$-# 20 1 0 4 4 UIParent 0.0 -161.5 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 5 5 UIParent -955.3 19.3 -1 #$$$%#&('((-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((U)%*#+$,$-$.-.$ 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%$&#'((()#*-*$+#,$-#.#/(0#1$ 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 4 4 UIParent -700.0 -400.0 -1 ##$#%#&#'Q(#)U+$,$-#.*/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #'
 ```
 
+DPS模板
+
 ```SQL
-2 52 0 0 0 4 4 UIParent 0.0 -365.5 -1 ##$$%+&('%)$+$,$ 0 1 0 6 0 MainActionBar 0.0 4.0 -1 ##$$%+&('%(#,$ 0 2 0 6 0 MultiBarBottomLeft 0.0 4.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 8 6 MainActionBar -4.0 0.0 -1 ##$&%/&('%(#,# 0 6 0 6 8 MainActionBar 4.0 0.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 6 MainActionBar 0.0 -4.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -159.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 7 7 UIParent -340.0 564.0 -1 %#&$3# 3 3 0 0 0 UIParent 387.3 -432.0 -1 '$(#)#-[.A/#1$3#5#607L8(9/ 3 4 0 0 0 UIParent 394.3 -445.0 -1 ,#-a.G/#0#1#2(3#5#6.7-7$8(9/ 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 1 1 UIParent -134.0 -679.0 -1 3# 4 -1 0 4 4 UIParent 0.0 -221.8 -1 # 5 -1 0 7 7 UIParent -356.0 2.0 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent 0.0 54.9 -1 #$$#%#&((*)(+#,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 1 4 UIParent -696.5 -62.0 -1 #%$Y%$&Q 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 1 1 UIParent 0.0 -682.0 -1 ##$/%$&''%(-($)%+$,$-# 20 1 0 7 7 UIParent -532.7 2.0 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 1 1 UIParent 0.0 -582.0 -1 ##$$%$&('&(-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((-($)#*#+$,$-$.U 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%#&#'((()#*-*$+%,$-#.#/(0#1# 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 0 6 ChatFrame1 -32.0 -36.0 -1 ##$%%#&9&$'7'$(#)U+$,$-$.-/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #(
+2 52 0 0 0 4 4 UIParent 0.0 -365.5 -1 ##$$%+&('%)$+$,$ 0 1 0 6 0 MainActionBar 0.0 4.0 -1 ##$$%+&('%(#,$ 0 2 0 6 0 MultiBarBottomLeft 0.0 4.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 8 6 MainActionBar -4.0 0.0 -1 ##$&%/&('%(#,# 0 6 0 6 8 MainActionBar 4.0 0.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 6 MainActionBar 0.0 -4.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -159.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 7 7 UIParent -340.0 564.0 -1 %#&$3# 3 3 0 0 0 UIParent 387.3 -432.0 -1 '$(#)#-[.A/#1$3&5#607L8(9/ 3 4 0 0 0 UIParent 455.3 -437.7 -1 ,#-a.G/#0#1#2(3#5#6.7-7$8(9/ 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 1 1 UIParent -134.0 -679.0 -1 3# 4 -1 0 4 4 UIParent 0.0 -221.8 -1 # 5 -1 0 7 7 UIParent -356.0 2.0 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent 0.0 54.9 -1 #$$#%#&((*)(+#,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 1 4 UIParent -696.5 -62.0 -1 #%$Y%$&Q 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 1 1 UIParent 0.0 -682.0 -1 ##$/%$&''%(-($)%+$,$-# 20 1 0 7 7 UIParent -532.7 2.0 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 1 1 UIParent 0.0 -582.0 -1 ##$$%$&('&(-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((-($)#*#+$,$-$.U 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%#&#'((()#*-*$+%,$-#.#/(0#1# 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 0 6 ChatFrame1 -32.0 -36.0 -1 ##$%%#&9&$'7'$(#)U+$,$-$.-/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #'
 ```
 
 ## 按照建议安装插件，推荐安装插件的软件：CURSE/新手盒子/黑盒工坊
@@ -48,7 +54,7 @@ order: 5
 
 ![示意图](/uploads/addons/addons-03.jpg)
 
-## 输入/CC，导入MiniAura字符串*（本字符串没有自定义各专精关环，请自行调整
+## 输入/CC，导入MiniAura字符串\*（本字符串没有自定义各专精关环，请自行调整
 
 ```Bash
 !MiniAuras:1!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
@@ -63,6 +69,8 @@ order: 5
 3. 尽量做减法，简化精确信息
 4. 主玩治疗，整个布局插件偏治疗
 
+
+
 # 二、系统布局
 
 ## 编辑模式
@@ -70,18 +78,23 @@ order: 5
 输了不吵架的字符串：
 
 ```JavaScript
-2 52 0 0 0 0 6 MultiBarBottomLeft 0.0 -4.0 -1 ##$$%+&('%)$+$,$ 0 1 0 0 0 UIParent 666.3 -782.0 -1 ##$$%+&('%(#,$ 0 2 0 7 7 UIParent 0.0 182.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 0 0 UIParent 476.3 -737.0 -1 ##$&%/&('%(#,# 0 6 0 0 0 UIParent 1044.3 -737.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 0 UIParent 666.3 -880.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -155.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 4 4 UIParent 351.3 199.0 -1 %#&$3# 3 3 0 0 0 UIParent 455.3 -367.1 -1 '$(#)#-Q.C/#1#3#5#6/7L8)90 3 4 0 0 0 UIParent 455.6 -365.0 -1 ,#-S.G/#0#1#2'3&5#6*7-7$8(92 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 4 4 UIParent 258.0 -201.5 -1 3# 4 -1 1 7 7 UIParent 0.0 45.0 -1 # 5 -1 0 4 4 UIParent 0.0 -212.7 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent -22.0 61.6 -1 #$$#%#&(())(+%,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 3 3 UIParent 34.3 -160.5 -1 #%$T%$&V 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 4 4 UIParent 100.0 -100.0 -1 #$$)%#&&'%(-($)%+$,$-# 20 1 0 4 4 UIParent 0.0 -161.5 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 5 5 UIParent -955.3 19.3 -1 #$$$%#&('((-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((U)%*#+$,$-$.-.$ 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%$&#'((()#*-*$+#,$-#.#/(0#1$ 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 4 4 UIParent -700.0 -400.0 -1 ##$#%#&#'Q(#)U+$,$-#.*/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #(
+2 52 0 0 0 0 6 MultiBarBottomLeft 0.0 -4.0 -1 ##$$%+&('%)$+$,$ 0 1 0 0 0 UIParent 666.3 -782.0 -1 ##$$%+&('%(#,$ 0 2 0 7 7 UIParent 0.0 182.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 0 0 UIParent 476.3 -737.0 -1 ##$&%/&('%(#,# 0 6 0 0 0 UIParent 1044.3 -737.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 0 UIParent 666.3 -880.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -155.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 4 4 UIParent 351.3 199.0 -1 %#&$3# 3 3 0 0 0 UIParent 455.6 -363.8 -1 '$(#)#-Y.G/#1#3&5#6/7L8)90 3 4 0 0 0 UIParent 455.6 -365.0 -1 ,#-U.G/#0#1#2'3&5#6*7-7$8(92 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 4 4 UIParent 258.0 -201.5 -1 3# 4 -1 1 7 7 UIParent 0.0 45.0 -1 # 5 -1 0 4 4 UIParent 0.0 -212.7 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent -22.0 61.6 -1 #$$#%#&(())(+%,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 3 3 UIParent 34.3 -160.5 -1 #%$T%$&V 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 4 4 UIParent 100.0 -100.0 -1 #$$)%#&&'%(-($)%+$,$-# 20 1 0 4 4 UIParent 0.0 -161.5 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 5 5 UIParent -955.3 19.3 -1 #$$$%#&('((-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((U)%*#+$,$-$.-.$ 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%$&#'((()#*-*$+#,$-#.#/(0#1$ 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 4 4 UIParent -700.0 -400.0 -1 ##$#%#&#'Q(#)U+$,$-#.*/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #'
 ```
 
 ```SQL
-2 52 0 0 0 4 4 UIParent 0.0 -365.5 -1 ##$$%+&('%)$+$,$ 0 1 0 6 0 MainActionBar 0.0 4.0 -1 ##$$%+&('%(#,$ 0 2 0 6 0 MultiBarBottomLeft 0.0 4.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 8 6 MainActionBar -4.0 0.0 -1 ##$&%/&('%(#,# 0 6 0 6 8 MainActionBar 4.0 0.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 6 MainActionBar 0.0 -4.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -159.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 7 7 UIParent -340.0 564.0 -1 %#&$3# 3 3 0 0 0 UIParent 387.3 -432.0 -1 '$(#)#-[.A/#1$3#5#607L8(9/ 3 4 0 0 0 UIParent 394.3 -445.0 -1 ,#-a.G/#0#1#2(3#5#6.7-7$8(9/ 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 1 1 UIParent -134.0 -679.0 -1 3# 4 -1 0 4 4 UIParent 0.0 -221.8 -1 # 5 -1 0 7 7 UIParent -356.0 2.0 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent 0.0 54.9 -1 #$$#%#&((*)(+#,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 1 4 UIParent -696.5 -62.0 -1 #%$Y%$&Q 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 1 1 UIParent 0.0 -682.0 -1 ##$/%$&''%(-($)%+$,$-# 20 1 0 7 7 UIParent -532.7 2.0 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 1 1 UIParent 0.0 -582.0 -1 ##$$%$&('&(-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((-($)#*#+$,$-$.U 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%#&#'((()#*-*$+%,$-#.#/(0#1# 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 0 6 ChatFrame1 -32.0 -36.0 -1 ##$%%#&9&$'7'$(#)U+$,$-$.-/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #(
+2 52 0 0 0 4 4 UIParent 0.0 -365.5 -1 ##$$%+&('%)$+$,$ 0 1 0 6 0 MainActionBar 0.0 4.0 -1 ##$$%+&('%(#,$ 0 2 0 6 0 MultiBarBottomLeft 0.0 4.0 -1 ##$$%+&('%(#,# 0 3 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 4 1 5 5 UIParent -5.0 -77.0 -1 #$$$%/&('%(#,$ 0 5 0 8 6 MainActionBar -4.0 0.0 -1 ##$&%/&('%(#,# 0 6 0 6 8 MainActionBar 4.0 0.0 -1 ##$&%/&('%(#,# 0 7 0 0 0 UIParent -0.0 -0.0 -1 #$$$%/&('%(#,# 0 10 0 0 6 MainActionBar 0.0 -4.0 -1 ##$$&('% 0 11 1 7 7 UIParent 0.0 45.0 -1 ##$$&('%,# 0 12 1 7 7 UIParent 0.0 45.0 -1 ##$$&('% 1 -1 0 4 4 UIParent 0.0 -159.5 -1 ##$#%# 2 -1 1 2 2 UIParent 0.0 0.0 -1 ##$#%(&( 3 0 0 0 0 UIParent 207.2 -66.7 -1 $#3# 3 1 0 0 0 UIParent 395.4 -67.8 -1 %#3# 3 2 0 7 7 UIParent -340.0 564.0 -1 %#&$3# 3 3 0 0 0 UIParent 387.3 -432.0 -1 '$(#)#-[.A/#1$3&5#607L8(9/ 3 4 0 0 0 UIParent 455.3 -437.7 -1 ,#-a.G/#0#1#2(3#5#6.7-7$8(9/ 3 5 1 5 5 UIParent 0.0 0.0 -1 &#*$3# 3 6 1 5 5 UIParent 0.0 0.0 -1 -#.#/#4&5#6(7-7$8(9( 3 7 0 1 1 UIParent -134.0 -679.0 -1 3# 4 -1 0 4 4 UIParent 0.0 -221.8 -1 # 5 -1 0 7 7 UIParent -356.0 2.0 -1 # 6 0 1 2 2 UIParent -255.0 -10.0 -1 ##$#%#&.(()( 6 1 1 2 2 UIParent -270.0 -155.0 -1 ##$#%$'+(()(-$ 6 2 0 4 4 UIParent 0.0 54.9 -1 #$$#%#&((*)(+#,-,$ 7 -1 1 7 7 UIParent 0.0 45.0 -1 # 8 -1 0 1 4 UIParent -696.5 -62.0 -1 #%$Y%$&Q 9 -1 1 7 7 UIParent 0.0 45.0 -1 # 10 -1 1 0 0 UIParent 16.0 -116.0 -1 # 11 -1 1 8 8 UIParent -9.0 85.0 -1 # 12 -1 1 2 2 UIParent -110.0 -275.0 -1 #K$#%# 13 -1 1 8 8 MicroButtonAndBagsBar 0.0 0.0 -1 ##$#%)&- 14 -1 1 2 2 MicroButtonAndBagsBar 0.0 10.0 -1 ##$#%( 15 0 0 1 1 UIParent 0.0 -2.0 -1 &- 15 1 0 1 1 UIParent 0.0 -2.0 -1 &- 16 -1 1 5 5 UIParent 0.0 0.0 -1 #( 17 -1 1 1 1 UIParent 0.0 -100.0 -1 ## 18 -1 1 5 5 UIParent 0.0 0.0 -1 #- 19 -1 1 7 7 UIParent 0.0 0.0 -1 ## 20 0 0 1 1 UIParent 0.0 -682.0 -1 ##$/%$&''%(-($)%+$,$-# 20 1 0 7 7 UIParent -532.7 2.0 -1 ##$*%$&('%(-($)%+$,#-# 20 2 0 1 1 UIParent 0.0 -582.0 -1 ##$$%$&('&(-($)#+$,$-$ 20 3 0 7 7 UIParent 0.0 2.0 -1 #$$$%#&)'((-($)#*#+$,$-$.U 21 -1 0 4 4 UIParent 0.0 -118.5 -1 ##%#&#'((()#*-*$+%,$-#.#/(0#1# 22 0 1 8 7 UIParent -457.0 336.0 -1 #$$$%#&('((#)U*$+$,$-#.#/U0% 22 1 1 1 1 UIParent 0.0 -40.0 -1 &('()U*#+$ 22 2 1 1 1 UIParent 0.0 -90.0 -1 &('()U*#+$ 22 3 1 1 1 UIParent 0.0 -130.0 -1 &('()U*#+$ 23 -1 0 0 6 ChatFrame1 -32.0 -36.0 -1 ##$%%#&9&$'7'$(#)U+$,$-$.-/# 24 -1 1 1 1 UIParent 0.0 -182.0 -1 # 26 -1 1 4 4 UIParent 0.0 0.0 -1 #'
 ```
 
 ### (1)  在选项-图形中选择跟显示器适配的、合适的、顺眼的分辨率和UI缩放
 
+<grid>
+<column width-ratio="0.712659">
 ![示意图](/uploads/addons/addons-05.jpg)
-
+</column>
+<column width-ratio="0.287341">
 ![示意图](/uploads/addons/addons-06.jpg)
+</column>
+</grid>
 
 ### (2) 编辑模式主要用来调整单位的位置、大小
 
@@ -91,7 +104,7 @@ order: 5
 
 ![示意图](/uploads/addons/addons-08.jpg)
 
-### (4) 编辑模式的布局可以导入\导出
+### (4) 编辑模式的布局可以导入/导出
 
 ![示意图](/uploads/addons/addons-09.jpg)
 
@@ -165,6 +178,8 @@ order: 5
 
 ![示意图](/uploads/addons/addons-22.jpg)
 
+
+
 #### ②Sztools：丧钟哥功能合集插件，总有适合你的PVP小功能
 
 丧钟哥功能合集插件，总有适合你的PVP小功能
@@ -181,7 +196,7 @@ order: 5
 
 #### ⑦PVP_Sound：神，GSA，完美复刻，国服PVP插件之神，详见链接
 
-#### ⑧*ShackledCN：omnibar复刻版，带语音功能，自己改的
+#### ⑧\*ShackledCN：omnibar复刻版，带语音功能，自己改的
 
 [ShackledCN.rar](/uploads/addons/ShackledCN.rar)
 
@@ -219,18 +234,23 @@ order: 5
 
 true stat values
 
+<grid>
+<column width-ratio="0.500000">
 myslot
 buggrabber
 bugsack
-blizzmove
+blizzmove 
 advancedinterfaceoption
-
+</column>
+<column width-ratio="0.500000">
 属性阈值
 按键配置导入
 bug抓取
 bug整理
 移动任何
 Cvar修改
+</column>
+</grid>
 
 ## BBP
 
@@ -244,7 +264,7 @@ Cvar修改
 
 ![示意图](/uploads/addons/addons-28.jpg)
 
-### (3) 血条上BUFF\DEBUFF\CC调整
+### (3) 血条上BUFF/DEBUFF/CC调整
 
 ![示意图](/uploads/addons/addons-29.jpg)
 
@@ -304,15 +324,15 @@ Cvar修改
 
 ### （2）模板
 
-![示意图](/uploads/addons/addons-43.jpg)
+![图片展示了《魔兽世界》中sArena Reloaded插件的设置界面。左侧为插件列表，选中“Gladuish \[A New... \]”选项。右侧是“Global Settings”设置区域，包含Texture、Size、Options、Positioning等板块。Texture板块有General Texture、Background Texture等选项；Size板块有Scale、Height、Width等参数；Options板块有Replace Class Icon等选项；Positioning板块有Horizontal、Vertical、Spacing等设置。该图片与文档中介绍sArena Reloaded插件设置的内容相关，直观呈现了插件的设置界面及部分设置选项。](/uploads/addons/addons-57.jpg)
 
 ### （3）其他设置从上到下：框架、文本、专精、饰品、种族、驱散、施法条、递减（目前无法调整）、指示器
 
+![示意图](/uploads/addons/addons-43.jpg)
+
+### （4）指示器特殊设置-目标选中提醒/集火提醒
+
 ![示意图](/uploads/addons/addons-44.jpg)
-
-### （4）指示器特殊设置-目标选中提醒\集火提醒
-
-![示意图](/uploads/addons/addons-45.jpg)
 
 [ICONS.zip](/uploads/addons/ICONS.zip)
 
@@ -322,19 +342,21 @@ Cvar修改
 
 ### （2）先关闭系统姓名版，以及界面中的“重要防御技能居中“，暴雪的垃圾我们不要
 
-![示意图](/uploads/addons/addons-46.jpg)
+![示意图](/uploads/addons/addons-45.jpg)
 
-![示意图](/uploads/addons/addons-47.jpg)
+![示意图](/uploads/addons/addons-46.jpg)
 
 ### （3）导入配置
 
-![示意图](/uploads/addons/addons-48.jpg)
+![示意图](/uploads/addons/addons-47.jpg)
 
 ```Plain Text
-!MiniCC:2!p05GYWRlV2l0aFBhcmVudPVYG0NvbmZpZ3VyZUJsaXp6YXJkTmFtZXBsYXRlc/VJRm9udFNjYWxlAUhHbG93VHlwZUlQcm9jIEdsb3dNQ0NOYXRpdmVPcmRlcvRMRGlzYWJsZVN3aXBl9EdNb2R1bGVzrE5IZWFsZXJDQ01vZHVsZatGT2Zmc2V0okFZ+0Bi272AAAACQVj7wGszMyAAAAFKUmVsYXRpdmVUb0hVSVBhcmVudEVQb2ludEZCT1RUT01LSWNvblNwYWNpbmcCRUljb25zpUdFbmFibGVk9URHbG939VFDb2xvckJ5RGlzcGVsVHlwZfVPUmV2ZXJzZUNvb2xkb3du9URTaXplGChPU2hvd1dhcm5pbmdUZXh09UxTaG93VG9vbHRpcHP0REZvbnSjRUZsYWdzR09VVExJTkVERmlsZVJGb250c1xGUklaUVRfXy5UVEZEU2l6ZRgZTVJlbGF0aXZlUG9pbnRGQk9UVE9NRVNvdW5ko0dFbmFibGVk9URGaWxlSVNvbmFyLm9nZ0dDaGFubmVsRk1hc3RlckdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH1RFJhaWT0RVdvcmxk9VBOYW1lcGxhdGVzTW9kdWxlpEdFbmFibGVkpU1CYXR0bGVHcm91bmRz9UhEdW5nZW9uc/VFQXJlbmH1RFJhaWT1RVdvcmxk9VJTY2FsZVdpdGhOYW1lcGxhdGX0SEZyaWVuZGx5o0RCYXIxqExTaG93VG9vbHRpcHP0Rk9mZnNldKJBWQBBWAJOU2hvd0RlZmVuc2l2ZXP0TVNob3dJbXBvcnRhbnT0REdyb3dFUklHSFRHRW5hYmxlZPRFSWNvbnOnSE1heEljb25zBURHbG939U9Db2xvckJ5Q2F0ZWdvcnn1R1NwYWNpbmcCT1JldmVyc2VDb29sZG93bvVQU2hvd01pbGxpc2Vjb25kc/REU2l6ZRgyRlNob3dDQ/VKSWdub3JlUGV0c/VEQmFyMqhMU2hvd1Rvb2x0aXBz9EdFbmFibGVk9E5TaG93RGVmZW5zaXZlc/VNU2hvd0ltcG9ydGFudPVGT2Zmc2V0okFZAEFYAkRHcm93RVJJR0hURUljb25zp0hNYXhJY29ucwVER2xvd/VPQ29sb3JCeUNhdGVnb3J59UdTcGFjaW5nAk9SZXZlcnNlQ29vbGRvd271UFNob3dNaWxsaXNlY29uZHP0RFNpemUYMkZTaG93Q0P0RUVuZW15o0RCYXIxqExTaG93VG9vbHRpcHP0Rk9mZnNldKJBWSdBWAZOU2hvd0RlZmVuc2l2ZXP0TVNob3dJbXBvcnRhbnT0REdyb3dETEVGVEdFbmFibGVk9UVJY29uc6dITWF4SWNvbnMBREdsb3f0T0NvbG9yQnlDYXRlZ29yefVHU3BhY2luZwJPUmV2ZXJzZUNvb2xkb3du9VBTaG93TWlsbGlzZWNvbmRz9ERTaXplGCFGU2hvd0ND9UpJZ25vcmVQZXRz9URCYXIyqExTaG93VG9vbHRpcHP0R0VuYWJsZWT1TlNob3dEZWZlbnNpdmVz9U1TaG93SW1wb3J0YW509UZPZmZzZXSiQVknQVglREdyb3dFUklHSFRFSWNvbnOnSE1heEljb25zAkRHbG939E9Db2xvckJ5Q2F0ZWdvcnn1R1NwYWNpbmcCT1JldmVyc2VDb29sZG93bvVQU2hvd01pbGxpc2Vjb25kc/REU2l6ZRghRlNob3dDQ/RLUGV0Q0NNb2R1bGWnREdyb3dFUklHSFRGT2Zmc2V0okFZAEFYAE9JbmNsdWRlUGV0RnJhbWX0S0ljb25TcGFjaW5nAkdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH1RFJhaWT0RVdvcmxk9EVJY29uc6dLU2l6ZVBlcmNlbnQYMkRHbG939U1TaXplSXNQZXJjZW509EVDb3VudANPUmV2ZXJzZUNvb2xkb3du9VFDb2xvckJ5RGlzcGVsVHlwZfVEU2l6ZRRMU2hvd1Rvb2x0aXBz9E5Ucmlua2V0c01vZHVsZadHRW5hYmxlZKFGQWx3YXlz9URGb250oURGaWxlVkdhbWVGb250SGlnaGxpZ2h0U21hbGxFUG9pbnRFUklHSFRNUmVsYXRpdmVQb2ludERMRUZUTUV4Y2x1ZGVQbGF5ZXL1RUljb25zpE9SZXZlcnNlQ29vbGRvd270REdsb3f0SFNob3dUZXh09URTaXplGB5GT2Zmc2V0okFZAEFYIVgdRnJpZW5kbHlDb29sZG93blRyYWNrZXJNb2R1bGWkR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0SER1bmdlb25z9UVBcmVuYfVEUmFpZPVFV29ybGT1RFJhaWSoTFNob3dUb29sdGlwc/VLRXhjbHVkZVNlbGb0REdyb3dGQ0VOVEVSRk9mZnNldKJBWQBBWDhtS0ljb25TcGFjaW5nAkpQcmVkaWN0aXZl9UVJY29uc6hLU2l6ZVBlcmNlbnQYMk1TaXplSXNQZXJjZW509FREZXNhdHVyYXRlT25Db29sZG93bvRHQ29sdW1ucwFPUmV2ZXJzZUNvb2xkb3du9URSb3dzAUhNYXhJY29ucwVEU2l6ZRRLU2hvd1RyaW5rZXT1R0RlZmF1bHSoTFNob3dUb29sdGlwc/VLRXhjbHVkZVNlbGb1REdyb3dETEVGVEZPZmZzZXSiQVkNQVgAS0ljb25TcGFjaW5nAkpQcmVkaWN0aXZl9UVJY29uc6hLU2l6ZVBlcmNlbnQYZE1TaXplSXNQZXJjZW509FREZXNhdHVyYXRlT25Db29sZG93bvVHQ29sdW1ucwFPUmV2ZXJzZUNvb2xkb3du9URSb3dzAkhNYXhJY29ucwpEU2l6ZRgcS1Nob3dUcmlua2V09U5EaXNhYmxlZFNwZWxsc4BIQ0NNb2R1bGWjR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0SER1bmdlb25z9EVBcmVuYfVEUmFpZPRFV29ybGT1RFJhaWSmRk9mZnNldKJBWQBBWBhjREdyb3dGQ0VOVEVSS0ljb25TcGFjaW5nAkxTaG93VG9vbHRpcHP0RUljb25zqEtTaXplUGVyY2VudBgyREdsb3f1TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9UVDb3VudANQU2hvd01pbGxpc2Vjb25kc/RPUmV2ZXJzZUNvb2xkb3du9URTaXplGChNRXhjbHVkZVBsYXllcvVHRGVmYXVsdKZGT2Zmc2V0okFZAEFYAERHcm93RVJJR0hUS0ljb25TcGFjaW5nAkxTaG93VG9vbHRpcHP0RUljb25zqEtTaXplUGVyY2VudBhQREdsb3f1TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9UVDb3VudANQU2hvd01pbGxpc2Vjb25kc/RPUmV2ZXJzZUNvb2xkb3du9URTaXplGCNNRXhjbHVkZVBsYXllcvVOUG9ydHJhaXRNb2R1bGWiR0VuYWJsZWShRkFsd2F5c/VPUmV2ZXJzZUNvb2xkb3du9VgaRW5lbXlDb29sZG93blRyYWNrZXJNb2R1bGWqR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0RVdvcmxk9ERSYWlk9EVBcmVuYfRIRHVuZ2VvbnP0S0ljb25TcGFjaW5nAkVJY29uc6NPUmV2ZXJzZUNvb2xkb3du9VREZXNhdHVyYXRlT25Db29sZG93bvREU2l6ZRgZTFNob3dUb29sdGlwc/RMRW50cnlTcGFjaW5nBEZMaW5lYXKlQVn6QsxDw0pSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50RkNFTlRFUkFY+0BuIiOAAAACTkRpc2FibGVkU3BlbGxzuCYZueH1GgAC3bP1GgAFxkn1GgABocf1GgAFuS/1GUsk9RoAAb2D9RnIR/UaABK75/UZ0Oj1GgAF3WD1GgADe6T1GgABkJ71GgADHPX1GgAC52/1GgATEVn1GgABvYT1GgABkI/1GgAGU8P1GgABqvj1GQQU9RoAExVW9RnXwfUaAANNC/UZfGr1GXyM9RoAAdp/9RoAAchx9RoABZMm9RkDZ/UaAAGQoPUaAAXxo/UaAAMeMPUaAARnZfUaAAIF4vUZ/Uv1GgABvYL1GgABpDb1S0FyZW5hRnJhbWVzokRHcm93RkNFTlRFUkZPZmZzZXSiQVk4H0FYGEZLRGlzcGxheU1vZGVGTGluZWFySkFsd2F5c1Nob3f0U1ByZWNvZ0d1ZXNzZXJNb2R1bGWmR0VuYWJsZWShRkFsd2F5c/VKUmVsYXRpdmVUb0hVSVBhcmVudEVQb2ludEZDRU5URVJNUmVsYXRpdmVQb2ludEZDRU5URVJFSWNvbnOjREdsb3f1T1JldmVyc2VDb29sZG93bvVEU2l6ZRgoRk9mZnNldKJBWfu/2ZrL3////0FY+j8IiMtPS2lja1RpbWVyTW9kdWxlp0ZPZmZzZXSiQVn7wEMRAr////9BWPtAAREZYAAAAUpSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50RkNFTlRFUktJY29uU3BhY2luZwJFSWNvbnOjREdsb3f0T1JldmVyc2VDb29sZG93bvVEU2l6ZRghR0VuYWJsZWSjRkFsd2F5c/VGSGVhbGVy9UZDYXN0ZXL1TEFsZXJ0c01vZHVsZa1GT2Zmc2V0okFZ+8BhgiIgAAABQVj6QG7w7ElTcGxpdEJhcnP0RVBvaW50RkNFTlRFUktJY29uU3BhY2luZwJJSW1wb3J0YW50pUdFbmFibGVk9EpSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50Q1RPUEZPZmZzZXSiQVk420FYAEVJY29uc6ZITWF4SWNvbnMIREdsb3f1R0VuYWJsZWT0T1JldmVyc2VDb29sZG93bvVMQ29sb3JCeUNsYXNz9URTaXplGCRMU2hvd1Rvb2x0aXBz9EdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH0RFJhaWT0RVdvcmxk9E1SZWxhdGl2ZVBvaW50RkNFTlRFUkNUVFOlR1ZvaWNlSUQCRlZvbHVtZRhkSUltcG9ydGFudKFHRW5hYmxlZPRJRGVmZW5zaXZloUdFbmFibGVk9EpTcGVlY2hSYXRlAVFJbmNsdWRlRGVmZW5zaXZlc/RFU291bmSiSURlZmVuc2l2ZaNHRW5hYmxlZPRERmlsZUtYaWFZaWtlLm9nZ0dDaGFubmVsRk1hc3RlcklJbXBvcnRhbnSjR0VuYWJsZWT0REZpbGVLWGlhWWlrZS5vZ2dHQ2hhbm5lbEZNYXN0ZXJKUmVsYXRpdmVUb0hVSVBhcmVudFdGcmllbmRseUluZGljYXRvck1vZHVsZaNHRW5hYmxlZKVNQmF0dGxlR3JvdW5kc/VIRHVuZ2VvbnP0RUFyZW5h9URSYWlk9EVXb3JsZPVEUmFpZKlER3Jvd0ZDRU5URVJLSWNvblNwYWNpbmcCRUljb25zp0hNYXhJY29ucwJER2xvd/RNU2l6ZUlzUGVyY2VudPRRQ29sb3JCeURpc3BlbFR5cGX1T1JldmVyc2VDb29sZG93bvVLU2l6ZVBlcmNlbnQYQURTaXplEkZTaG93Q0P0TlNob3dEZWZlbnNpdmVz9UlTaG93S2lja3P1Rk9mZnNldKJBWQBBWABNRXhjbHVkZVBsYXllcvVMU2hvd1Rvb2x0aXBz9EdEZWZhdWx0qUZPZmZzZXSiQVkAQVgAS0ljb25TcGFjaW5nAkVJY29uc6dITWF4SWNvbnMBREdsb3f0TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9U9SZXZlcnNlQ29vbGRvd271S1NpemVQZXJjZW50GEtEU2l6ZRgZRlNob3dDQ/ROU2hvd0RlZmVuc2l2ZXP1SVNob3dLaWNrc/VER3Jvd0ZDRU5URVJNRXhjbHVkZVBsYXllcvVMU2hvd1Rvb2x0aXBz9A==
+!MiniAura:2!p05GYWRlV2l0aFBhcmVudPVYG0NvbmZpZ3VyZUJsaXp6YXJkTmFtZXBsYXRlc/VJRm9udFNjYWxlAUhHbG93VHlwZUlQcm9jIEdsb3dNQ0NOYXRpdmVPcmRlcvRMRGlzYWJsZVN3aXBl9EdNb2R1bGVzrE5IZWFsZXJDQ01vZHVsZatGT2Zmc2V0okFZ+0Bi272AAAACQVj7wGszMyAAAAFKUmVsYXRpdmVUb0hVSVBhcmVudEVQb2ludEZCT1RUT01LSWNvblNwYWNpbmcCRUljb25zpUdFbmFibGVk9URHbG939VFDb2xvckJ5RGlzcGVsVHlwZfVPUmV2ZXJzZUNvb2xkb3du9URTaXplGChPU2hvd1dhcm5pbmdUZXh09UxTaG93VG9vbHRpcHP0REZvbnSjRUZsYWdzR09VVExJTkVERmlsZVJGb250c1xGUklaUVRfXy5UVEZEU2l6ZRgZTVJlbGF0aXZlUG9pbnRGQk9UVE9NRVNvdW5ko0dFbmFibGVk9URGaWxlSVNvbmFyLm9nZ0dDaGFubmVsRk1hc3RlckdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH1RFJhaWT0RVdvcmxk9VBOYW1lcGxhdGVzTW9kdWxlpEdFbmFibGVkpU1CYXR0bGVHcm91bmRz9UhEdW5nZW9uc/VFQXJlbmH1RFJhaWT1RVdvcmxk9VJTY2FsZVdpdGhOYW1lcGxhdGX0SEZyaWVuZGx5o0RCYXIxqExTaG93VG9vbHRpcHP0Rk9mZnNldKJBWQBBWAJOU2hvd0RlZmVuc2l2ZXP0TVNob3dJbXBvcnRhbnT0REdyb3dFUklHSFRHRW5hYmxlZPRFSWNvbnOnSE1heEljb25zBURHbG939U9Db2xvckJ5Q2F0ZWdvcnn1R1NwYWNpbmcCT1JldmVyc2VDb29sZG93bvVQU2hvd01pbGxpc2Vjb25kc/REU2l6ZRgyRlNob3dDQ/VKSWdub3JlUGV0c/VEQmFyMqhMU2hvd1Rvb2x0aXBz9EdFbmFibGVk9E5TaG93RGVmZW5zaXZlc/VNU2hvd0ltcG9ydGFudPVGT2Zmc2V0okFZAEFYAkRHcm93RVJJR0hURUljb25zp0hNYXhJY29ucwVER2xvd/VPQ29sb3JCeUNhdGVnb3J59UdTcGFjaW5nAk9SZXZlcnNlQ29vbGRvd271UFNob3dNaWxsaXNlY29uZHP0RFNpemUYMkZTaG93Q0P0RUVuZW15o0RCYXIxqExTaG93VG9vbHRpcHP0Rk9mZnNldKJBWSdBWAZOU2hvd0RlZmVuc2l2ZXP0TVNob3dJbXBvcnRhbnT0REdyb3dETEVGVEdFbmFibGVk9UVJY29uc6dITWF4SWNvbnMBREdsb3f0T0NvbG9yQnlDYXRlZ29yefVHU3BhY2luZwJPUmV2ZXJzZUNvb2xkb3du9VBTaG93TWlsbGlzZWNvbmRz9ERTaXplGCFGU2hvd0ND9UpJZ25vcmVQZXRz9URCYXIyqExTaG93VG9vbHRpcHP0R0VuYWJsZWT1TlNob3dEZWZlbnNpdmVz9U1TaG93SW1wb3J0YW509UZPZmZzZXSiQVknQVglREdyb3dFUklHSFRFSWNvbnOnSE1heEljb25zAkRHbG939E9Db2xvckJ5Q2F0ZWdvcnn1R1NwYWNpbmcCT1JldmVyc2VDb29sZG93bvVQU2hvd01pbGxpc2Vjb25kc/REU2l6ZRghRlNob3dDQ/RLUGV0Q0NNb2R1bGWnREdyb3dFUklHSFRGT2Zmc2V0okFZAEFYAE9JbmNsdWRlUGV0RnJhbWX0S0ljb25TcGFjaW5nAkdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH1RFJhaWT0RVdvcmxk9EVJY29uc6dLU2l6ZVBlcmNlbnQYMkRHbG939U1TaXplSXNQZXJjZW509EVDb3VudANPUmV2ZXJzZUNvb2xkb3du9VFDb2xvckJ5RGlzcGVsVHlwZfVEU2l6ZRRMU2hvd1Rvb2x0aXBz9E5Ucmlua2V0c01vZHVsZadHRW5hYmxlZKFGQWx3YXlz9URGb250oURGaWxlVkdhbWVGb250SGlnaGxpZ2h0U21hbGxFUG9pbnRFUklHSFRNUmVsYXRpdmVQb2ludERMRUZUTUV4Y2x1ZGVQbGF5ZXL1RUljb25zpE9SZXZlcnNlQ29vbGRvd270REdsb3f0SFNob3dUZXh09URTaXplGB5GT2Zmc2V0okFZAEFYIVgdRnJpZW5kbHlDb29sZG93blRyYWNrZXJNb2R1bGWkR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0SER1bmdlb25z9UVBcmVuYfVEUmFpZPVFV29ybGT1RFJhaWSoTFNob3dUb29sdGlwc/VLRXhjbHVkZVNlbGb0REdyb3dGQ0VOVEVSRk9mZnNldKJBWQBBWDhtS0ljb25TcGFjaW5nAkpQcmVkaWN0aXZl9UVJY29uc6hLU2l6ZVBlcmNlbnQYMk1TaXplSXNQZXJjZW509FREZXNhdHVyYXRlT25Db29sZG93bvRHQ29sdW1ucwFPUmV2ZXJzZUNvb2xkb3du9URSb3dzAUhNYXhJY29ucwVEU2l6ZRRLU2hvd1RyaW5rZXT1R0RlZmF1bHSoTFNob3dUb29sdGlwc/VLRXhjbHVkZVNlbGb1REdyb3dETEVGVEZPZmZzZXSiQVkNQVgAS0ljb25TcGFjaW5nAkpQcmVkaWN0aXZl9UVJY29uc6hLU2l6ZVBlcmNlbnQYZE1TaXplSXNQZXJjZW509FREZXNhdHVyYXRlT25Db29sZG93bvVHQ29sdW1ucwFPUmV2ZXJzZUNvb2xkb3du9URSb3dzAkhNYXhJY29ucwpEU2l6ZRgcS1Nob3dUcmlua2V09U5EaXNhYmxlZFNwZWxsc4BIQ0NNb2R1bGWjR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0SER1bmdlb25z9EVBcmVuYfVEUmFpZPRFV29ybGT1RFJhaWSmRk9mZnNldKJBWQBBWBhjREdyb3dGQ0VOVEVSS0ljb25TcGFjaW5nAkxTaG93VG9vbHRpcHP0RUljb25zqEtTaXplUGVyY2VudBgyREdsb3f1TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9UVDb3VudANQU2hvd01pbGxpc2Vjb25kc/RPUmV2ZXJzZUNvb2xkb3du9URTaXplGChNRXhjbHVkZVBsYXllcvVHRGVmYXVsdKZGT2Zmc2V0okFZAEFYAERHcm93RVJJR0hUS0ljb25TcGFjaW5nAkxTaG93VG9vbHRpcHP0RUljb25zqEtTaXplUGVyY2VudBhQREdsb3f1TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9UVDb3VudANQU2hvd01pbGxpc2Vjb25kc/RPUmV2ZXJzZUNvb2xkb3du9URTaXplGCNNRXhjbHVkZVBsYXllcvVOUG9ydHJhaXRNb2R1bGWiR0VuYWJsZWShRkFsd2F5c/VPUmV2ZXJzZUNvb2xkb3du9VgaRW5lbXlDb29sZG93blRyYWNrZXJNb2R1bGWqR0VuYWJsZWSlTUJhdHRsZUdyb3VuZHP0RVdvcmxk9ERSYWlk9EVBcmVuYfRIRHVuZ2VvbnP0S0ljb25TcGFjaW5nAkVJY29uc6NPUmV2ZXJzZUNvb2xkb3du9VREZXNhdHVyYXRlT25Db29sZG93bvREU2l6ZRgZTFNob3dUb29sdGlwc/RMRW50cnlTcGFjaW5nBEZMaW5lYXKlQVn6QsxDw0pSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50RkNFTlRFUkFY+0BuIiOAAAACTkRpc2FibGVkU3BlbGxzuCYZueH1GgAC3bP1GgAFxkn1GgABocf1GgAFuS/1GUsk9RoAAb2D9RnIR/UaABK75/UZ0Oj1GgAF3WD1GgADe6T1GgABkJ71GgADHPX1GgAC52/1GgATEVn1GgABvYT1GgABkI/1GgAGU8P1GgABqvj1GQQU9RoAExVW9RnXwfUaAANNC/UZfGr1GXyM9RoAAdp/9RoAAchx9RoABZMm9RkDZ/UaAAGQoPUaAAXxo/UaAAMeMPUaAARnZfUaAAIF4vUZ/Uv1GgABvYL1GgABpDb1S0FyZW5hRnJhbWVzokRHcm93RkNFTlRFUkZPZmZzZXSiQVk4H0FYGEZLRGlzcGxheU1vZGVGTGluZWFySkFsd2F5c1Nob3f0U1ByZWNvZ0d1ZXNzZXJNb2R1bGWmR0VuYWJsZWShRkFsd2F5c/VKUmVsYXRpdmVUb0hVSVBhcmVudEVQb2ludEZDRU5URVJNUmVsYXRpdmVQb2ludEZDRU5URVJFSWNvbnOjREdsb3f1T1JldmVyc2VDb29sZG93bvVEU2l6ZRgoRk9mZnNldKJBWfu/2ZrL3////0FY+j8IiMtPS2lja1RpbWVyTW9kdWxlp0ZPZmZzZXSiQVn7wEMRAr////9BWPtAAREZYAAAAUpSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50RkNFTlRFUktJY29uU3BhY2luZwJFSWNvbnOjREdsb3f0T1JldmVyc2VDb29sZG93bvVEU2l6ZRghR0VuYWJsZWSjRkFsd2F5c/VGSGVhbGVy9UZDYXN0ZXL1TEFsZXJ0c01vZHVsZa1GT2Zmc2V0okFZ+8BhgiIgAAABQVj6QG7w7ElTcGxpdEJhcnP0RVBvaW50RkNFTlRFUktJY29uU3BhY2luZwJJSW1wb3J0YW50pUdFbmFibGVk9EpSZWxhdGl2ZVRvSFVJUGFyZW50RVBvaW50RkNFTlRFUk1SZWxhdGl2ZVBvaW50Q1RPUEZPZmZzZXSiQVk420FYAEVJY29uc6ZITWF4SWNvbnMIREdsb3f1R0VuYWJsZWT0T1JldmVyc2VDb29sZG93bvVMQ29sb3JCeUNsYXNz9URTaXplGCRMU2hvd1Rvb2x0aXBz9EdFbmFibGVkpU1CYXR0bGVHcm91bmRz9EhEdW5nZW9uc/RFQXJlbmH0RFJhaWT0RVdvcmxk9E1SZWxhdGl2ZVBvaW50RkNFTlRFUkNUVFOlR1ZvaWNlSUQCRlZvbHVtZRhkSUltcG9ydGFudKFHRW5hYmxlZPRJRGVmZW5zaXZloUdFbmFibGVk9EpTcGVlY2hSYXRlAVFJbmNsdWRlRGVmZW5zaXZlc/RFU291bmSiSURlZmVuc2l2ZaNHRW5hYmxlZPRERmlsZUtYaWFZaWtlLm9nZ0dDaGFubmVsRk1hc3RlcklJbXBvcnRhbnSjR0VuYWJsZWT0REZpbGVLWGlhWWlrZS5vZ2dHQ2hhbm5lbEZNYXN0ZXJKUmVsYXRpdmVUb0hVSVBhcmVudFdGcmllbmRseUluZGljYXRvck1vZHVsZaNHRW5hYmxlZKVNQmF0dGxlR3JvdW5kc/VIRHVuZ2VvbnP0RUFyZW5h9URSYWlk9EVXb3JsZPVEUmFpZKlER3Jvd0ZDRU5URVJLSWNvblNwYWNpbmcCRUljb25zp0hNYXhJY29ucwJER2xvd/RNU2l6ZUlzUGVyY2VudPRRQ29sb3JCeURpc3BlbFR5cGX1T1JldmVyc2VDb29sZG93bvVLU2l6ZVBlcmNlbnQYQURTaXplEkZTaG93Q0P0TlNob3dEZWZlbnNpdmVz9UlTaG93S2lja3P1Rk9mZnNldKJBWQBBWABNRXhjbHVkZVBsYXllcvVMU2hvd1Rvb2x0aXBz9EdEZWZhdWx0qUZPZmZzZXSiQVkAQVgAS0ljb25TcGFjaW5nAkVJY29uc6dITWF4SWNvbnMBREdsb3f0TVNpemVJc1BlcmNlbnT0UUNvbG9yQnlEaXNwZWxUeXBl9U9SZXZlcnNlQ29vbGRvd271S1NpemVQZXJjZW50GEtEU2l6ZRgZRlNob3dDQ/ROU2hvd0RlZmVuc2l2ZXP1SVNob3dLaWNrc/VER3Jvd0ZDRU5URVJNRXhjbHVkZVBsYXllcvVMU2hvd1Rvb2x0aXBz9A==
 ```
 
 ### （4）手动调试，点击TEST开始调试，调试完成按TEST关闭
+
+![示意图](/uploads/addons/addons-48.jpg)
 
 ![示意图](/uploads/addons/addons-49.jpg)
 
@@ -345,8 +367,6 @@ Cvar修改
 ![示意图](/uploads/addons/addons-52.jpg)
 
 ![示意图](/uploads/addons/addons-53.jpg)
-
-![示意图](/uploads/addons/addons-54.jpg)
 
 ## wowareanalogs竞技场记录插件
 
@@ -360,18 +380,18 @@ https://wowarenalogs.com/
 
 （0）高级战斗日志
 
-![示意图](/uploads/addons/addons-55.jpg)
+![示意图](/uploads/addons/addons-54.jpg)
 
 /COMBATLOG
 
 （1）自动进场录像
 
-![示意图](/uploads/addons/addons-56.jpg)
+![示意图](/uploads/addons/addons-55.jpg)
 
 （2）登录任意战网即可开始记录
 
-![示意图](/uploads/addons/addons-57.jpg)
+![图片展示的是WoW Arena Logs软件界面。左上角显示“\[buchaoja#1229\]”，右上角有“LOGOUT”按钮。界面底部有“LOG IN”和“CREATE ACCOUNT”按钮。画面中间偏左位置有一个红色边框的图标，图标内有“b”字母。画面下方有“An error has occurred”提示信息。该图片与文档中介绍WoW Arena Logs竞技场记录插件的内容相关，可能是展示软件在记录竞技场战斗时出现错误的情况。](/uploads/addons/addons-58.jpg)
 
 （3）各种战斗细节一览无余
 
-![示意图](/uploads/addons/addons-58.jpg)
+![示意图](/uploads/addons/addons-56.jpg)
