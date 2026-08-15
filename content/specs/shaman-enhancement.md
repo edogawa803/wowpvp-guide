@@ -3,7 +3,7 @@ title: "增强萨满"
 classId: "shaman"
 specId: "enhancement"
 role: "dps"
-updated: 2026-07-22
+updated: 2026-08-16
 order: 10
 ---
 
@@ -12,189 +12,56 @@ order: 10
 ## 一、种族天赋
 
 1. 种族：至高岭>>黑铁=兽人
+2. 天赋-风暴使者（更高伤害、更高爆发）
 
-2. 天赋：一分钟火打（适合打木桩\近战）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmJmNDU2N2NmZjdkZGE0MDk2YmU1ZTExMjBmMDAyY2ZfN2JiNzFkNWVjZWIwNDIyNzUxZTU4ZWZjYTJkYzkwYzhfSUQ6NzYzODE2MzE1ODIyMTU3MzI5OF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-```Plain Text
-CcQAAAAAAAAAAAAAAAAAAAAAAMzMjZmZmZmZmxYGzAAAAAAAAAALwCMjFN2GAzEsBwsNYMWWmxyYmZjFzMzwMbjZAAMMjZMzEzMADGfA
-```
-
-3. 天赋：风打（适合追击法师\猎人）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGM5YWFkODkxYjRjMTk4MTIzMjlmNWI3MjQyZjI1ZTBfZDhkZmM0NjVjZTcwYjNjYTYzMGQ1ZmRhNWY5MzJjNTdfSUQ6NzYzNTE2NTYxNDc1MDg2MjUzN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+![增强萨满天赋树](/uploads/talents/shaman-enhancement-talents.jpg)
 
 ```Plain Text
-CcQAAAAAAAAAAAAAAAAAAAAAAMzMzgZmZmZmxMzYGAAAAAAAAgNAbmxwGZBmhhGsAwsNYmx2yMWGjZjFzMzwMbjZAAmhZmhZmAzMYw4DA
+CcQAAAAAAAAAAAAAAAAAAAAAAMzMDMzMzMzMMzMDAAAAAAAAwGgNzYYjsAzwQDWAY2GMGbLzYhZmtxiZmZYmtxMAAzwMzMmZCMzgBjB
 ```
 
+（1）左侧天赋：共有1点可变天赋，根据下列情况选择
 
-4. 天赋：动物园杀手（打邪迪凯 兽王猎 恶魔术）
+①敌方有战士、龙、武僧、术士、牧师，出【战栗图腾】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjk2Y2NmMzI0YjAxODQ2ZTdkZWJlODY1ZDNmYmQ3MGJfMDNhNTVhODk3ZmU5ZGMyNDEzYjZhOGUwM2I0MWI0YTRfSUQ6NzYyMjI2MDA0ODk5MDk2NDY2OF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+②敌方有猎人，出【清毒图腾】
 
-```Plain Text
-CcQARUG2fGwHkLP0T7/MoTNl/MzMzgZmZmZmhZmZAAAAAAAAAshFstMjZmtFNLbDzwMTDWAY2GMGbLzYZMmtxiZmZYmtxMAAzwMmxMTMzMzgBjB
-```
+③有富裕天赋，出【静电充能】
 
+（2）右侧天赋：无变化
 
-左侧：不需要解诅咒，6-2解诅咒换成9-5强化妖术
+（3）PVP天赋：无变化
 
-右侧：不变
-
-PVP：挨打[天怒图腾]或者[根基图腾]换[钻地]，~~现在[天怒图腾]被动裂地术也触发，覆盖率很高~~3月13日已修复
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGVlMmFiNWNhMWFhY2QxZGY0ZTRjYmJhNjRkYzU4YTJfZTVkZTNlY2IwYzJmYzg3NjcwMzI2ZDkxNzg5N2M3MTRfSUQ6NzYxNTE3MTc3MzUyMDY0NTA0OV8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
-
-## 二、套装属性
+## 二、装备属性
 
 1. 全能>急速
 
-*主全能，挨打目标之一，舍弃精通暴击
+\*主全能，挨打目标之一，舍弃精通暴击
 
-2. 套装：两件套 头+胸
-
-3. 主动荣誉爆发饰品，+急速绿字**
-
+2. 套装：四件套不要头，大全能小急速胚子
+3. 散件：工程全能头+鞋子，制造业护腕+披风+戒指（全能急速+美化），其他部位大全能小急速
 4. 美化：奥纹内衬
-
 5. 宝石：坚韧鸡血石，无瑕迅捷青金石（全能急速）
-
 6. 附魔：
 
 附魔头盔 - 强化加速祝福
-
 附魔护肩 - 埃基尔松的迅捷
-
 附魔胸甲 - 世界之魂印记
-
 森林猎手的护甲片
-
 附魔靴子 - 远行者的狩猎
-
 附魔戒指 - 银月城之韧
-
 武器（主副手）：附魔武器 - 朗多雷之锐
 
-## 三、核心机制
 
-（0）机制理解
+7. 丝滑小连招
 
-A.火打：核心伤害，涌动图腾之后特别大
+（1）毁灭闪电空放：毁灭闪电即使没打到目标，也给BUFF增伤风打/火打，被风筝时直接用，不用管打人
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODk5MjEzYmU1ZTU5YTEzOGM3ZDVhNWRkY2E2ODk4NjRfZjg3ZDRmYzQ1ZjdiNjI2ZGRiNjkwMmVmNTEwZDRiYTVfSUQ6NzYxMzk3MzE1MDQxODA5NTMwNF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmJlYzI2NjFlMTMzZGUyNThjOTA3YWMyZmY4MWM0NzJfYWQ3NTE3Y2Y3MWNkMmQyZmFkZWQ0YmU2ODM0MjhjYWRfSUQ6NzYxMzk4MDYwODEwMDA3NjczN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-
-
-## 四、输出循环
-
-1. 技能优先级
-
-（1）平伤期-火打
-
-开场前准备：风怒武器、火舌武器、闪电盾、队友DPS大地盾、天怒
-
-攒豆：风打、火打
-
-耗豆：闪电箭
-
-
-*火打自动转移涌动图腾宏
-
-
-
-A.刮痧阶段
-
-a1.卡CD流电炽焰
-
-a2.无[灼热之手]，攒豆优先级：风暴打击>流电炽焰>毁灭闪电>熔岩猛击
-
-a3.触发[灼热之手]，攒豆优先级：熔岩猛击>风暴打击>流电炽焰>毁灭闪电
-
-a3.耗豆：10层漩涡打闪电箭，如果被风筝打10层以下闪电箭也可以
-
-*火增是一个围绕涌动图腾打30秒波次的专精，非涌动图腾期基本刮痧，可以多用控制\驱散来度过
-
-
-B.涌动图腾阶段（30秒一波小爆发）
-
-b1.预铺：火震-毁灭闪电 
-
-b2.军体拳：涌动图腾（触发[飞旋元素]）>裂地术（触发灼热图腾、震颤）>熔岩猛击（触发灼热之手、灼热图腾伤害）>10层始源风暴
-
-b3.军体拳打完，（灼热之手）熔岩猛击>风暴打击攒豆，闪电箭耗10豆，毁灭闪电亮了就按
-
-
-（2）爆发期-火打
-
-1分钟1波大爆发：
-
-a1.预铺：流电炽焰
-
-b2.开爆发：涌动图腾-裂地术-毁灭之风（无GCD）嗜血
-
-b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风打-闪电箭-火打风打-闪电箭……
-
-
-**核心逻辑，打出更多的10层闪电箭，延长灼热之手时间
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmQ3MjlmMWQ0ZGQ4NjVjZjAzOWI3MjJlMzY3NTgxYzlfYWM3ZWFhMmUwYjc1NDIxNmQ4MTRkNjIwNTFiYmU2YmFfSUQ6NzYxODA3NDk1MzQzNDU5ODU5MV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-
-（3）平伤期-风打
-
-攒豆优先级：风暴打击>流电炽焰>毁灭闪电>熔岩猛击
-
-耗豆：10层漩涡打闪电箭，如果被风筝打10层以下闪电箭也可以
-
-**PVP里面毁灭闪电数值非常低，能不打就不打
-
-
-（4）爆发期-风打
-
-0帧起手大爆发：
-
-流电炽焰>裂地术>嗜血+升腾>风打*N>毁灭闪电
-
-
-*没有升腾，裂地嗜血卡CD用就行
-
-
-2. 丝滑小连招
-
-（1）毁灭闪电空放：毁灭闪电即使没打到目标，也给BUFF增伤风打\火打，被风筝时直接用，不用管打人
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTM3M2IxMTBhOTYxMTAxYmE0NjU5NzcyZWRkZjNlODBfOTFiMDEwZmUwNjUwYWFhYThjNDM1ZTA1MzM3ODExMTBfSUQ6NzYxODA3NzQ5NzM2Nzg3NDc4MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+![示意图](/uploads/position/shaman-enhancement-01.jpg)
 
 （2）流电炽焰减速联动：流电炽焰是自然法术且必爆，联动[风暴束缚]给减速
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODg3NjZmZWI1MTg2YjY2NTY0YzA0NTQyNDViNzI4ZTJfMjhhNTU4MjkxODYxZGE0ODQ3OGQ1ODBkNDUwY2ZiM2ZfSUQ6NzYxODA3Nzg4NzQ1NDg1ODQzN18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
 （3）投掷电能”秒晕“：远处电能，用图腾投掷诺回来，防止电能被拆或者对面开技能档电能
-
-
-### 宏
-
-```Plain Text
-#showtooltips
-/cast 熔岩猛击
-/cast 涌动图腾
-```
-
-```Plain Text
-#showtooltips
-/cast 嗜血
-/cast 毁灭之风
-```
-
-```Plain Text
-#showtooltips
-/cast 嗜血
-/cast 升腾
-```
 
 ```Plain Text
 #showtooltips
@@ -206,27 +73,406 @@ b3.出伤：始源风暴（满豆）-火打-闪电箭-火打-闪电箭-火打风
 /cast [@cursor] 电能图腾
 ```
 
-## 五、技能解析
+8. 对局思路
 
-B.裂地术：小爆发，联动涌动图腾，招火狼，加急速，给一个后续的点爆发
+## 三、核心机制
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDc1NjhmYjY4MGE4ZTQ4MGZiODAxMmVmNzU2NGE2MzhfZjEyZmQzYzRkMDgzZDc5NDU2ZDFiNDc0NWU5YWI4ZTZfSUQ6NzYxMzk3MzUzODE3NDYzNTE5N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+1. 平伤机制
 
+A.【漩涡武器】
 
-C.毁灭之风：大爆发，没有GCD
+游戏内置天赋页面搜“漩涡武器”理解联动
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDgyMTg4ZThjNjM3NjQyYWI5NjYwZTU5N2Q5MDgxZDFfMTFhOTIxYzVlNTk0N2U0ODY1ODY4NGY3MjY2MWUyMjdfSUQ6NzYxMzk3Mzc0MDUxMTE2OTczM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+积攒漩涡：平砍、【流电炽焰】、【风暴打击】、【熔岩猛击】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YmQ1ZWRmOTBhYjljMDc5OTM4YjcxYTAwZGU2NDkzNGNfNDcwZTE5OTA4YWJhMDVlMGZkNzQ3OTVhODY0ODBhZmFfSUQ6NzYxMzk3OTc5NzkxNTkxMzE1Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+消耗漩涡：【闪电箭】
 
-## 六、位置
+B.【毁灭闪电】
 
-*（待补充）*
+游戏内置天赋页面搜“毁灭闪电”理解联动
+
+2. 爆发机制
+
+A.【升腾】
+
+游戏内置天赋页面搜“升腾”理解联动
+
+3. S2套装机制
+
+2件套：【流电炽焰】使主要目标每 2 秒爆发一次【火焰新星】，持续 6 秒。【火焰新星】对【流电炽焰】的主要目标造成的伤害提高 200%。
+
+4件套：【火焰新星】使【毁灭闪电】的冷却时间缩短 2 秒，并使你的下一个【毁灭闪电】伤害提高 8%，最多叠加 5 次。
+
+联动【流电炽焰】和【毁灭闪电】，提升技能优先级
+
+## 四、输出循环
+
+1. 技能优先级和逻辑
+
+①高亮【闪电箭】：【漩涡武器】>=9层
+
+②【毁灭闪电】：
+
+③【风暴打击】
+
+④【流电炽焰】
+
+⑤【熔岩猛击】
+
+=【强效净化术】，需要驱散时
+
+=【治疗之涌】，需要加血时
+
+哪个亮了按哪个，【流电炽焰】联动【风暴束缚】提供60%减速效果，远程靠近时先用
+
+需要保持的BUFF：
+
+【天怒】、【闪电盾】、【大地之盾】（队友）、【火舌武器】、【风怒武器】
+
+2. 爆发连招
+
+增强萨是一个通过平伤打穿对方防守牌，再卡CD用爆发技能获得击杀的专精，增强的爆发又大又长
+
+（1）【升腾】120秒大爆发
+
+连招：
+
+①【流电炽焰】：给主目标减速+增伤
+
+②【电能图腾】：可选，控住击杀目标，群控更好
+
+③【升腾】+【嗜血】-【毁灭闪电】
+
+④【风暴打击】\*N
+
+⑤平伤优先级
+
+（2）【嗜血】60秒小爆发
+
+没有连招，卡CD按
+
+```Plain Text
+#showtooltips
+/cast [@party1] 嗜血
+/cast 升腾
+```
+
+## 五、CD技能解析
+
+1. 位移【待补充】
+
+【阵风】：【阵风】主要用来进柱子、追击，在达拉然下水道、虎踞峰等地图，可以利用【阵风】跨越地形，实现低坡跳高坡，来风筝近战
+
+【狂野扑击】：主要用来后手追击，再敌方用了位移技能之后用，可以上高地
+
+【狂风图腾】：后手追击，开启爆发【升腾】/【嗜血】使用，配合【图腾投掷】往敌方远程目标放，可以整个路径加速
+
+2. 打断
+
+有实力尽量根断（在读条的后半段断条）
+
+【风剪】：全专精CD最短的打断，联动【风幕】给元素萨提供高额法系减伤，因为CD短且是远程，跟队友沟通优先元素萨断跳
+
+打断策略：
+
+冰法：【冰霜射线】>治疗的递减【变形术】=【冰霜之环】>【冰川尖刺】=【变形术】，\*变形术、冰川尖刺是骗打断
+
+火法：治疗的递减【变形术】=【冰霜之环】>【炎爆术】=【变形术】，\*变形术、炎爆术骗打断
+
+奥法：【奥术飞弹】>【奥术涌动】=【棱光冲击】=【变形术】>【奥术冲击】，\*所有技能都可能骗打断
+
+痛苦术：【鬼影缠身】之后的【吸取灵魂】>【鬼影缠身】>【幽冥收割】=【痛苦无偿】>【恐惧】=【吸取灵魂】，\*博弈鬼影缠身、痛苦无偿和吸取灵魂骗打断
+
+毁灭术：【混乱之箭】>【灵魂之火】>【恐惧】，\*混乱之间骗打断
+
+恶魔术：【古尔丹之手】>【召唤恶魔暴君】=【恐惧】，\*基本上不骗断，【古尔丹之手】和【恶魔箭】是双系，断恐惧、断暴君还是可以打伤害
+
+暗牧：任意暗系读条
+
+奶骑：【灼热凝视】
+
+奶萨：【闪电磁索】=【妖术】=治疗波，\*治疗波骗断
+
+奶龙：【青翠之拥】之后的【梦境吐息】（\*有位移动画和【废灵遮罩】提示）>【梦游】>【裂解】（断伤害回蓝），\*梦游骗打断
+
+奶德：【旋风】=【宁静】，\*旋风骗打断
+
+奶僧：【赤精之歌】（看到【平心之环】则没有出【赤经之歌】）>【抚慰之雾】=【碎玉闪电】，\*都可能骗打断
+
+神牧：任意神圣系读条，\*都可能骗打断
+
+白戒律：【苦修】=【终极苦修】>【心灵震爆】=【暗影愈合】
+
+黑戒律：【心灵震爆】=【暗影愈合】>【苦修】=【终极苦修】
+
+3. 控制
+
+【电能图腾】：*晕递减*  主要用来拆火，元素萨是一个总伤+拆火的专精，远处放【电能图腾】再【图腾投掷】保证命中率
+
+【妖术】：*变形递减*  主要用来拆火，妖术优先给法师、萨满会解诅咒的，没有就给容易命中的DPS专精（比如小心战士【盾反】、猎人【假死】等）
+
+【陷地图腾】：*定身递减*  主要丢给近战用来拆火，配合【图腾投掷】，可以二次定身
+
+4. 免控
+
+【战栗图腾】：解【魅惑】【精神控制】【梦游】【赤精之歌】，给治疗队友解
+
+【根基图腾】：3秒内吸收单体法术，主要用来拆火，吸对面连控或者大伤害读条
+
+根基策略：
+
+冰法：【寒冰宝珠】释放后2秒（等【冰风暴】释放后）>=治疗的递减【变形术】
+
+火法：【燃烧】>治疗的递减【变形术】=读条【炎爆术】
+
+奥法：【奥术涌动】释放后>=【棱光冲击】=【变形术】
+
+痛苦术：【鬼影缠身】>【幽冥收割】=【痛苦无偿】>【恐惧】
+
+毁灭术：【混乱之箭】=【灵魂之火】
+
+恶魔术：【古尔丹之手】>=【恐惧】
+
+暗牧：用在治疗被【沉默】之后
+
+奶骑：【神圣马驹】靠近己方治疗时，用【根基图腾】挡【制裁之锤】
+
+奶萨：【妖术】
+
+奶龙：【梦游】
+
+奶德：【旋风】
+
+奶僧：-
+
+神牧：-
+
+白戒律：【终极苦修】
+
+黑戒律：【终极苦修】
+
+【幽魂之狼】：解减速，作为快速换位置的方法
+
+【狂风图腾】：解减速
+
+【角斗士的勋章】：增强萨是一个肉搏型专精，勋章主要用来解晕交防守大牌或者解恐惧交【战栗图腾】解治疗或者在斩杀机会解对方的拆火如【拆卸】
+
+5. 爆发
+
+120秒【升腾】：全专精最拉爆发，卡CD按
+
+60秒【嗜血】：卡CD按，绑宏，对齐【升腾】
+
+```Plain Text
+#showtooltips
+/cast [@party1] 嗜血
+/cast 升腾
+```
+
+6. 减伤
+
+【星界转移】：*沉默可用*  萨满的盾墙，一般来说治疗吃控敌方开大爆发就开
+
+【掘地三尺】：*沉默可用*  萨满的无敌，除了引导类法术（【冰霜射线】【奥术飞弹】）和DOT伤害外，其他直接伤害可以免除，还可以出【勇士之矛】/【静电立场】等
+
+7. 魔物双修
+
+魔法吃沉默：【闪电箭】【流电炽焰】
+
+物理吃缴械：【风暴打击】【毁灭闪电】
+
+## 六、位置追击与风筝
+
+1. 拦截
+
+近战的首要职责——拦截敌方，顶出去然后通过减速、控制、打断来拦住敌方DPS和治疗，避免轻易靠近己方治疗做控制，让己方治疗处于一个更舒服位置（柱子里或者30码开外）加血，核心目标让治疗少吃控制，同时不卡治疗视野。
+
+2. 追击
+
+目标是敌方远程时，敌方远程通常会采取”拉扯“策略，即后场空地/柱子后面位移，引诱你追击，目的是把你的治疗拉出柱子（加血、驱散等），让己方治疗更容易被控制
+
+追：增强萨是一个打总伤+爆发击杀的专精，摸到人才有爆发数量（触发更多被动【毁灭之风】。有防守牌直接追打出敌方更多防守牌，同时也可以把击杀目标拉出来定位，让队友更容易集火
+
+不追：爆发真空期、队友跟不上或者自己没有防守牌了，择机找柱子拉扯或者转火等技能，增强萨有【流电炽焰】【闪电箭】打远距离
+
+转火：只有在打不到或者对面交硬减伤时，考虑转火倾泻伤害，增强萨是一个持续总伤的专精，爆发数量大于质量
+
+3. 风筝
+
+①速度差：风筝的第一步是速度差，【流电炽焰】给敌方60%减速，同时【狂风图腾】【幽魂之狼】可以解除减速获得加速
+
+②交换位移：需要风筝时，永远是后换位移，敌方先交位移（比如【冲锋】），己方再用【阵风】交换位移
+
+③控制型风筝：手里有【电能图腾】群晕时，靠近敌方治疗开展控制
+
+   拉扯型风筝：面对敌方近战爆发，在空地进行拉扯，保障自己远程输出+降低敌方近战伤害+保护己方治疗位置
+
+   防守型风筝：面对敌方远程爆发，己方治疗被强控无解，自身缺乏防守牌，进柱子卡敌方远程视野
+
+④风筝本质上一个防守牌，防守时才风筝（敌方爆发/我方治疗被控时）
+
+4. 柱子
+
+对于增强萨，首要是让己方治疗有空间在柱子里，不要让有控制的敌方轻易靠近己方治疗柱子
+
+只有在己方治疗被强控时（比如【胁迫】【冰冻陷阱】）时，才考虑进防守柱子风筝
+
+进攻时如果追进敌方柱子，可以通过走位卡柱子视野，来规避一些长读条，比如【旋风】【恐惧】等
 
 ## 七、致胜策略
 
-1. 对局思路
+1. 进攻
+
+增强萨是一个总伤高，爆发狠但CD长的专精
+
+（1）总伤角度
+
+①配合击晕控制，打好【升腾】爆发
+
+②使用好【狂风图腾】【幽灵之狼】【阵风】，追击敌方远程，提高【漩涡武器】触发
+
+③使用好【根基图腾】【战栗图腾】让己方治疗加血更稳
+
+（2）适配队友
+
+①战士：防守互补，都是靠总伤打穿对面
+
+2. 控制
+
+如前所述，增强萨的控制一是用来拆火爆发，二是用来拦截对面想靠近己方治疗的控制
+
+【电能图腾】：*晕递减*  主要用来拆火，其次爆发时用来定位，远处放【电能图腾】再【图腾投掷】保证命中率
+
+【妖术】：*变形递减*  主要用来拆火，妖术优先给法师、萨满会解诅咒的，没有就给容易命中的DPS专精（比如小心战士【盾反】、猎人【假死】等），或者给敌方想靠近己方治疗的控制
+
+【陷地图腾】：*定身递减*  主要丢给近战用来拆火，配合【图腾投掷】，可以二次定身想靠近己方治疗的敌人
+
+不要低估递减控制，爆发期敌方血线<50%，递减晕也足矣杀人
+
+3. 目标选择
+
+（1）破墙理论：正式服魔兽PVP有明显的攻防节奏，进攻方的爆发+控制不断的消耗防守方的防守+拆火/风筝，一个队伍的防守牌好比”一堵墙“，具体到击杀目标，他可能自己有3张牌，队友还能给他3张牌，击杀单一目标就需要打穿6张牌（让对方没牌可交），**因此，绝大部分对局中，都不建议“切换击杀目标”，**以拆火为目的或者持续伤害（对方开了硬减伤打不动）转火是可以的，但是打到一半更换”击杀目标“是大忌，会导致对方防守牌循环好，无法”破墙“
+
+\*只有在双近战VS双法刀的对局中，可以采取打离己方治疗最近的DPS这个策略，最终通过抑制”破墙“、或者治疗蓝耗取胜
+
+（2）目标选择：增强萨魔物双修，能对所有目标造成持续压力，目标选择主要取决于对面哪个DPS能干扰己方输出
+
+①建议击杀目标：优先各种有读条控制的专精，包括不限于法师、术士、德鲁伊
+
+                         其次选被动物理减伤低的专精，比如迪凯、增强、惩戒、猎人、暗牧、元素
+
+②可选击杀目标：没有【消失】的刺杀/敏锐，埋头狂追脱节的战士，激进位移的浩劫/噬灭
+
+③避免击杀目标：死打高全能狂徒
+
+4. 防守
+
+元素利用高效的盾墙类防守牌【星界转移】【掘地三尺】规避大伤害，依靠被动【自然守护者】【生机盎然】【风幕】提升被动硬度，依靠【风剪】【根基图腾】来干扰对面法系进攻
+
+（1）防守循环
+
+第一波：【星界转移】
+
+第二波：队友救，自己拆
+
+第三波：【掘地三尺】
+
+第四波：队友救，自己拆
+
+第五波：【星界转移】
+
+（2）预判防守
+
+很多专精被晕开不出防守牌，需要靠预判开防守牌
+
+举例而言，己方治疗吃到【闷棍】/【致盲】时，元素预判挨打目标，交出【根基图腾】/【电能图腾】
+
+或者敌方要靠近你的治疗时，想办法提前阻止对方
+
+5. 拆火
+
+拆火的技能：通常使用控制技能阻止对方爆发，元素萨需要养成习惯，尽可能把各种控制用来拆火
+
+拆火的时机：当敌方开启爆发和/或治疗被控时，拆火是作为防守牌CD时的最好补充
+
+大部分时候，拆火和防守是一种互补/连续的关系，以射击猎【百发百中】为例，法师先【冰盾】档一发后，队伍盗贼用【偷袭】接【缴械】完成拆火；如果盗贼【偷袭】期间法师【冰盾】，这个【偷袭】拆火就浪费了
+
+拆火的优先级：优先拆火没有徽章的敌人>其次拆火击杀目标>再次拆火爆发更大敌人（如果敌方都有徽章）
+
+以敏锐贼+火法为例，当对面盗贼【肾击】治疗，暗步【偷袭】你的队友，而火法开启【燃烧】爆发时，作为冰迪凯如何拆火？
+
+第一直觉，【燃烧】伤害更大，应该控制火法，拖延【燃烧】，于是你用了【妖术】，结果对面法师有【角斗士的勋章】，交章继续爆发，队友被击杀
+
+正确的预判是，先看徽章，如果这个时候盗贼没有徽章，直接【妖术】盗贼+【根基图腾】给队友，让队友偷袭醒来后开出防守牌，就是一波优秀的拆火
+
+以射击猎+野德为例，当对面野射同时开启爆发【化身：阿莎曼之灵】【百发百中】且都有徽章，你选择拆谁？如果你们选择击杀射击猎，那么直接【电能图腾】，如果他交章，则更容易被击杀（晕里开不出【灵龟守护】），如果他不交章则被拆火且吃大伤害，横竖都是赚
 
 ## 八、对位技巧
 
-*（待补充）*
+1. 邪DK
+
+2. 冰DK
+
+3. 武器战
+
+4. 狂暴战
+
+5. 惩戒骑
+
+6. 兽王猎
+
+7. 射击猎
+
+8. 生存猎
+
+9. 增强萨
+
+10. 元素萨
+
+11. 湮灭龙
+
+12. 鸟德
+
+13. 野德
+
+14. 刺杀贼
+
+15. 狂徒贼
+
+16. 敏锐贼
+
+17. 浩劫DH
+
+18. 噬灭DH
+
+19. 踏风僧
+
+20. 冰法
+
+21. 火法
+
+22. 奥法
+
+23. 痛苦术
+
+24. 毁灭术
+
+25. 恶魔术
+
+26. 暗牧
+
+27. 奶骑
+
+28. 奶萨
+
+29. 奶龙
+
+30. 奶德
+
+31. 奶僧
+
+32. 神牧
+
+33. 白戒律
+
+34. 黑戒律
