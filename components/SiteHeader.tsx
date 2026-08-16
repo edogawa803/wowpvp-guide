@@ -4,10 +4,10 @@ import MobileNav from "./MobileNav";
 
 const navItems = [
   { href: "/", label: "首页" },
-  { href: "/classes", label: "职业攻略" },
-  { href: "/changes", label: "近期改动" },
-  { href: "/guides/pvp-gearing", label: "装备指南" },
   { href: "/guides/addons-guide", label: "插件指南" },
+  { href: "/classes", label: "职业攻略" },
+  { href: "/guides/pvp-gearing", label: "装备指南" },
+  { href: "/changes", label: "近期改动" },
   { href: "/news", label: "资讯聚合" },
   // 管理后台不在导航展示，管理员直接访问 /admin
 ];

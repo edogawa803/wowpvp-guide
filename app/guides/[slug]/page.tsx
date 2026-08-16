@@ -70,8 +70,8 @@ export default async function GuideDetailPage({ params }: PageProps) {
   return (
     <div className="space-y-6">
       <nav className="text-sm text-base-400">
-        <Link href="/guides" className="transition-colors hover:text-accent-400">
-          通用攻略
+        <Link href="/" className="transition-colors hover:text-accent-400">
+          首页
         </Link>
         <span className="mx-2">/</span>
         <span className="text-base-300">{guide.frontmatter.title}</span>

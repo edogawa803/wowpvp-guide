@@ -1,32 +1,11 @@
 import Link from "next/link";
-import { getClasses, getAllGuides } from "@/lib/content";
+import { getClasses } from "@/lib/content";
 import ClassCard from "@/components/ClassCard";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById } from "@/components/icons-manifest";
 
-/** 通用攻略入口的展示文案（按 slug 匹配，缺失时回退到 frontmatter 标题） */
-const GUIDE_CARDS: Record<string, { label: string; desc: string }> = {
-  "pvp-gearing": {
-    label: "装备获取",
-    desc: "征服点数装备获取路线、属性优先级与毕业配装思路。",
-  },
-  "tier-list": {
-    label: "强度排行",
-    desc: "当前赛季各专精梯度参考，理性看待强度，拒绝焦虑。",
-  },
-  "race-choice": {
-    label: "种族选择",
-    desc: "种族技能对 PVP 的实际影响与选择建议。",
-  },
-  "useful-websites": {
-    label: "常用网站",
-    desc: "天梯、天赋、配装与数据查询的实用站点合集。",
-  },
-};
-
 export default function HomePage() {
   const classes = getClasses();
-  const guides = getAllGuides();
   const specCount = classes.reduce((n, c) => n + (c.specs?.length ?? 0), 0);
 
   return (
@@ -80,6 +59,35 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ============ 插件指南（置顶栏目） ============ */}
+      <section>
+        <Link
+          href="/guides/addons-guide"
+          className="group flex flex-col gap-4 rounded-xl border border-base-700 bg-base-900 p-6 transition-colors hover:border-accent-600/50 sm:flex-row sm:items-center sm:justify-between sm:p-8"
+        >
+          <div>
+            <h2 className="text-xl font-bold text-base-100 transition-colors group-hover:text-accent-300">
+              插件指南
+            </h2>
+            <p className="mt-2 max-w-xl text-sm leading-6 text-base-400">
+              PVP 界面布局与插件配置完整方案：编辑模式、BBP / BBF / SARENA /
+              MiniAura / PvP_sound 字符串一键导入。
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2 text-xs text-base-300">
+            <span className="rounded-full border border-base-600 px-3 py-1">
+              界面布局
+            </span>
+            <span className="rounded-full border border-base-600 px-3 py-1">
+              插件字符串
+            </span>
+            <span className="rounded-full bg-accent-600/15 px-3 py-1 font-medium text-accent-300 transition-colors group-hover:bg-accent-600/25">
+              进入 →
+            </span>
+          </div>
+        </Link>
+      </section>
+
       {/* ============ 职业专精导航 ============ */}
       <section>
         <div className="mb-6 flex items-end justify-between">
@@ -108,35 +116,6 @@ export default function HomePage() {
               specs={cls.specs}
             />
           ))}
-        </div>
-      </section>
-
-      {/* ============ 通用攻略入口 ============ */}
-      <section>
-        <h2 className="mb-6 border-l-3 border-accent-500 pl-3 text-xl font-bold text-base-100">
-          通用攻略
-        </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {guides.map((guide) => {
-            const meta = GUIDE_CARDS[guide.slug];
-            return (
-              <Link
-                key={guide.slug}
-                href={`/guides/${guide.slug}`}
-                className="group rounded-lg border border-base-700 bg-base-900 p-5 transition-colors hover:border-accent-600/50"
-              >
-                <h3 className="font-semibold text-base-100 transition-colors group-hover:text-accent-300">
-                  {meta?.label ?? guide.frontmatter.title}
-                </h3>
-                <p className="mt-2 text-sm leading-6 text-base-400">
-                  {meta?.desc ?? guide.frontmatter.title}
-                </p>
-                <p className="mt-4 text-xs text-accent-400 opacity-0 transition-opacity group-hover:opacity-100">
-                  阅读全文 →
-                </p>
-              </Link>
-            );
-          })}
         </div>
       </section>
 
