@@ -59,35 +59,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 插件指南（置顶栏目） ============ */}
-      <section>
-        <Link
-          href="/guides/addons-guide"
-          className="group flex flex-col gap-4 rounded-xl border border-base-700 bg-base-900 p-6 transition-colors hover:border-accent-600/50 sm:flex-row sm:items-center sm:justify-between sm:p-8"
-        >
-          <div>
-            <h2 className="text-xl font-bold text-base-100 transition-colors group-hover:text-accent-300">
-              插件指南
-            </h2>
-            <p className="mt-2 max-w-xl text-sm leading-6 text-base-400">
-              PVP 界面布局与插件配置完整方案：编辑模式、BBP / BBF / SARENA /
-              MiniAura / PvP_sound 字符串一键导入。
-            </p>
-          </div>
-          <div className="flex shrink-0 flex-wrap gap-2 text-xs text-base-300">
-            <span className="rounded-full border border-base-600 px-3 py-1">
-              界面布局
-            </span>
-            <span className="rounded-full border border-base-600 px-3 py-1">
-              插件字符串
-            </span>
-            <span className="rounded-full bg-accent-600/15 px-3 py-1 font-medium text-accent-300 transition-colors group-hover:bg-accent-600/25">
-              进入 →
-            </span>
-          </div>
-        </Link>
-      </section>
-
       {/* ============ 职业专精导航 ============ */}
       <section>
         <div className="mb-6 flex items-end justify-between">
@@ -117,38 +88,6 @@ export default function HomePage() {
             />
           ))}
         </div>
-      </section>
-
-      {/* ============ 资讯聚合入口 ============ */}
-      <section>
-        <Link
-          href="/news"
-          className="group flex flex-col gap-4 rounded-xl border border-base-700 bg-base-900 p-6 transition-colors hover:border-accent-600/50 sm:flex-row sm:items-center sm:justify-between sm:p-8"
-        >
-          <div>
-            <h2 className="text-xl font-bold text-base-100 transition-colors group-hover:text-accent-300">
-              资讯聚合
-            </h2>
-            <p className="mt-2 max-w-xl text-sm leading-6 text-base-400">
-              汇总官方蓝帖职业改动、NGA 精华帖与 B 站 PVP
-              教学视频，第一时间掌握赛季环境变化。
-            </p>
-          </div>
-          <div className="flex shrink-0 flex-wrap gap-2 text-xs text-base-300">
-            <span className="rounded-full border border-base-600 px-3 py-1">
-              蓝帖改动
-            </span>
-            <span className="rounded-full border border-base-600 px-3 py-1">
-              NGA 精华
-            </span>
-            <span className="rounded-full border border-base-600 px-3 py-1">
-              B 站视频
-            </span>
-            <span className="rounded-full bg-accent-600/15 px-3 py-1 font-medium text-accent-300 transition-colors group-hover:bg-accent-600/25">
-              进入 →
-            </span>
-          </div>
-        </Link>
       </section>
     </div>
   );
