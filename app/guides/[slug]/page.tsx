@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getAllGuideSlugs, getGuideBySlug } from "@/lib/content";
+import { getAllGuideSlugs, getGuideBySlug, formatDate } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
 import HighlightComments from "@/components/HighlightComments";
 
@@ -69,12 +69,17 @@ export default async function GuideDetailPage({ params }: PageProps) {
 
   return (
     <div className="space-y-6">
-      <nav className="text-sm text-base-400">
+      <nav className="flex flex-wrap items-center gap-x-2 text-sm text-base-400">
         <Link href="/" className="transition-colors hover:text-accent-400">
           首页
         </Link>
-        <span className="mx-2">/</span>
+        <span>/</span>
         <span className="text-base-300">{guide.frontmatter.title}</span>
+        {guide.frontmatter.updated && (
+          <span className="ml-auto text-xs text-base-500">
+            更新时间：<span className="text-accent-400">{formatDate(guide.frontmatter.updated)}</span>
+          </span>
+        )}
       </nav>
 
       <div className="flex flex-col gap-8 lg:flex-row">
@@ -82,7 +87,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
           <div className="prose-wow" data-article dangerouslySetInnerHTML={{ __html: html }} />
           {guide.frontmatter.updated && (
             <p className="mt-8 border-t border-base-700 pt-4 text-xs text-base-400">
-              最后更新：{String(guide.frontmatter.updated)}
+              最后更新：{formatDate(guide.frontmatter.updated)}
             </p>
           )}
         </article>

@@ -104,6 +104,43 @@ export function getSpecsByClass(classId: string): SpecEntry[] {
   return getAllSpecs().filter((s) => s.frontmatter.classId === classId);
 }
 
+/** 把 frontmatter 日期（字符串或 gray-matter 解析出的 Date）格式化为 YYYY-MM-DD */
+export function formatDate(raw: unknown): string {
+  if (raw == null) return "";
+  if (raw instanceof Date) {
+    if (Number.isNaN(raw.getTime())) return "";
+    const p = (n: number) => String(n).padStart(2, "0");
+    return `${raw.getFullYear()}-${p(raw.getMonth() + 1)}-${p(raw.getDate())}`;
+  }
+  const s = String(raw);
+  const d = new Date(s.includes("T") ? s : s.replace(/\//g, "-"));
+  if (Number.isNaN(d.getTime())) return s;
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+
+/** slug → frontmatter.updated 映射（供列表页标注 NEW 徽章） */
+export function getSpecUpdatedMap(): Record<string, string> {
+  const map: Record<string, string> = {};
+  for (const s of getAllSpecs()) {
+    const f = formatDate(s.frontmatter.updated);
+    if (f) map[s.slug] = f;
+  }
+  return map;
+}
+
+/** 判断 updated 日期是否在近 N 天内（默认 7 天），用于 NEW 徽章 */
+export function isRecentlyUpdated(
+  updated: unknown,
+  days = 7
+): boolean {
+  const f = formatDate(updated);
+  if (!f) return false;
+  const d = new Date(f);
+  const diff = Date.now() - d.getTime();
+  return diff >= 0 && diff <= days * 24 * 3600 * 1000;
+}
+
 /* ============ 通用攻略 content/guides/*.md ============ */
 
 /** 全部通用攻略条目（按 order 升序） */

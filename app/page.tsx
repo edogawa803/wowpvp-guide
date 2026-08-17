@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getClasses } from "@/lib/content";
+import { getClasses, getSpecUpdatedMap } from "@/lib/content";
 import ClassCard from "@/components/ClassCard";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById } from "@/components/icons-manifest";
@@ -7,6 +7,7 @@ import { classIconById } from "@/components/icons-manifest";
 export default function HomePage() {
   const classes = getClasses();
   const specCount = classes.reduce((n, c) => n + (c.specs?.length ?? 0), 0);
+  const updatedMap = getSpecUpdatedMap();
 
   return (
     <div className="space-y-14">
@@ -85,6 +86,7 @@ export default function HomePage() {
               name={cls.name}
               color={cls.color}
               specs={cls.specs}
+              updatedMap={updatedMap}
             />
           ))}
         </div>

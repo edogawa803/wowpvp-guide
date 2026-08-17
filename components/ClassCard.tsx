@@ -2,6 +2,7 @@ import Link from "next/link";
 import SpecBadge from "./SpecBadge";
 import ClassIcon from "./ClassIcon";
 import { classIconById, specIconBySlug } from "./icons-manifest";
+import { isRecentlyUpdated } from "@/lib/content";
 
 /** 与 content/meta/classes.json 中 specs 条目兼容的宽松结构 */
 export interface ClassCardSpec {
@@ -17,13 +18,15 @@ export interface ClassCardProps {
   name: string;
   color: string;
   specs: ClassCardSpec[];
+  /** slug → 更新日期，用于近一周更新的 NEW 徽章 */
+  updatedMap?: Record<string, string>;
 }
 
 /**
  * 职业卡片：职业色左侧边框 + 左上角职业色柔光晕染 + 圆形职业图标 +
  * 旗下专精链接列表（带专精小图标）。供首页与职业总览页复用。
  */
-export default function ClassCard({ id, name, color, specs }: ClassCardProps) {
+export default function ClassCard({ id, name, color, specs, updatedMap }: ClassCardProps) {
   const classIcon = classIconById[id] ?? null;
 
   return (
@@ -55,6 +58,7 @@ export default function ClassCard({ id, name, color, specs }: ClassCardProps) {
                   role={spec.role}
                   color={color}
                   icon={specIconBySlug[slug] ?? null}
+                  isNew={isRecentlyUpdated(updatedMap?.[slug])}
                 />
               </Link>
             </li>

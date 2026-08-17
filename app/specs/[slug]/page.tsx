@@ -8,6 +8,7 @@ import {
   getSpecBySlug,
   getSpecsByClass,
   getClassById,
+  isRecentlyUpdated,
 } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
 import ClassIcon from "@/components/ClassIcon";
@@ -331,8 +332,13 @@ export default async function SpecPage({
                 aria-label="章节导航"
                 className="rounded-xl border border-base-700 bg-base-900 p-5"
               >
-                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
+                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent-400">
                   本章节目录
+                  {isRecentlyUpdated(frontmatter.updated) && (
+                    <span className="rounded bg-accent-500 px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wide text-base-950">
+                      NEW
+                    </span>
+                  )}
                 </p>
                 <ol className="mt-3 space-y-1">
                   {toc.map((item) => (

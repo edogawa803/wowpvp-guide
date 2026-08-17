@@ -65,6 +65,23 @@ function readArray<T>(relPath: string): T[] {
   return Array.isArray(parsed) ? (parsed as T[]) : [];
 }
 
+/** 聚合数据文件的最新修改时间（YYYY-MM-DD HH:mm），文件缺失返回 null */
+function aggregationMtime(): string | null {
+  let latest = 0;
+  for (const f of ["patch-notes.json", "nga-threads.json", "bilibili-videos.json"]) {
+    try {
+      const st = fs.statSync(path.join(process.cwd(), "data", "aggregation", f));
+      if (st.mtimeMs > latest) latest = st.mtimeMs;
+    } catch {
+      /* ignore */
+    }
+  }
+  if (!latest) return null;
+  const d = new Date(latest);
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+
 interface ClassMeta {
   id: string;
   name: string;
@@ -182,6 +199,12 @@ export default function NewsPage() {
               {config.ngaCutoffDate || "未配置"}
             </span>
           </span>
+          {aggregationMtime() && (
+            <span className="rounded-full border border-base-700 bg-base-900 px-3 py-1 text-base-300">
+              数据更新时间：
+              <span className="text-accent-400">{aggregationMtime()}</span>
+            </span>
+          )}
         </div>
         <Link
           href="/changes"
