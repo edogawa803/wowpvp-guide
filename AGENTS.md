@@ -28,6 +28,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 ## 典型迭代场景怎么改
 
 - 改攻略文字/图片/视频 → 让用户用 `/admin`，或直接编辑 `content/` 下 md
+- **content/specs/*.md 有任何提交后** → 重跑 `python scripts/gen-section-updates.py` 重新生成 `data/spec-section-updates.json`（章节目录 NEW 徽章数据源，近 3 天更新的章节标 NEW），与内容一起提交
 - 加新专精/新攻略 → content 加 md + classes.json 登记 + `npm run build` 验证
 - 改版式/样式 → 只动 `app/` 页面组件和 `globals.css`，不动 lib
 - 改导航 → `components/SiteHeader.tsx` 的 navItems（当前顺序：首页/职业攻略/近期改动/装备指南/插件指南/资讯聚合）；移动端汉堡菜单是客户端组件 `components/MobileNav.tsx`（md 断点切换）

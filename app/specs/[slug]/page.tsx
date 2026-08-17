@@ -222,6 +222,25 @@ export default async function SpecPage({
     }
   })();
 
+  // 章节级更新日期（由 scripts/gen-section-updates.py 依据 git 历史生成）
+  const sectionUpdates: Record<string, string> = (() => {
+    try {
+      const filePath = path.join(
+        process.cwd(),
+        "data",
+        "spec-section-updates.json"
+      );
+      if (!fs.existsSync(filePath)) return {};
+      const parsed = JSON.parse(fs.readFileSync(filePath, "utf8")) as Record<
+        string,
+        Record<string, string>
+      >;
+      return parsed[slug] ?? {};
+    } catch {
+      return {};
+    }
+  })();
+
   return (
     <div className="space-y-10">
       {/* 长页锚点平滑滚动（不影响其他页面布局） */}
@@ -332,13 +351,8 @@ export default async function SpecPage({
                 aria-label="章节导航"
                 className="rounded-xl border border-base-700 bg-base-900 p-5"
               >
-                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent-400">
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
                   本章节目录
-                  {isRecentlyUpdated(frontmatter.updated) && (
-                    <span className="rounded bg-accent-500 px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wide text-base-950">
-                      NEW
-                    </span>
-                  )}
                 </p>
                 <ol className="mt-3 space-y-1">
                   {toc.map((item) => (
@@ -348,6 +362,11 @@ export default async function SpecPage({
                         className="group flex items-baseline rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400"
                       >
                         <span className="min-w-0 truncate">{item.text}</span>
+                        {isRecentlyUpdated(sectionUpdates[item.text], 3) && (
+                          <span className="ml-1.5 shrink-0 rounded bg-accent-500 px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wide text-base-950">
+                            NEW
+                          </span>
+                        )}
                       </a>
                     </li>
                   ))}
