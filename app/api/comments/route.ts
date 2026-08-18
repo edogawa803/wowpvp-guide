@@ -34,7 +34,7 @@ function writeJsonFile(filePath: string, data: unknown): void {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n", "utf8");
 }
 
-const PAGE_RE = /^(specs|guides)\/[a-z0-9][a-z0-9-]*$/;
+const PAGE_RE = /^(specs|guides)\/[a-z0-9][a-z0-9-]*$|^[a-z][a-z0-9-]*$/;
 
 function isValidPage(p: string): boolean {
   return PAGE_RE.test(p);

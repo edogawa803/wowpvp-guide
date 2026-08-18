@@ -13,7 +13,6 @@ import {
 import { markdownToHtml } from "@/lib/markdown";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById, specIconBySlug } from "@/components/icons-manifest";
-import HighlightComments from "@/components/HighlightComments";
 import { getSpecChanges } from "@/lib/changes";
 
 /* ============ 聚合数据类型（与数据契约一致） ============ */
@@ -630,7 +629,7 @@ export default async function SpecPage({
           </ul>
         </section>
       )}
-      <HighlightComments page={`specs/${slug}`} />
+      {/* 划线评论由 layout 全局挂载（components/HighlightCommentsGlobal） */}
     </div>
   );
 }

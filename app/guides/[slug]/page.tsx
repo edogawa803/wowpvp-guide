@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllGuideSlugs, getGuideBySlug, formatDate } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
-import HighlightComments from "@/components/HighlightComments";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -114,7 +113,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
           </aside>
         )}
       </div>
-      <HighlightComments page={`guides/${slug}`} />
+      {/* 划线评论由 layout 全局挂载（components/HighlightCommentsGlobal） */}
     </div>
   );
 }

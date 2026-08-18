@@ -3,6 +3,7 @@ import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SpellTooltips from "@/components/SpellTooltips";
+import HighlightCommentsGlobal from "@/components/HighlightCommentsGlobal";
 
 export const metadata: Metadata = {
   title: {
@@ -22,12 +23,17 @@ export default function RootLayout({
     <html lang="zh-CN">
       <body className="flex min-h-screen flex-col bg-base-950 text-base-200">
         <SiteHeader />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6">
+        <main
+          data-article
+          className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6"
+        >
           {children}
         </main>
         <SiteFooter />
         {/* 自建技能 tooltip：悬停【技能名】展示官方客户端数据卡片 */}
         <SpellTooltips />
+        {/* 全局划线评论：所有子页面可划词评论（/admin 除外） */}
+        <HighlightCommentsGlobal />
       </body>
     </html>
   );
