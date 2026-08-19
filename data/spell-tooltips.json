@@ -3632,5 +3632,183 @@
   "range": "100 码",
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelcrafting_jadeserpent.jpg"
+ },
+ "58984": {
+  "name": "影遁",
+  "desc": "激活之后遁入阴影，降低敌人侦测到你的几率。持续直到取消或进行移动。取消这个效果之后，你对任何仍在战斗中的敌人造成的威胁值将恢复。",
+  "castTime": "瞬发",
+  "cooldown": "2 分钟冷却",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ambush.jpg"
+ },
+ "16974": {
+  "name": "掠食者的迅捷",
+  "desc": "在你使用终结技时，每个连击点数有20%的几率使你的下一个愈合或纠缠根须变为瞬发，不消耗法力值，并且在任何形态下都可以使用。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_pet_cat.jpg"
+ },
+ "127797": {
+  "name": "乌索尔旋风",
+  "desc": "在目标位置制造一股持续10的旋风，使码范围内的所有敌人移动速度降低50%。敌人首次尝试离开漩涡时，狂风会将其拉回漩涡中心。可在所有形态下使用。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_ursolsvortex.jpg"
+ },
+ "158188": {
+  "name": "潜行",
+  "desc": "使你进入潜行状态直到取消为止，悄悄地接近敌人而不被发现。$?s14062[潜行时移动速度提高%，造成的伤害提高%。]?s108209[潜行时技能的消耗降低%。][]潜行状态下或脱离潜行之后秒内进行的攻击将额外造成%的伤害。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_stealth.jpg"
+ },
+ "191773": {
+  "name": "龙息",
+  "desc": "",
+  "castTime": "瞬发",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
+ },
+ "203242": {
+  "name": "邪恶之爪",
+  "desc": "感染伤口现在最多可叠加2层，每层效果使目标受到的所有治疗效果降低8%。\r\n\r\n感染伤口现在也可以通过割裂施加。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_feraldruid_openwounds.jpg"
+ },
+ "236716": {
+  "name": "野性力量",
+  "desc": "重殴目标，造成相当于其最大生命值8%的物理伤害。",
+  "cost": "400 怒气",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "cooldown": "3 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_maul.jpg"
+ },
+ "250388": {
+  "name": "猛虎之怒",
+  "desc": "造成的伤害提高25%，且能量恢复速度提高100%，持续。",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_jungletiger.jpg"
+ },
+ "314330": {
+  "name": "迎头痛击",
+  "desc": "你向目标冲锋，发动迎头痛击，打断其正在施放的法术并使其在内无法施放该系法术。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_bone_skull_04.jpg"
+ },
+ "321758": {
+  "name": "节能施法",
+  "desc": "在节能施法状态下，奥术飞弹会额外发射1枚飞弹。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_manaburn.jpg"
+ },
+ "390171": {
+  "name": "积雪",
+  "desc": "一场猛烈的暴风雪跟随着你，持续6，使敌人减速%，而且每1造成20%法术强度点冰霜伤害。\r\n\r\n被暴风雪连续命中的敌人会被冻结在寒冰中，而且昏迷。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "1 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_blueflamestrike.jpg"
+ },
+ "391874": {
+  "name": "猛虎之韧",
+  "desc": "猛虎之怒会使你的下391873n个终结技恢复1个连击点数。\r\n\r\n猛虎之怒还会使你的流血技能和月火术的持续性伤害在其整个持续时间内额外提升10%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_healinginstincts.jpg"
+ },
+ "391978": {
+  "name": "血管裂创",
+  "desc": "割裂和斜掠的持续时间延长25%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg"
+ },
+ "431905": {
+  "name": "化身",
+  "desc": "菲莱克跃向阿梅达希尔上方的天空，化为巨龙形态后降落，落地时对所有玩家造成点物理伤害，并将他们击飞。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_protodragon2shadowflamemount.jpg"
+ },
+ "449193": {
+  "name": "自如变形",
+  "desc": "撕碎、斜掠和迎头痛击可以在任意形态下使用，必要时会使你变形为猎豹形态。\r\n\r\n裂伤可以在任意形态下使用，并使你变形为熊形态。\r\n\r\n如已习得枭兽形态，愤怒和星火术可以使你变形为枭兽形态。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_mastershapeshifter.jpg"
+ },
+ "439530": {
+  "name": "共生绽华",
+  "desc": "割裂和斜掠的伤害有几率使受害者体内长出觅血缠藤，在内造成439531o1点流血伤害。\r\n\r\n野性成长和愈合的治疗效果有几率使目标身上长出共生绽华，在6内恢复439530o1点生命值。\r\n\r\n多次施加可以重叠生效。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_lifeblood.jpg"
+ },
+ "449646": {
+  "name": "野蛮暴怒",
+  "desc": "猛虎之怒使你的急速提高10%，能量回复速度提高25%，持续8。",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_kingofthejungle.jpg"
+ },
+ "468867": {
+  "name": "斜掠",
+  "desc": "斜掠目标，造成0.4点流血伤害，并在15内额外造成155722o1点流血伤害。使目标的移动速度降低20%，持续12。\r\n\r\n如果在潜行时使用，则使目标昏迷4，而且伤害提高60%。\r\n\r\n如果在潜行时使用，则使目标昏迷4，而且伤害提高60%。\r\n\r\n奖励1个连击点数。",
+  "cost": "35 能量",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_disembowel.jpg"
+ },
+ "468869": {
+  "name": "撕碎",
+  "desc": "撕碎目标，对其造成133.3%攻击强度点物理伤害。对流血的目标造成的伤害提高25%。对流血的目标造成的伤害提高5%，并施加痛击的流血效果。\r\n\r\n在潜行状态下，撕碎造成的伤害提高60%，有双倍的几率产生爆击，且能额外生成1个连击点数。\r\n\r\n在潜行状态下，撕碎造成的伤害提高60%，有双倍的几率产生爆击，且能额外生成1个连击点数。\r\n\r\n奖励1个连击点数。",
+  "cost": "40 能量",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_vampiricaura.jpg"
+ },
+ "468885": {
+  "name": "割裂",
+  "desc": "终结技，使目标持续受到流血伤害。连击点数越多，持续时间越长。\r\n\r\n 1点：在8秒内造成点伤害\r\n 2点：在12秒内造成点伤害\r\n 3点：在16秒内造成点伤害\r\n 4点：在20秒内造成点伤害\r\n 5点：在24秒内造成点伤害",
+  "cost": "20 能量",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ghoulfrenzy.jpg"
+ },
+ "468887": {
+  "name": "凶猛撕咬",
+  "desc": "终结技，根据连击点数决定造成的物理伤害，最多额外消耗31.2点能量值使伤害最多提高100%。\r\n\r\n 1点：0.4点伤害\r\n 2点：0.8点伤害\r\n 3点：1.1点伤害\r\n 4点：1.5点伤害\r\n 5点：1.9点伤害",
+  "cost": "25 能量",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_ferociousbite.jpg"
+ },
+ "469012": {
+  "name": "生死循环",
+  "desc": "月火术、阳炎术、星辰耀斑和星辰坠落造成全部伤害的所需时间减少15%，你的持续治疗效果造成全部治疗所需时间减少15%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_cyclone.jpg"
+ },
+ "1263660": {
+  "name": "隐秘捕食者",
+  "desc": "猛虎之怒使你在接下来1263962u次产生连击点数的攻击后发动一次最大伤害的无形攻击。割裂和无形攻击的伤害提高30%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_druid_unseenpredator.jpg"
+ },
+ "1288190": {
+  "name": "狂野冲锋",
+  "desc": "施法者向前冲刺，对路径上的玩家造成7点物理伤害，并每1秒额外造成3点物理伤害，同时将其击退。",
+  "castTime": "3 秒施法",
+  "range": "100 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elementalearth2.jpg"
+ },
+ "1310575": {
+  "name": "征服者的烈毒清漆",
+  "desc": "将烈毒之渊套装的头盔、胸甲或腿甲在竞技场、战场和战争模式中的最低物品等级提升至344。\r\n\r\n头盔将无法通过烈毒珠宝师的底座获得额外插槽。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_alchemy_90_modifiedreagent_green.jpg"
  }
 }
