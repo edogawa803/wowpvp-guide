@@ -7,12 +7,15 @@ import path from "node:path";
 export interface ChangeItem {
   text?: string;
   note?: string;
+  /** 改动批次（如 "2026-08-25"），缺省为 12.1 初始补丁 */
+  batch?: string;
 }
 
 export interface ChangeSection {
   name: string;
   specSlug?: string;
   note?: string;
+  batch?: string;
   items?: ChangeItem[];
   subsections?: ChangeSection[];
 }
@@ -41,6 +44,10 @@ export interface ClassChangesData {
   title: string;
   published: string;
   source: string;
+  /** 最新热修批次日期（如 "2026-08-25"），专精页只展示该批次 */
+  latestBatch?: string;
+  batchLabel?: string;
+  batchSource?: string;
   classGeneral?: ChangeItem[];
   classes?: ClassChanges[];
   pvp?: PvpChanges;
@@ -77,8 +84,10 @@ function collectSectionItems(
   section: ChangeSection,
   out: ChangeItem[]
 ): void {
-  if (section.note) out.push({ note: section.note });
-  for (const item of section.items ?? []) out.push(item);
+  const tag = (item: ChangeItem): ChangeItem =>
+    section.batch ? { ...item, batch: section.batch } : item;
+  if (section.note) out.push(tag({ note: section.note }));
+  for (const item of section.items ?? []) out.push(tag(item));
   for (const sub of section.subsections ?? []) collectSectionItems(sub, out);
 }
 
@@ -116,10 +125,33 @@ export function getSpecChanges(
       }
     }
     if (pvpItems.length > 0) {
-      out.push({ text: "—— PVP 专项改动 ——" });
+      const batches = new Set(
+        pvpItems.map((i) => i.batch).filter(Boolean)
+      );
+      const sep: ChangeItem = { text: "—— PVP 专项改动 ——" };
+      if (batches.size === 1) sep.batch = [...batches][0];
+      out.push(sep);
       out.push(...pvpItems);
     }
   }
 
   return out;
+}
+
+/**
+ * 专精页「近期改动」：只展示最新批次（latestBatch）的改动；
+ * 历史批次改动引导至 /changes 查看。返回 latest 条目与是否存在历史改动。
+ */
+export function getSpecLatestChanges(
+  specSlug: string,
+  classId: string
+): { latest: ChangeItem[]; hasMore: boolean; batchLabel?: string } {
+  const data = readClassChanges();
+  if (!data) return { latest: [], hasMore: false };
+  const all = getSpecChanges(specSlug, classId);
+  const latestBatch = data.latestBatch;
+  if (!latestBatch) return { latest: all, hasMore: false, batchLabel: undefined };
+  const latest = all.filter((item) => item.batch === latestBatch);
+  const hasMore = all.some((item) => item.batch !== latestBatch);
+  return { latest, hasMore, batchLabel: data.batchLabel };
 }

@@ -13,7 +13,7 @@ import {
 import { markdownToHtml } from "@/lib/markdown";
 import ClassIcon from "@/components/ClassIcon";
 import { classIconById, specIconBySlug } from "@/components/icons-manifest";
-import { getSpecChanges } from "@/lib/changes";
+import { getSpecLatestChanges } from "@/lib/changes";
 
 /* ============ 聚合数据类型（与数据契约一致） ============ */
 
@@ -204,8 +204,12 @@ export default async function SpecPage({
     (s) => s.slug !== slug
   );
 
-  // 12.1「乌拉泰克的诅咒」该专精近期改动
-  const recentChanges = getSpecChanges(slug, frontmatter.classId);
+  // 12.1「乌拉泰克的诅咒」该专精近期改动（只展示最新批次，历史改动去 /changes）
+  const {
+    latest: recentChanges,
+    hasMore: hasOlderChanges,
+    batchLabel: recentBatchLabel,
+  } = getSpecLatestChanges(slug, frontmatter.classId);
 
   // S2 套装效果（2 件套 / 4 件套）
   const tierSet = (() => {
@@ -410,6 +414,11 @@ export default async function SpecPage({
             >
               <p className="text-xs font-semibold uppercase tracking-widest text-accent-400">
                 近期改动
+                {recentBatchLabel && (
+                  <span className="ml-2 rounded bg-accent-500/15 px-1.5 py-0.5 text-[10px] font-normal normal-case tracking-normal text-accent-300">
+                    {recentBatchLabel}
+                  </span>
+                )}
               </p>
               {recentChanges.length > 0 ? (
                 <>
@@ -434,13 +443,24 @@ export default async function SpecPage({
                       href="/changes"
                       className="text-xs text-accent-400 transition-colors hover:text-accent-300"
                     >
-                      查看全部改动 →
+                      {hasOlderChanges ? "更多历史改动 →" : "查看全部改动 →"}
                     </Link>
                   </p>
                 </>
               ) : (
                 <p className="mt-3 text-xs leading-relaxed text-base-400">
-                  本次更新无该专精改动
+                  本次热修无该专精改动
+                  {hasOlderChanges && (
+                    <>
+                      ，
+                      <Link
+                        href="/changes"
+                        className="text-accent-400 transition-colors hover:text-accent-300"
+                      >
+                        查看历史改动 →
+                      </Link>
+                    </>
+                  )}
                 </p>
               )}
             </section>

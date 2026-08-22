@@ -50,6 +50,23 @@ export default function ChangesPage() {
           >
             「乌拉泰克的诅咒」内容更新说明（官方中文）
           </a>
+          {data.latestBatch && (
+            <>
+              <span className="mx-2 text-base-600">|</span>
+              最新热修：
+              <span className="text-accent-400">{data.latestBatch}</span>
+              {data.batchSource && (
+                <a
+                  href={data.batchSource}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ml-2 text-accent-400 underline decoration-accent-500/50 underline-offset-2 hover:decoration-accent-400"
+                >
+                  {data.batchLabel ?? "查看来源"}
+                </a>
+              )}
+            </>
+          )}
         </div>
       </header>
 

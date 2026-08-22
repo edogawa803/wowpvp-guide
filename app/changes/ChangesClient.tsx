@@ -48,6 +48,22 @@ function ItemList({ items }: { items: ChangeItem[] }) {
   );
 }
 
+/** 批次徽标（如 8月25日热修） */
+function BatchBadge({ label }: { label: string }) {
+  return (
+    <span className="ml-2 rounded bg-accent-500/15 px-1.5 py-0.5 text-[10px] font-normal text-accent-300">
+      {label}
+    </span>
+  );
+}
+
+function formatBatch(batch?: string): string | null {
+  if (!batch) return null;
+  const m = batch.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return batch;
+  return `${Number(m[2])}月${Number(m[3])}日热修`;
+}
+
 /** 小节（专精/英雄天赋/战场等），含可选开发者备注与嵌套子节 */
 function Section({
   section,
@@ -68,6 +84,9 @@ function Section({
         >
           {section.name}
         </span>
+        {formatBatch(section.batch) && (
+          <BatchBadge label={formatBatch(section.batch)!} />
+        )}
         {section.specSlug && (
           <Link
             href={`/specs/${section.specSlug}`}
@@ -301,6 +320,9 @@ export default function ChangesClient({ classes, data }: Props) {
                     >
                       <p className="text-xs font-semibold tracking-wide text-base-200">
                         {sub.name}
+                        {formatBatch(sub.batch) && (
+                          <BatchBadge label={formatBatch(sub.batch)!} />
+                        )}
                         {sub.specSlug && (
                           <Link
                             href={`/specs/${sub.specSlug}`}
