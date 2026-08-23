@@ -3,7 +3,7 @@ title: "邪恶死亡骑士"
 classId: "death-knight"
 specId: "unholy"
 role: "dps"
-updated: 2026-08-18
+updated: 2026-08-21
 order: 1
 ---
 
@@ -45,10 +45,7 @@ CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZmZYWGzMTz2MGjhZAAAAAAAAMzYmZAwyMmZYmxMzA2MbGGyAzG
 
 ## 二、装备属性
 
-1. 全能>精通=15%急速（提升手感）
-
-\*主全能，邪迪凯是挨打目标
-
+1. 全能>20%急速>精通
 2. 套装：四件套不要肩（肩膀没有精通），大全能小精通胚子
 3. 散件：工程全能鞋子+护腕，制造全能急速披风（美化）+肩膀（美化）+单戒指，其他部位大全能小精通
 4. 美化：奥纹内衬\*2（披风+肩膀）
@@ -64,7 +61,7 @@ CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZmZYWGzMTz2MGjhZAAAAAAAAMzYmZAwyMmZYmxMzA2MbGGyAzG
 武器：【天启符文】
 
 
-7. 万奥宝典：2-3-0-4-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
+7. 万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
 

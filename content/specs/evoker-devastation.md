@@ -3,7 +3,7 @@ title: "湮灭唤魔师"
 classId: "evoker"
 specId: "devastation"
 role: "dps"
-updated: 2026-08-18
+updated: 2026-08-21
 order: 11
 ---
 
@@ -43,7 +43,7 @@ CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmZGMDzwMMzAjZaMzMZmxyMzMzYGzMzAMjZ8AzMLjZg
 
 \*S2团本烈毒之渊尾王掉落特效装，在PVP场内是67%效果（PTR）
 
-PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NPC购买贴膜【征服者的星河清漆】
+PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NPC购买贴膜【征服者的恶毒清漆】
 
 湮灭龙——锁甲胸精通特效，可以做胚子
 
@@ -61,7 +61,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 武器：附魔武器 - 朗多雷之锐
 
 
-7.万奥宝典：2-3-0-3-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
+7.万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
 

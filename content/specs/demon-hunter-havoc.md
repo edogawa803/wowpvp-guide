@@ -3,7 +3,7 @@ title: "浩劫恶魔猎手"
 classId: "demon-hunter"
 specId: "havoc"
 role: "dps"
-updated: 2026-07-22
+updated: 2026-08-21
 order: 19
 ---
 
@@ -12,300 +12,163 @@ order: 19
 ## 一、种族天赋
 
 1. 种族：暗夜
+2. 天赋：奥达奇
 
-2. 天赋：邪痕（不打法师情况下，推荐）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTZjNTQxMWRkYjI0Zjc0OWMxMmEzZTcxOWEyOTcyODhfYWJlYTE5MjBlZTJhYzJkYTQ4MGU5NTczNGMzYzNkNWVfSUQ6NzY0MTA5MjEyOTI0MjU2NTg1M18xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
-
-```Plain Text
-CEkAAAAAAAAAAAAAAAAAAAAAAYmZMzMjZMzMjxMZYAAAAAAAmFjZbmZmZmtZmxysNmhBzYbglZxMGmFNNmZGzYDAAAAAAAgZGMAAAAM
-```
-
-3. 天赋：奥达奇（打法师专用）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWM1MTcyN2NmMTFiMmVhY2NiMmE4ZGIyYjhmYWFjMWFfNWU0MTQxZjI1YjVmNjAyNDAyODc3N2ZkYWM3ODI0NGJfSUQ6NzY0MTA5MjA1NTU2NTE0MzIzNF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+![浩劫恶魔猎手天赋树](/uploads/talents/demon-hunter-havoc-talents.jpg)
 
 ```Plain Text
-CEkAAAAAAAAAAAAAAAAAAAAAAYGMzMjZMmZmxMZYAAAAAAAmFjZbmZmZmtZmZWmtxMWGMjtZWmBDjlNmkZmZMjFAAAAAAAwMDwAAAAwA
+CEkAAAAAAAAAAAAAAAAAAAAAAwgZmZMjxMjZmJDzAAAAAAAmFjZbMzMzsNzMWmZMjlZGmZbmlZwwYZjJZMzYGLAAAAAAAgZGgBAAAgB
 ```
 
+（1）左侧天赋：
 
-PVP天赋：不需要解魔法，[反转魔法]换[拘押]
+①需要加强断条能力，【恶魔笼头】换【强化悲苦咒符】
 
-面对法师，PVP天赋出[烈焰净化]，解冰环，搭配专精天赋[焰由心生]使用
+②单排轮斗，【漆黑】换【长夜】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzQ3MDI2YzFkNjc5YTY0NWVhMjlkOTAzM2JlNWFmOThfMGNkNjRmNzYyODIxYzExOTk0N2YwOTNjMTUwYzQ5MDBfSUQ6NzY0NzAwNzQ5MDU2Nzk0OTI3M18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+③面对毁灭术/痛苦术，【恶魔笼头】【地狱火护甲】换【灵魂净化】，用【献祭光环】解【浩劫】【痛楚】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGYxZTVjZmUxNWFkNTRjMTBjYzM5ZDY1YTM2M2JhZmNfNWNjNmI1ZjJlZDlhZDg5YzFjMzBhZjBhNWFiNWE3YzRfSUQ6NzY0NzAwNzUzNDMyMjgzMDI5M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+④面对邪迪凯，【恶魔笼头】【地狱火护甲】换【幽焰祛除】
 
-## 二、套装属性
+（2）右侧天赋：无变化
+
+（3）PVP天赋：常驻【鲜血之月】【转瞬即逝】
+
+①如果因为对面控制输掉比赛，出【反转魔法】
+
+②如果因为对面伤害输掉比赛，出【拘押】
+
+## 二、装备属性
 
 1. 全能>=精通
 
-*全能>精通，放弃急速暴击，挨打全能，不挨打精通
+\*全能>精通，放弃急速暴击，挨打全能，不挨打精通
 
-2. 套装：只要腿+肩，两件套
+2. 套装：四件套不要头（全是精通），大全能小精通胚子
+3. 散件：工程精通头+鞋子，制造业全能精通护腕（美化）+披风（美化）+1个戒指，其他部位大全能小精通
 
-3. 散件：工程全能头+护腕+鞋子，制造武器+戒指，其他部位大全能小精通
+\*面对盗贼组合时，工程精通换成工程全能
 
-4. 美化：暗月徽记：狩猎（武器）*2
-
+4. 美化：奥纹内衬（披风+护腕）
 5. 宝石：坚韧鸡血石，无瑕精湛青金石（全能精通）
-
 6. 附魔：
 
 附魔头盔 - 强化加速祝福
-
 附魔护肩 - 埃基尔松的迅捷
-
 附魔胸甲 - 世界之魂印记
-
 森林猎手的护甲片
-
 附魔靴子 - 远行者的狩猎
-
 附魔戒指 - 祖尔金的精通
+武器（主副手）：附魔武器 - 奥术精通
 
-武器（主副手）：附魔武器 - 朗多雷之锐
+
+7.万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
 
-（0）机制理解
+1. 平伤机制
 
-A.怒气（能量）机制：
+A.恶魔之怒
 
-a1.浩劫全靠怒气出伤
+浩劫全靠怒气出伤：【混乱打击】40>【刃舞】35>【眼棱】30>【混乱新星】25>【投掷利刃】25（【愤怒投掷】
 
-上限120怒气
+\*【混乱新星】是控制技能，【投掷利刃】一般被动触发（联动【呼啸暴虐】
 
-混打40>刃舞35>**眼棱30（天赋[盲目之怒]，回42怒）>*混乱新星25>*投掷利刃25（天赋[愤怒投掷）]
+积攒怒气（奥达奇）：平砍、【收割者战刃】【邪能之刃】【复仇回避】【献祭光环】【灵魂残片】
 
-*混乱新星是晕，投掷利刃一般被动触发
+B.【灵魂残片】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YWU0MTBlZDRmOTEzODJkNGI5MzU5NDA3YmZiZDc1YjBfY2UwMmEyMzI5NTFjZDgxODU2ZDJiMTlmM2IzMDYzZGFfSUQ6NzYxNDc3MDUzNTgwOTMyMjE3NF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+游戏内置天赋页面搜“灵魂残片”理解机制
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDljYmI5MjIyMzljNDYxYTU0ZTE0YTJlYTgwY2JhOWVfNzljNGQ2YzIwOTdkOTNjNWZiMTJlMjJiNTg2YmU0ZDVfSUQ6NzYxNDc3MDM1MTU5NTI3NzI3Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+奥达奇的豆资源，12.0版本【小型灵魂残片】和【灵魂残片】统一了
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDhjODg3YmI4Y2Y4ZjJiMWU0M2I1YjcyYzVjN2ZiNGZfOGIwM2Q0NzZmMmYzOTNkMmUyM2IzMTZkZTBmNGE5ZjdfSUQ6NzYxNTE4MDg1MDIwNTEwMTI4NF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
-
-
-a2.攒怒（奥达奇）
-
->平砍攒怒
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YjQ2YzcyOWI0NmFmMGE5NjdiYTIxZjUwMGE4ZTQyZGJfZTRlNjNiNmRmMTVkNzM5OTFmYmQ5OGIxZTFkMDJhYjJfSUQ6NzYxNDc3MDc2MTIxNTAyMDIzN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
->跳舞（各种献祭位移攒怒）
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzgxY2I1YTIyMDYyNGNkYjFlNjFmNzU1NDZlZDI1N2JfMzUxODA5MTVmNzNmYTdkYWM2NTMxYThlNTQ1OTJmMDRfSUQ6NzYxNDc3MTAxMDAzODA5MDY5Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
->魂和飞刀
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YWEzNzcxNjQyMTBjMWQ0ZTUxOThhMDQ2NTAwY2ViYWFfODdhYjU0MTdhZDUxYjYyOWQ1NzlkMGQxYjUxZmY4NWVfSUQ6NzYxNDc3MjI3NTg0NTM2ODc3OV8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-
-B.魂机制：奥达奇的豆资源，12.0版本小型灵魂残片和灵魂残片统一了，作用为6魂=1大飞刀
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzVjNWE1OTAwNmU2MTJkNjZiMTg0N2JlYzI4MmUyMjlfNTg4Zjk4MGQ4YzAzY2ExNzc2NzI3ZGUwNTk1ZTQxNzBfSUQ6NzYxNDc2Nzk1NTM2ODM4MTQwMV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
+作用为收集6个【灵魂残片】=1【收割者战刃】
 
 b1.攒魂技能：
 
->混乱打击\刃舞：概率给魂
+【混乱打击】/【刃舞】：概率给魂
 
->收割者印记：概率给魂
+【收割者印记】：概率给魂
 
->吞噬魔法：必给魂+1
+【吞噬魔法】：必给魂+1
 
->大飞刀-混打-横扫：横扫必给魂+1
-
->收割者印记：概率给魂
-
-**>卡了复仇良性机制后，眼棱给魂+3
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGZhMDBiN2FjMjNhMzgzYWIwY2JmODBkYjVlZWNjMTZfZTExMDFhZWIyNDAyOTE4ZGIyYjExOTE4MzNjNmVjMDFfSUQ6NzYxNDcyMzIyNzQ3NDIxODE3NF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjA3ODkzYzBjOTRlY2RkNDNiZjNhOWQzMmQ4OTIzMjRfOTBjM2MzMWIxMWE3ODBjY2I5Y2E0MTUyNDI3MzhkN2JfSUQ6NzYxNDc1MjQwODQ5MjYyNTExN18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
+【收割者战刃】-【混乱打击】-【人无】：刃舞必给魂+1
 
 b2.魂与术士恶魔
 
-！！12浩劫瞎吞噬魔法术士的BB产生的魂，不能触发20%增伤了
+**重要** 
 
+12浩劫瞎吞噬魔法术士的BB产生的魂，不能触发20%增伤了
 
-b3.恶魔魂
+b3.【恶魔之魂】
 
->杀了恶魔给
+了恶魔给、PVP天赋鲜血之月有5%概率给，20%增伤持续15秒
 
->PVP天赋鲜血之月有5%概率给
+\*不止提升20%伤害，【恶魔追击】、【邪能之刃】、【献祭光环】都是44%，【恶魔追击】的DOT是72.8%
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGI4ZDIyNGY5ZmEzZWQ4ZjRiMTdlMWViMzM0Y2ViYzRfMzgyZTM4MmUyODc5ZGIzZGZlODc1ZTE4MWRkYjRiNGZfSUQ6NzYyNzA2OTMyMDE3MDA5Nzg0Ml8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+C.【眼棱】：伤害连招的启动技，增强【刃舞】和【混乱打击】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MWYzMzNkMDUzYzBlMDIwN2E2OTBlMGY2Yjc1NjY5MzJfYTdlZDI1YmUwYWEyOGQwZWVkNjUyYWY0NGFmMTZjMGNfSUQ6NzYyNzA2OTM0Mzk0NTAzNDcwM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+2. 爆发机制
 
-*不止提升20%伤害，追击、邪刃、献祭都是44%，追击的DOT是72.8%
+A【眼棱】
 
+游戏内置天赋页面搜“眼棱”理解机制
 
-C.眼棱：伤害启动技，增强刃舞和混打
+伤害连招的启动技，增强【刃舞】和【混乱打击】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Y2NhZGIwOWRiNGZlYWZmNGJlMWJkZjAxMDkyZWE4YWNfMjgxMjgyZmQzOWRiYjY2NGE0OWRlZGExYjU4NGQzZmZfSUQ6NzYxNDc3NjA0NjUyODgyNjMwN18xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+B.【收割者战刃】
 
+游戏内置天赋页面搜“收割者战刃”理解机制
 
-D.飞刀：伤害启动技2，增强刃舞和混打
+在PVP环境中，【奥达奇之怒】远强于【收割者印记】
 
-d1.大飞刀（奥达奇）
+因此所有【收割者战刃】后面都是先【混乱打击】后【刃舞】\*2
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWMwNGNhNDYyMTQ1NTNkZWZkZTIwYWE5NTViYTcyOGFfOGU1MTBjODM1ZWVlMjA4ZTExMTU3YzcxNDA3NWYxNjZfSUQ6NzYxNDc3Njg5Mjc4NDI0OTc5Nl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+\*【呼啸暴虐】不能吃法【收割者战刃】
 
-d2.小飞刀（核心伤害、减速、联动刃舞被动化）
+C.多功能位移：浩劫的位移技能包含了伤害、防守和位移甚至免控的效果
 
-*刃舞被动飞刀不触发大飞刀
+【恶魔追击】：爆发技能，联动【战刃绝技】触发【收割者战刃】，联动【永恒追猎】加强【眼棱】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmFmNWJiYjhkMmQ5N2UwNDJkZjc4NzY0ZWY3NDA2OWFfNTY0YzE1MzJkZjRkNDA1NjYxNjljZDM3NmVhYzQ1NmFfSUQ6NzYxNDc4MjI0Mjk4MDA1NjI1NV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+【邪能之刃】：游戏内置天赋页面搜“邪能之刃”理解机制，攒怒、减伤、捡魂
 
+【复仇回避】：游戏内置天赋页面搜“邪能之刃”理解机制，减伤、免控、攒怒、刷新【邪能之刃】、增伤
 
-E.位移：
+3. S2套装机制
 
-e1.恶魔追击：爆发技能，启动飞刀和大眼棱
+2件套奖励：刃舞、混乱打击和精华破碎造成的伤害提高12%。
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmQ2NDVmZDY0ZjhmZjE3NWRhZjlhMWRkNGE2NDBkMjVfNDhjMzllMzM4ZDE3ZTllNDJkMjQ4NTEwN2UwYTIwZDNfSUQ6NzYxNDc3ODEyODE1MzU2MjA3N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+4件套奖励：精华破碎现在会施加并受益于仇恨之轮的效果，其初始打击伤害提高35%，持续时间延长2秒。
 
-e2.邪能之刃：攒怒、减伤、捡魂
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWZlZjQwYTBjMjIxNjM2OWVlN2Q5MmJhNmM2MzY1ZGRfYzY1NGNhYzNiNmQ4MTM5NGYzMWRjMmM0ZDRlNzJiMmVfSUQ6NzYxNDc4MTAwMDQxMjkyNTEwNl8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-e3.复仇回避：减伤、免控、攒怒、刷新邪能之刃、增伤
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWM4MDU1ZDYwMTEwYjdhNzlkMTQ2NDY5OTM2M2NhYjVfMzE3Zjk0MTkzYTUxNjMyZTdkZWEwZjYzMTBiMzM2ZWNfSUQ6NzYxNDc4MTMwMzg1ODU5NjgyM18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
+联动【精华破碎】，锁定天赋构筑
 
 ## 四、输出循环
 
-1. 技能优先级
+1. 技能优先级和逻辑
 
-（1）平伤期-邪痕
+（1）攒豆技能
 
-A.技能优先级：后跳追击保持能量放射>献祭光环>眼棱>刃舞\横扫>毁灭>吞噬魔法>混打>邪能之刃
+①保持【能量放射】，用【恶魔追击】/【复仇回避】触发
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGZiN2JhMDhiZjUxOWVkMGZmZjE5NjFmMDEyMzZmNDlfZTk1ZmQ3YWZlMTk3NjIwYjliMDg4ZWNiNzA5Zjk3Y2ZfSUQ6NzY0MTA5Mzk3NjE0MDg3NzAwNF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+②【收割者战刃】，触发【撕裂猛击】和【战刃乱舞】，即高亮的【混乱打击】【刃舞】
 
-[fs rotation.mp4]
+③【眼棱】
 
+④【精华破碎】
 
-（2）爆发期-邪痕
+⑤先高亮【混乱打击】再高亮【刃舞】：注意顺序，先打再舞
 
-A.0帧起手：追击-献祭*2-眼棱-横扫*2-毁灭-后跳恶魔变形（取消动画延迟）-献祭-横扫-毁灭-眼棱-横扫*2-毁灭-献祭-平伤优先级
+⑥【刃舞】
 
+⑦【吞噬魔法】：攒怒气
 
->实战中不可能一次打出如此完美爆发，因此输出逻辑比连招本身更重要
+=【混乱打击】
 
->>卡CD献祭，记得恶魔变形后会重置献祭CD
+=【献祭光环】：攒怒气
 
->>在恶魔变形外使用眼棱时，确保刃舞\横扫的CD<3秒，保证打出眼棱-横扫*2连招
+=【邪能之刃】：攒怒气
 
->>恶魔变形内消耗魔涌后再使用眼棱，确保魔涌不溢出
-
->>确保献祭、眼棱、横扫进CD后再开恶魔变形，因为能重置CD
-
-
-B.核心军体拳
-
-a.眼棱小爆发
-
-混乱新星（可选）-眼棱-刃舞*2-毁灭
-
-*打之前用邪刃保持能量高位
-
-
-b.变身爆发
-
->追击-后跳变身-横扫-毁灭-献祭-眼棱-毁灭-平伤优先级-横扫*2
-
-晕可以插入任何位置
-
-
-（3）平伤期-奥达奇
-
-A.技能优先级：后跳追击保持能量放射>大飞刀>眼棱>毁灭\混打（带战刃乱舞）>刃舞\横扫>邪能之刃（带混沌释放）>吞噬魔法>毁灭\混打>献祭>邪能之刃
-
-
-B.伤害技能：
-
->军体拳1：大飞刀>眼棱>混打>刃舞*2>混打
-
->军体拳2：眼棱>刃舞*2>混打
-
->手动减速的小飞刀少打，刃舞会带出小飞刀，给减速，只有拆图腾灵能魔考虑打
-
->>小飞刀有层数，刃舞必带1小飞刀，消耗层数
-
->>小飞刀没层数，刃舞只触发概率飞刀
-
->>大飞刀触发，刃舞能带大飞刀，但不消耗大飞刀层数（没什么用）
-
-
-（4）爆发期-奥达奇
-
-A.0帧起手大爆发：
-
-追击-大飞刀-混打-眼棱-横扫*2-后跳恶魔变形（取消动画）-眼棱-横扫-邪刃-横扫
-
-**如果中途缺能量，就用邪刃\吞噬魔法回能量
-
-
->实战中不可能一次打出如此完美爆发，因此输出逻辑比连招本身更重要
-
->>在恶魔变形外使用眼棱时，确保刃舞\横扫的CD<3秒，保证打出眼棱-横扫*2连招
-
->>恶魔变形内消耗魔涌后再使用眼棱，确保魔涌不溢出
-
->>大飞刀，随机触发球，用邪刃捡球触发，直接飞刀-混打-眼棱出伤
-
-
-B.军体拳
-
-a.飞刀眼棱
-
->大飞刀-混打-混乱新星（可选）-眼棱-横扫*2
-
-
-b.飞刀追击
-
->大飞刀-追击-混打-混乱新星（可选）-眼棱-横扫-大飞刀-毁灭-横扫-邪刃
-
-
-D.补充：
-
->注意大飞刀波次，要打飞刀-眼棱-混打-刃舞*2
-
-没有飞刀的波次，打眼棱-刃舞*2-混打
-
-眼棱三横扫吃个控就打出来了，不用纠结
-
-
->尽量对齐刃舞眼棱，飞刀5层了可以吞噬魔法凑飞刀，打出大飞刀连招
-
-2. 丝滑小连招
-
-~~（1）复仇三球良性机制~~（4月28日已修复）
-
-[魔兽世界 2026-04-10 15-38-33.mp4]
-
-第一步：浩劫天赋奥达奇，专精点出6-2[盲目之怒]和10-3[凝聚痛楚]
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=N2U1MmYxN2JkZGE4YzczMzJjYjhlNmFmOTM4Nzc1NTVfZWI1ZDRiN2E4N2ViMjExZTUxZTEzMWI3MTRiYWQzMTlfSUQ6NzYyNzAzMTQwMjA3NzA2NDE0M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-第二步：切复仇专精，选歼灭天赋，随便点天赋
-
-第三步：复仇使用大眼棱[邪能毁灭]
-
-第四步：切回浩劫专精
-
-成功：这时候用眼棱就会送三个豆（魂）=更多回血、更多飞刀
-
-### 宏
-
->眼棱不要拉断，防打断宏
+\>眼棱防打断宏
 
 ```Plain Text
 #showtooltip
@@ -319,121 +182,235 @@ D.补充：
 /cast 刃舞
 ```
 
-## 五、技能解析
+（2）【幽灵视觉】  
 
-**A.减伤技能**
+【复仇回避】-【邪能冲撞】-【幽灵视觉】-【邪能冲撞】-框体施法【吞噬魔法】：最高效率抓潜行方案
 
-在竞技场中，防御技能是保命的根本。防御技能分两类：外部减伤和个人减伤。外部减伤是能影响队友的技能（例如【黑雾】），个人减伤则只作用于施法者自身。外部减伤的价值高于个人减伤，因此你要优先使用个人减伤。原因在于外部减伤可以保任何人。
+2. 爆发连招
 
-我喜欢把防御技能想象成一堵必须被打破的墙。墙一旦被拆，敌人就暴露在你们面前，可以被击杀。而技能是会转好的——也就是说墙会随时间自我修复——所以频繁转火往往很亏：你在一面墙上打出的缺口会在你转打另一面墙时自动修复，除非新目标的那面墙本来就快塌了，否则你等于在重置自己的进攻进度。
+（1）起手爆发
 
-## 六、位置
+\*仅作为一个参考，起手的情况是多种多用的，吃控了也没关系，继续自然打就是
 
-1. 走位与目标选择
+\*缺怒气了就用【吞噬魔法】、【邪能之刃】
 
-**A.拉扯**
+①【献祭光环】
 
-作为近战，你的站位很大程度上取决于对手——毕竟你必须贴脸才能打出伤害。因此，你必须清楚不良站位可能带来的负面后果，避免让对手将他们的站位转化为优势。
+②【恶魔追击】
 
-施法者最常见的获利手段之一叫做"拉扯"。核心原理是：治疗的最大治疗距离为40码。施法者通过将往你治疗相反的方向拉，就能让你脱奶。这通常会导致两种结果：要么你超出治疗范围吃不到奶，要么你的治疗被迫跟上来。
+③【收割者战刃】
 
-治疗跟上来有时问题不大，但请看下图：如果治疗被迫离开柱子，而你们之间又站着一个未被攻击、可以自由读条的施法者，那你基本等于白送对面一个免费的治疗控制。
+④【混乱打击】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZGZjNWE0N2VlYWFjYjMzOTU2OGRkYTYxNWI3ZGM1NWVfODdhODlmZThmMDQ5MGU3ODJjMjgxOGJlYjNmMmUxMmVfSUQ6NzY0MTEwNDIxODE5OTQ5Mzg1Ml8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+⑤【眼棱】
 
-应对拉扯的策略很简单——意识到它的存在。魔兽世界竞技场的本质就是拉扯博弈：你付出一些东西，才能换取一些东西。
+⑥【刃舞】\*2
 
-举个例子：假设图中术士队没有减伤技能，而你还有2层【幻影打击】且伤害充足。此时正确的打法就是猛追术士，哪怕你的治疗被控，你用一层【幻影打击】去换。这里你"推"了出去（付出了代价），作为回报你获得了更大的进攻压力，得以用高额伤害继续压制术士。
+⑦【复仇回避】-【恶魔变形】：取消复仇回避后摇
 
-但如果反过来——你没有任何技能可以交换，也没有伤害，就算打到术士也换不到任何东西——那正确的打法就是去攻击能威胁到控制的那个人，在上图的情境中就是唤魔师。
+⑧【眼棱】
 
-你可以这样理解这套逻辑：我在"推"（给对面东西），是为了"拉"（拿到回报）。如果我拉不到任何东西，那我就不会推。 目标是永远让自己拉到的比推出去的多。
+⑨【精华破碎】
 
-回到当前场景：如果你因为缺乏伤害而没有任何"拉"的资本，盲目去"推"只会扩大对手的优势，让你越陷越深。
+⑩【刃舞】\*2-【混乱打击】\*2-【邪能之刃】
 
-**B.限制对手**
+没必要去记“拳谱”，而是理解逻辑
 
-近战在走位上耍任何花招，本质上都是为了防守。你的所有进攻行为，最终都只会落在你正在击杀的目标身上——这是近战无法绕开的限制。所以接下来我们讲定位的下一个核心概念：限制对手。
+【眼棱】：触发【恶魔变形】，确保【刃舞】CD结束，打出【眼棱】-【刃舞】\*2连招
 
-这个概念的核心是：你攻击谁，谁就会被严重限制。 具体意味着什么？
+【恶魔变形】：确保【眼棱】【刃舞】进入CD，因为可以重置
 
-首先，被集火的目标必须时刻待在治疗视野内，这本身就是巨大的限制。但更不显眼的问题是：读条会变得极其困难——近战可以打断你，你还常常被迫把公共CD用在防御技能上，而不是做你想做的事。
+【收割者战刃】：使用后记得用【邪能之刃】去捡魂，万一又来一发呢
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MWQ4YzE3ODIyOTNlNzU4NWNhZDY2NmM3Mjk1MzdkMjlfOTQwMTMyZWRmNGI5MjY0M2EzOGY5MzFmOGY3N2RmOGFfSUQ6NzY0MTEwNDM4MTQwOTA3MDAzNF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+【精华破碎】：既要卡CD用，也要配合【眼棱】一起打连招，【眼棱】-【精华破碎】-【刃舞】\*2
 
-看下面这个具体例子：图中法师显然无法对圣骑士读出【变形术】，因为他既要应对恶魔猎手和死亡骑士的打断，又要靠近圣骑士，而这会导致他脱离自家治疗的射程——而治疗正安全地缩在柱子后面。
+（2）单飞刀爆发连招
 
-由此延伸出一个常见策略：打最近的。核心理念相同：面对双施法者队伍时，威胁你家治疗的人一定是离得最近的那个，所以你要限制他。持续在威胁治疗的目标之间切换，让对你威胁最大的人始终处于被限制状态！
+中间缺怒气就用【邪能之刃】，GCD非常短
 
-**C.柱子**
+①【收割者战刃】
 
-当战斗发生在柱子附近时，请系好你的跑鞋——因为柱子完全能改变战局。我们拥有大量的位移技能和加速，可以利用卡视角来规避控制和伤害。
+②【混乱打击】
 
-这在面对德鲁伊和射击猎时尤其有效：他们的【旋风】和【瞄准射击】读条时间足够长，完全够我们绕柱子躲掉。
+③【眼棱】
 
-但柱子的作用不仅限于应对读条。近战职业有着非常明显且强力的爆发窗口期，一旦开启伤害会暴增。如果你留意这些窗口，就能在柱子上极其有效地风筝他们——因为【冲锋】、【滚地翻】和【野性冲锋】这类技能在柱子旁的效果非常差。
+④【混乱新星】：如有
 
-近战也可以反向使用拉扯策略——虽然这主要是施法者的打法，但方式不同：当你是被集火目标时，你可以主动牵引攻击者的位置。 留意敌方治疗的位置，把自己卡在一个点上：如果攻击者追你，他们就会脱离自家治疗的视野。这样一来，你就能获得巨大的优势
+⑤【精华破碎】：如有
 
-（2）后跳取消追击动画
+⑥【刃舞】\*2-【混乱打击】\*2
 
->追击-后跳\恶魔变形，用来取消追击动画西奥快，快速打出追击伤害不让对面假死\隐遁躲
+（3）双飞刀爆发连招
 
-[hunt animation cancel.mp4]
+中间缺怒气就用【邪能之刃】，GCD非常短
 
-（3）后跳追击
+①【收割者战刃】：盘中打出来的
 
->两连空格跳-后跳-追击，保证追击时候免控状态，避免被各种定身控制技能断追击伤害
+②【恶魔追击】：打在【收割者战刃】之后就行，这波打双飞刀
 
-[hunt immunity.mp4]
+③【混乱打击】
 
-**G.风筝**
+④【眼棱】
 
-**交换位移技能**
+⑤【混乱新星】：如有
 
-很多玩家以为风筝就是单纯地从对手身边跑开。这话有一定道理，但没能说明白怎么做才对。要想正确地风筝，你必须时刻留意对手的位移技能，并努力做到一对一交换——用你的一张位移牌，换对手的一张位移牌。
+⑥【刃舞】
 
-这意味着你绝不应该同时交出【复仇回避】和【邪能冲撞】/Shift来逼对手的位移，否则就成了二换一。DH拥有全游戏最多的位移技能，理论上你应该能甩掉任何人，关键在于你要和对手的位移做交换。
+⑦【收割者战刃】
 
-这条"规则"有一个例外：你风筝不了跑得比你快的人。因此，充分利用【复仇回避】能驱散减速这一点至关重要！
+⑧【精华破碎】：如有
 
-假设战士给你上了【断筋】，你直接【邪能冲撞】/Shift走——那么战士只要没被减速，完全可以直接追上来，根本不需要交【冲锋】这类位移技能。
+⑨【混乱打击】-【刃舞】-【混乱打击】\*2
 
-所以这一点极其重要： 如果你在风筝某人，而你身上有减速、对方没有，那么首选【复仇回避】作为你的第一张交换牌。等逼出对方一个位移技能后，再用【邪能冲撞】/Shift，赶在他们近身重新上减速之前拉开距离。
+（4）【恶魔追击】技巧
 
-**往哪风筝**
+①【复仇回避】取消【恶魔追击】动画，快速出伤，不让对面假死/隐遁躲追击伤害
 
-既然知道了怎么风筝，接下来要讲往哪风筝。你有几种选择：
+②两连空格跳-【复仇回避】-【恶魔追击】，保证追击时候免控状态，同时获得超长时间的减伤+免控，攻防一体
 
-往敌方治疗脸上风筝——这样可以打出双重甚至三重【混乱新星】/【虚空新星】的控制链。
+## 五、CD技能解析
 
-往柱子后面或敌方治疗射程外风筝——这是最防守的风筝路线，因为对手根本追不上来。
+1. 位移
 
-在空旷地带绕圈风筝——这是最常见的风筝方式，因为你可以像正常打一样执行战术，同时减少自己受到的伤害。
+【邪能冲撞】：单纯的位移，GCD比一般技能快，
 
-但无论如何，不要往自家治疗脸上风筝。 这会让你的治疗暴露在控制、打断和转火的风险之中。
+【复仇回避】：攻防一体，即用来规避敌方的爆发，也用来触发【能量放射】，狭路相逢勇者胜，【复仇回避】+【邪能之刃】保证不丢位置，转身【复仇回避】+【邪能之刃】进行远距离追击
 
-**什么时候风筝**
+【邪能之刃】：【复仇回避】能刷新CD，小位移+获取怒气，追人连招【邪能之刃】-转身【复仇回避】-【邪能之刃】
 
-现在你知道了怎么风筝、往哪风筝，最后要搞清楚的是什么时候风筝。
+【恶魔追击】：爆发启动技能，超远距离位移，直接冲，小技巧详见“输出循环”
 
-风筝并不总是好事，因为它会减少你的伤害输出——毕竟你要把公共CD用在位移上。所以你要把风筝看作一种防守操作。因此，你只应该在受到的伤害奶不住的时候才风筝。
+2. 打断
 
-**那什么时候会奶不住呢？**
+有实力尽量根断（在读条的后半段断条）
 
-当你的治疗被控时，伤害按定义就是奶不住的——这时候风筝非常正确。
+【瓦解】：11码中距离打断，队友是近战要么给焦点打断，要么后打断
 
-当敌方开启进攻大招时，伤害大概率也会变成奶不住——这时候风筝同样正确。
+打断策略：
 
-但有时候，即便只是面对持续伤害，你也必须通过风筝才能活下来。虽然这种情况比较少见，但在打近战菜刀队时确实会发生。这种时候，你要把风筝当作给治疗争取喘息空间的手段。
+冰法：【冰霜射线】>治疗的递减【变形术】=【冰霜之环】>【冰川尖刺】=【变形术】，\*变形术、冰川尖刺是骗打断
+
+火法：治疗的递减【变形术】=【冰霜之环】>【炎爆术】=【变形术】，\*变形术、炎爆术骗打断
+
+奥法：【奥术飞弹】>【奥术涌动】=【棱光冲击】=【变形术】>【奥术冲击】，\*所有技能都可能骗打断
+
+痛苦术：【鬼影缠身】之后的【吸取灵魂】>【鬼影缠身】>【幽冥收割】=【痛苦无偿】>【恐惧】=【吸取灵魂】，\*博弈鬼影缠身、痛苦无偿和吸取灵魂骗打断
+
+毁灭术：【混乱之箭】>【灵魂之火】>【恐惧】，\*混乱之间骗打断
+
+恶魔术：【古尔丹之手】>【召唤恶魔暴君】=【恐惧】，\*基本上不骗断，【古尔丹之手】和【恶魔箭】是双系，断恐惧、断暴君还是可以打伤害
+
+暗牧：任意暗系读条
+
+奶骑：【灼热凝视】
+
+奶萨：【闪电磁索】=【妖术】=治疗波，\*治疗波骗断
+
+奶龙：【青翠之拥】之后的【梦境吐息】（\*有位移动画和【废灵遮罩】提示）>【梦游】>【裂解】（断伤害回蓝和青铜法术），\*梦游骗打断
+
+奶德：【旋风】=【宁静】，\*旋风骗打断
+
+奶僧：【赤精之歌】（看到【平心之环】则没有出【赤精之歌】）>【抚慰之雾】=【碎玉闪电】，\*都可能骗打断
+
+神牧：任意神圣系读条，\*都可能骗打断
+
+白戒律：【苦修】=【终极苦修】>【心灵震爆】=【暗影愈合】
+
+黑戒律：【心灵震爆】=【暗影愈合】>【苦修】=【终极苦修】
+
+3. 控制
+
+【混乱新星】，晕递减，群晕时主目标4秒其他2秒，能群晕时就用，DH是一个总伤专精
+
+【禁锢】，变形递减，主要拆火用，配合PVP天赋【拘押】拆火很强势
+
+【悲苦咒符】，恐惧递减，拆火或者敌方爆发时断条使用，CD太长
+
+4. 免控
+
+【反转魔法】：主要给队友治疗，解除并反射魔法，注意是一个10码范围的AOE驱散魔法，配合【邪能冲撞】使用
+
+【复仇回避】：解减速，联动【转瞬即逝】，短暂免疫控制，用来应对敌方爆发
+
+【从天而降】：PVP天赋，免疫近战攻击，本身也是一个大爆发（但是敌方可以卡柱子规避）
+
+【角斗士的勋章】：DH是一个持续高伤击杀的专精，大部分时候解控制救自己，小部分时候解控制帮治疗
+
+5. 爆发
+
+浩劫是一个经典的打总伤专精，跟湮灭龙很像，卡CD用各种爆发技能，尽可能免控或者用晕群晕更多敌人
+
+打出更高的总伤
+
+6. 减伤
+
+【疾影】：2层，应对敌方爆发，能开直接开，优先开
+
+【黑暗】：最后的底牌，可以用来救自己，也可以用来救队友，应对敌方90秒以上的大爆发
+
+7. 致死驱散
+
+【吞噬魔法】：远程进攻驱散+攒怒气，非常强大）
+
+【反转魔法】：可以驱散自身的定身，更多时候用来驱散队友治疗的魔法类控制
+
+【刃舞】：25%效果致死
+
+## 六、位置追击与风筝
+
+1. 拦截
+
+近战的首要职责——拦截敌方，顶出去然后通过减速、控制、打断来拦住敌方DPS和治疗，避免轻易靠近己方治疗做控制，让己方治疗处于一个更舒服位置（柱子里或者30码开外）加血，核心目标让治疗少吃控制，同时不卡治疗视野。
+
+2. 追击
+
+目标是敌方远程时，敌方远程通常会采取”拉扯“策略，即后场空地/柱子后面位移，引诱你追击，目的是把你的治疗拉出柱子（加血、驱散等），让己方治疗更容易被控制
+
+追：浩劫是一个打总伤击杀的专精，摸到人才有爆发数量（普更多的流血）。有防守牌直接追打出敌方更多防守牌，同时也可以把击杀目标拉出来定位，让队友更容易集火
+
+不追：爆发真空期、队友跟不上或者自己没有防守牌了，在敌方身上有流血时，择机找柱子拉扯或者转火等技能
+
+转火：只有在打不到或者对面交硬减伤时，考虑转火倾泻伤害，浩劫是一个持续总伤的专精，爆发数量大于质量
+
+3. 风筝
+
+①速度差：风筝的第一步是速度差，DH是风筝拉扯的行家，因为【复仇回避】是解减速+位移+免控，使用【复仇回避】即可实现风筝的第一步
+
+②交换位移：需要风筝时，永远是后换位移，敌方先交位移（比如【冲锋】），己方再用【邪能冲撞】交换位移
+
+③控制型风筝：手里有【混乱新星】【禁锢】时，靠近敌方治疗开展控制
+
+   拉扯型风筝：面对敌方近战爆发，在空地进行拉扯，保障自己远程输出+降低敌方近战伤害+保护己方治疗位置
+
+   防守型风筝：面对敌方远程爆发，己方治疗被强控无解，自身缺乏防守牌，进柱子卡敌方远程视野
+
+④风筝本质上一个防守牌，防守时才风筝（敌方爆发/我方治疗被控时）
+
+4. 柱子
+
+对于浩劫，首要是让己方治疗有空间在柱子里，不要让有控制的敌方轻易靠近己方治疗柱子
+
+只有在己方治疗被强控时（比如【胁迫】【冰冻陷阱】）时，才考虑进防守柱子风筝
+
+进攻时如果追进敌方柱子，可以通过走位卡柱子视野，来规避一些长读条，比如【旋风】【恐惧】等
 
 ## 七、致胜策略
 
-1. 对局思路
+1. 进攻
 
-本章将讲解我的取胜之道。每个小节对应一种可行的组合，因为获胜条件和策略会随你玩的组合而变化。我还会讲解如何对特定治疗职业最大化施压，最后会概述我在单排轮斗中的通用策略。
+浩劫是一个通过持续总伤打穿对面防守牌的专精，核心在于打出高质量伤害，并用长CD控制技能完成拆火
 
-**B.恶魔猎手+死亡骑士（DH DK）**
+（1）总伤角度
+
+①打出更多的【收割者战刃】-【混乱打击】-【眼棱】-【刃舞】\*2的爆发连招
+
+②利用好短平快的【瓦解】给出更多打断压力
+
+③提高【能量放射】覆盖率
+
+（2）适配队友
+
+①邪迪凯
 
 这是一个近战菜刀队，拥有极高的持续伤害、强力的防御技能和大量的瞬发控制。玩这个组合的核心目标是：在保持防守型站位的前提下尽可能倾泻伤害——具体做法包括限制敌方的施法者，同时让自家治疗规避控制。
 
@@ -441,52 +418,151 @@ D.补充：
 
 这个组合可以搭配任何治疗职业。
 
-**C.恶魔猎手+元素萨满（DH Ele）**
+②元素萨
 
 这是一个法刀队，打法与DH DK类似：持续伤害极高、防御技能变态、功能性拉满。核心目标同样是最大化输出，同时保持防守站位——通过限制敌方施法者，并让元素萨卡在能保护治疗不被控的位置。
 
-这个组合同样主打耗资源，而且只有在元素萨的【升腾】（2-3分钟大招）期间才会组织进攻。因此开场时，你要把【禁锢】和【混乱新星】交给敌方治疗，让元素萨开【升腾】；只有在升腾窗口期内才控治疗，其他时间不如把控制交给敌方DPS的爆发期。这个组合可以搭配任何治疗，除了牧师。
+这个组合同样主打耗资源，而且只有在元素萨的【升腾】）期间才会组织进攻。因此开场时，你要把【禁锢】和【混乱新星】交给敌方治疗，让元素萨开【升腾】；只有在升腾窗口期内才控治疗，其他时间不如把控制交给敌方DPS的爆发期。这个组合可以搭配任何治疗，除了牧师。
 
-**D.恶魔猎手+武僧（DH WW）**
+③踏风
 
-这个组合的打法很像噬灭（Devourer）流派。你要尽可能打得激进，同时打出干净的控制链。控制链如下：所有昏迷技能砸在击杀目标上（击杀目标通常是DPS，因为治疗都是杀不死的恶魔神仙——唤魔师除外）。谁没参与晕人，就把瘫痪交给治疗。 武僧只在控制链中使用乾元之巅。
+这个组合的打法很像噬灭流派。你要尽可能打得激进，同时打出干净的控制链。控制链如下：所有昏迷技能砸在击杀目标上（击杀目标通常是DPS，因为治疗都是杀不死的恶魔神仙——唤魔师除外）。谁没参与晕人，就把瘫痪交给治疗。 武僧只在控制链中使用乾元之巅。
 
-你要在尊重控制递减（DRs）的前提下，尽可能频繁地打控制链。这个组合建议搭配织雾武僧（利用玄牛之球/雾球增伤）或唤魔师（利用瘫痪接沉睡）。由于这个组合靠控制链吃饭，所以不要吝啬用位移去规避伤害——因为你们非爆发期的伤害，真正目的只是限制对手。
+你要在尊重控制递减的前提下，尽可能频繁地打控制链。这个组合建议搭配织雾武僧（利用玄牛之球/雾球增伤）或唤魔师（利用瘫痪接沉睡）。由于这个组合靠控制链吃饭，所以不要吝啬用位移去规避伤害——因为你们非爆发期的伤害，真正目的只是限制对手。
 
-**E.单排轮斗**
+2. 控制
 
-在单排中你会遇到各种奇葩组合，你和队友之间也基本不存在配合。玩家们还常常无缘无故乱交减伤。因此单排的主要获胜条件由两部分组成：抑制——一种在单排中叠加极快的治疗抑制Debuff；以及攻击死得最快的人，同时转火那些乱交减伤的目标。
+详见技能解析-控制
 
-单排的回合很少超过2分钟，因为治疗抑制叠得太快，所以你要尽早使用【恶魔变形】，争取能开出第二个。建议把【黑雾】作为团队最后一张牌来交，也就是让队友先交他们的减伤。因为人们倾向于过度反应、乱交技能，你要确保他们连可乱交的东西都没有。我必须再三强调：除非敌方有人在浪费减伤，否则转火基本不划算。
+记住浩劫自己的节奏，伤害本身不依赖控制，但是控制可以拆火+保证队友伤害不被对面拆火
 
-（5）MVQ专属插件
+不要低估递减控制，爆发期敌方血线<50%，递减晕也足矣杀人
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzQwMmU1ZDMyNjBhMDRmNTU4YTdkNGNhNDc2N2MwNGZfZDhlYzJlNGU3Nzk3NjUyY2ZjYzUwMjUwNzg1MzE2MjRfSUQ6NzY0MTEwNzY1Mzk3NjAwMTQ2N18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+3. 目标选择
 
-[MvqAudio.zip]
+（1）破墙理论：正式服魔兽PVP有明显的攻防节奏，进攻方的爆发+控制不断的消耗防守方的防守+拆火/风筝，一个队伍的防守牌好比”一堵墙“，具体到击杀目标，他可能自己有3张牌，队友还能给他3张牌，击杀单一目标就需要打穿6张牌（让对方没牌可交），**因此，绝大部分对局中，都不建议“切换击杀目标”，**以拆火为目的或者持续伤害（对方开了硬减伤打不动）转火是可以的，但是打到一半更换”击杀目标“是大忌，会导致对方防守牌循环好，无法”  
+破墙“
 
-[MVQUI-Spec Cooldowns Import code.txt]
+\*只有在双近战VS双法刀的对局中，可以采取打离己方治疗最近的DPS这个策略，最终通过抑制”破墙“、或者治疗蓝耗取胜
 
-[MVQUI-Misc Import code.txt]
+（2）目标选择：DH的伤害以高持续输出为主，所以被动减伤是我们最大的克星。
+
+①建议击杀目标：优先各种有读条控制的专精，包括不限于法师、术士、德鲁伊
+
+                         其次选被动减伤低的专精，比如迪凯、增强、惩戒、猎人、踏风
+
+②可选击杀目标：没有【消失】的刺杀/敏锐，埋头狂追脱节的战士，，激进站位的暗牧/元素
+
+③避免击杀目标：死打高全能狂徒贼、高被动减伤的武器战、高全能的浩劫和噬灭
+
+4. 防守
+
+浩劫是硬度最高的专精之一，前提是不能对方晕在爆发里，爆发中开不出主动防守技能
+
+面对近战主要通过【复仇回避】【邪能冲撞】来拉扯带位置，用【疾影】来应对治疗被控制
+
+面对远程主要通过【伊利达雷的知识】和【恶魔笼头】来获得高魔法减伤
+
+（1）防守循环
+
+起手第一波：【疾影】
+
+第二波：【疾影】
+
+第三波：【角斗士的勋章】+【黑暗】
+
+（2）预判防守
+
+浩劫的预判防守来自于监视自身递减，举例而言，当治疗被【闷棍】【致盲】时，提前【复仇回避】+【疾影】来规避接下来盗贼的击晕爆发，能直接拆掉盗贼的一波进攻
+
+或者当对方冰迪凯靠近己方治疗时，拉开距离切【复仇回避】+【疾影】，并给队友开出【黑暗】
+
+5. 拆火
+
+拆火的技能：通常使用控制技能阻止对方爆发，浩劫需要养成习惯，尽可能把【禁锢】用来拆火
+
+拆火的时机：当敌方开启爆发和/或治疗被控时，拆火是作为防守牌CD时的最好补充
+
+大部分时候，拆火和防守是一种互补/连续的关系，以射击猎【百发百中】为例，法师先【冰盾】挡一发后，队伍浩劫用【禁锢】接递减【混乱新星】完成拆火；如果浩劫的【禁锢】期间法师【冰盾】，这个【旋风】拆火就浪费了
+
+拆火的优先级：优先拆火没有徽章的敌人>其次拆火击杀目标>再次拆火爆发更大敌人（如果敌方都有徽章）
+
+以敏锐贼+火法为例，当对面盗贼【肾击】治疗，暗步【偷袭】你的队友，而火法开启【燃烧】爆发时，如何拆火？
+
+第一直觉，【燃烧】伤害更大，应该控制火法，拖延【燃烧】，于是你用了【禁锢】，结果对面法师有【角斗士的勋章】，交章继续爆发，队友被击杀
+
+正确的预判是，先看徽章，如果这个时候盗贼没有徽章，直接【禁锢】+【混乱新星】盗贼给队友，让队友偷袭醒来后开出防守牌，就是一波优秀的拆火
+
+以射击猎+野德为例，当对面野射同时开启爆发【化身：阿莎曼之灵】【百发百中】且都有徽章，你选择拆谁？如果你们选择击杀射击猎，那么直接【禁锢】，如果他交章，就接隐遁【混乱新星】，则更容易被击杀（晕里开不出【灵龟守护】），如果他不交章则被拆火且吃大伤害，横竖都是赚
+
+浩劫拥有解控制【反转魔法】，在竞技场的另一个任务就是让自己治疗舒服加血，让敌方DPS恶心
 
 ## 八、对位技巧
 
-（4）幽灵视觉
+1. 邪DK
 
->用幽灵视觉抓潜行最好的技能
+2. 冰DK
 
-【吞噬魔法】
+3. 武器战
 
-浩劫是30码，噬灭是50码，盗贼无法暗步闷
+4. 狂暴战
 
-**F.选择击杀目标**
+5. 惩戒骑
 
-选择击杀目标的最佳方式是考虑职业的被动减伤。因为DH的伤害以高持续输出为主，所以被动减伤是我们最大的克星。
+6. 兽王猎
 
-值得优先攻击的职业包括：平衡德、惩戒骑、增强萨、猎人和武僧。
+7. 射击猎
 
-极其难杀的职业包括：战士（防御姿态太恶心）、其他DH、以及盗贼。
+8. 生存猎
 
-同时也要记住上一章提到的"限制对手"概念——这个概念应该指导你的转火决策。另外还要考虑敌方的技能冷却，尤其是在低分段，因为对手常常无缘无故交掉减伤，让自己变得极其脆弱。
+9. 增强萨
 
-建议像下图这样设置敌方技能监控：在每个竞技场框体上方显示所有防御技能。这样你能瞬间判断对手的脆弱程度，让转火变得极其简单——只要看到谁技能全黑，转他就完事了！
+10. 元素萨
+
+11. 湮灭龙
+
+12. 鸟德
+
+13. 野德
+
+14. 刺杀贼
+
+15. 狂徒贼
+
+16. 敏锐贼
+
+17. 浩劫DH
+
+18. 噬灭DH
+
+19. 踏风僧
+
+20. 冰法
+
+21. 火法
+
+22. 奥法
+
+23. 痛苦术
+
+24. 毁灭术
+
+25. 恶魔术
+
+26. 暗牧
+
+27. 奶骑
+
+28. 奶萨
+
+29. 奶龙
+
+30. 奶德
+
+31. 奶僧
+
+32. 神牧
+
+33. 白戒律
+
+34. 黑戒律

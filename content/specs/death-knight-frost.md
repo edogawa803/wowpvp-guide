@@ -3,7 +3,7 @@ title: "冰霜死亡骑士"
 classId: "death-knight"
 specId: "frost"
 role: "dps"
-updated: 2026-08-18
+updated: 2026-08-21
 order: 2
 ---
 
@@ -53,7 +53,7 @@ CsPAAAAAAAAAAAAAAAAAAAAAAMDYmZYMzMDzyYmZYbGjmZMzYYMGMzMzMzMzMDAAAAAAAAAjZbgBsAWG
 【武器（双手）：堕落的十字军符文（常规天赋）】
 
 
-7. 万奥宝典：2-3-0-3-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
+7. 万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
 

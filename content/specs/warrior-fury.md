@@ -3,7 +3,7 @@ title: "狂暴战士"
 classId: "warrior"
 specId: "fury"
 role: "dps"
-updated: 2026-08-18
+updated: 2026-08-21
 order: 3
 ---
 
@@ -63,7 +63,7 @@ CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGYmZmZWYmZGjxMzMzYmZmlhZmZmZxMzMAAQYgNYZxoxMgMb
 【武器（主副手）：附魔武器 - 朗多雷之锐】
 
 
-7.万奥宝典：2-3-0-4-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
+7.万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
 
