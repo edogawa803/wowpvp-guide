@@ -64,7 +64,7 @@ export default function MobileNav({ items }: { items: NavItem[] }) {
       </button>
 
       {open && (
-        <nav className="absolute right-0 top-11 z-50 w-44 overflow-hidden rounded-lg border border-base-700 bg-base-900 shadow-xl shadow-black/50">
+        <nav className="absolute left-0 top-11 z-50 w-44 overflow-hidden rounded-lg border border-base-700 bg-base-900 shadow-xl shadow-black/50">
           {items.map((item) => (
             <Link
               key={item.href}

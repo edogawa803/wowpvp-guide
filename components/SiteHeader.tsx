@@ -16,6 +16,11 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-base-700 bg-base-900/90 backdrop-blur">
       <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+        {/* 小屏：左侧汉堡菜单 */}
+        <div className="flex items-center md:hidden">
+          <MobileNav items={navItems} />
+        </div>
+
         <Link
           href="/"
           className="shrink-0 text-base font-bold tracking-wide text-base-100 transition-colors hover:text-accent-400 sm:text-lg"
@@ -37,11 +42,8 @@ export default function SiteHeader() {
           <SearchBox />
         </nav>
 
-        {/* 小屏：搜索 + 汉堡菜单 */}
-        <div className="flex items-center gap-2 md:hidden">
-          <SearchBox />
-          <MobileNav items={navItems} />
-        </div>
+        {/* 小屏：右侧占位，保持标题居中视觉平衡 */}
+        <div className="w-9 md:hidden" aria-hidden />
       </div>
     </header>
   );
