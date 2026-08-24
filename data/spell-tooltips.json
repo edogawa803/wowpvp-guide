@@ -336,6 +336,15 @@
   "duration": "1 分钟",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_lament.jpg"
  },
+ "13439": {
+  "name": "寒冰箭",
+  "desc": "向目标射出一支寒冰箭，对其造成点冰霜伤害并使其移动速度降低50%，持续5。",
+  "cost": "25 法力",
+  "castTime": "1.5 秒施法",
+  "range": "30 码",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostbolt02.jpg"
+ },
  "13491": {
   "name": "拳击",
   "desc": "击打目标，对其造成点伤害，并且使其在5内不能施法。",
@@ -383,6 +392,23 @@
   "castTime": "瞬发",
   "range": "5 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_lightning.jpg"
+ },
+ "18199": {
+  "name": "火球术",
+  "desc": "发射一枚火球攻击目标，对其造成点火焰伤害，并在6内造成额外的点伤害。",
+  "cost": "45 法力",
+  "castTime": "2 秒施法",
+  "range": "35 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_firebolt02.jpg"
+ },
+ "18798": {
+  "name": "冰冻术",
+  "desc": "昏迷，被冻结。",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_glacier.jpg"
  },
  "19434": {
   "name": "瞄准射击",
@@ -462,6 +488,13 @@
   "cooldown": "3 分钟冷却",
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_lightning.jpg"
+ },
+ "29644": {
+  "name": "火焰冲击",
+  "desc": "你的近战攻击有几率用烈焰冲击目标，造成点火焰伤害。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lightning_lightningbolt01.jpg"
  },
  "29722": {
   "name": "烧尽",
@@ -857,6 +890,13 @@
   "range": "40 码",
   "duration": "21 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_resistnature.jpg"
+ },
+ "69576": {
+  "name": "混乱箭",
+  "desc": "向敌人发射混乱之箭，造成29.9点火焰伤害。混乱之箭无法被抵抗，并且可以穿透所有伤害吸收效果。",
+  "castTime": "2.5 秒施法",
+  "range": "30 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_chaosbolt.jpg"
  },
  "71924": {
   "name": "暗影打击",
@@ -1262,6 +1302,13 @@
   "duration": "16 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_knife_1h_grimbatolraid_d_03.jpg"
  },
+ "122293": {
+  "name": "强化隐形术",
+  "desc": "使你隐形，无法成为敌人的目标，持续并移除所有威胁值。任何动作都会解除该效果。\r\n\r\n使你的移动速度提高20%，持续6。",
+  "castTime": "瞬发",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_greaterinvisibility.jpg"
+ },
  "122783": {
   "name": "散魔功",
   "desc": "使你受到的魔法伤害降低60%，持续6。如果可能的话，还会将你身上当前激活的所有有害魔法效果返还给施法者。",
@@ -1284,6 +1331,14 @@
   "range": "50000 码",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofkarma.jpg"
+ },
+ "126084": {
+  "name": "寒冰指",
+  "desc": "霜火之箭有15%几率提供一层寒冰指。\r\n\r\n寒冰指使你的下一个冰枪术造成相当于层冻结效果的粉碎伤害，并且不消耗冻结层数。\r\n\r\n最多叠加44544u层。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostblast.jpg"
  },
  "127797": {
   "name": "乌索尔旋风",
@@ -1308,6 +1363,15 @@
   "range": "5 码",
   "duration": "1 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_disembowel.jpg"
+ },
+ "145727": {
+  "name": "烈焰风暴",
+  "desc": "召唤一根火柱，灼烧区域内的所有敌人，在8内造成点火焰伤害外加点火焰伤害。",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "cooldown": "12 秒冷却",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_selfdestruct.jpg"
  },
  "150859": {
   "name": "摔绊",
@@ -1341,6 +1405,15 @@
   "duration": "16 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_torch_thrown.jpg"
  },
+ "157997": {
+  "name": "寒冰新星",
+  "desc": "在敌人周围制造一场凛冽的寒风，对目标和码范围内的所有其他敌人造成138%法术强度点冰霜伤害，并将其冻结在原地，持续2。目标超过8个时造成的伤害降低。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "25 秒冷却",
+  "duration": "2 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_icenova.jpg"
+ },
  "158188": {
   "name": "潜行",
   "desc": "使你进入潜行状态直到取消为止，悄悄地接近敌人而不被发现。$?s14062[潜行时移动速度提高%，造成的伤害提高%。]?s108209[潜行时技能的消耗降低%。][]潜行状态下或脱离潜行之后秒内进行的攻击将额外造成%的伤害。",
@@ -1355,6 +1428,12 @@
   "range": "50000 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_stone_16.jpg"
  },
+ "160390": {
+  "name": "镜像",
+  "desc": "制造短暂镜像击倒敌人。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vanish.jpg"
+ },
  "162628": {
   "name": "阳炎术",
   "desc": "灼烧敌人，对其造成自然伤害并在12内造成额外伤害。",
@@ -1363,6 +1442,14 @@
   "range": "30 码",
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_unleashedrage.jpg"
+ },
+ "164067": {
+  "name": "冰霜新星",
+  "desc": "对附近的敌人造成冰霜伤害并将其冻结在原地，冻结效果最多可持续8。",
+  "cost": "75 法力",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostnova.jpg"
  },
  "167105": {
   "name": "巨人打击",
@@ -1963,6 +2050,14 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_glacialspike.jpg"
  },
+ "228700": {
+  "name": "奥术弹幕",
+  "desc": "对敌方目标发射数枚奥术飞弹，造成奥术伤害。",
+  "cost": "100 法力",
+  "castTime": "2 秒施法",
+  "range": "30 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_starfire.jpg"
+ },
  "231040": {
   "name": "持续治疗",
   "desc": "回春术的持续时间延长3秒。\r\n\r\n对自身施放愈合的持续时间延长3秒。",
@@ -1974,6 +2069,24 @@
   "desc": "在枭兽形态下，对你发动的单目标攻击有15%的几率使你的下一个星火术变为瞬发。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_forceofnature.jpg"
+ },
+ "231582": {
+  "name": "碎冰",
+  "desc": "碎冰会使你造成爆击的几率额外提高25%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostshock.jpg"
+ },
+ "231584": {
+  "name": "冰冷智慧",
+  "desc": "冰冷智慧会使你的下一次冰风暴对目标施加深冬之寒效果。\r\n\r\n深冬之寒会使你的法术将目标视为已被冻结的单位。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_brainfreeze.jpg"
+ },
+ "232063": {
+  "name": "奥术动能",
+  "desc": "教你学会奥术动能技能。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
  },
  "233396": {
   "name": "神智不清",
@@ -2014,6 +2127,14 @@
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_legionpvptier3.jpg"
  },
+ "236299": {
+  "name": "时空转移",
+  "desc": "奥术弹幕使敌人的移动速度降低50%，并使你的移动速度提高%，持续5。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_deadlyreach.jpg"
+ },
  "236716": {
   "name": "野性力量",
   "desc": "重殴目标，造成相当于其最大生命值8%的物理伤害。",
@@ -2051,6 +2172,15 @@
   "desc": "猛击你的敌人，对你前方码范围内的所有敌人造成321.9%攻击强度点光辉伤害，并且施加真理觉醒燃烧目标，在9内造成额外点伤害。\r\n\r\n恶魔和亡灵敌人还将昏迷5。\r\n\r\n产生3层神圣能量。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_2h_artifactashbringerfire_d_03.jpg"
+ },
+ "256109": {
+  "name": "火焰冲撞",
+  "desc": "召唤巨大的火焰之柱，燃烧区域内的所有敌人，造成107.6点火焰伤害并向外发射灰烬，造成进一步的伤害。",
+  "castTime": "4 秒施法",
+  "range": "40 码",
+  "cooldown": "20 秒冷却",
+  "duration": "2.2 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_playingwithfire.jpg"
  },
  "256148": {
   "name": "铁线",
@@ -2209,6 +2339,13 @@
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_sindragosa.jpg"
  },
+ "280583": {
+  "name": "灸灼",
+  "desc": "受到伤害时有几率放出你的自动灼疗机，为你恢复点生命，移除大多数流血效果，并使附近敌人的移动速度降低30%，持续5。\r\n\r\n使你的库尔提拉斯工程学或赞达拉工程学提高30点。\r\n\r\n*效果可能视情况改变。",
+  "castTime": "瞬发",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_ring_firelands_3.jpg"
+ },
  "280719": {
   "name": "影分身",
   "desc": "终结技，产生数个影分身。你和你的每个影分身会对你目标附近的所有敌人施展穿刺攻击，对主要目标造成物理伤害，对其他目标造成较低的伤害。\r\n 1点：点总伤害\r\n 2点：点总伤害\r\n 3点：点总伤害\r\n 4点：点总伤害\r\n 5点：点总伤害\r\n 6点：点总伤害\r\n 7点：点总伤害",
@@ -2278,6 +2415,13 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_burningembersblue.jpg"
  },
+ "284871": {
+  "name": "冰枪术",
+  "desc": "向目标发射一枚高速飞行的寒冰碎片，造成1.7点冰霜伤害。 \r\n\r\n冰枪术对冻结的目标会造成三倍伤害。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostblast.jpg"
+ },
  "286585": {
   "name": "赤精之舞",
   "desc": "消耗真气有几率使你的下一个神鹤引项踢不消耗真气，并额外造成点伤害。",
@@ -2289,6 +2433,14 @@
   "desc": "怒雷破现在会使所有目标的移动速度降低90%，并在当你引导怒雷破时，你将招架所有攻击。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_fistoffury.jpg"
+ },
+ "288051": {
+  "name": "龙息术",
+  "desc": "龙息会在地面留下一道火焰之痕。每1秒对站在火中的玩家造成27点火焰伤害。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "10 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jadeserpentbreath.jpg"
  },
  "288613": {
   "name": "百发百中",
@@ -2303,6 +2455,14 @@
   "desc": "当被你恐惧瘟疫影响的目标受到治疗时，你也会受到相当于治疗量%的治疗。\r\n\r\n此外，恐惧瘟疫被驱散时会对目标造成其剩余伤害的%。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathvortex.jpg"
+ },
+ "289963": {
+  "name": "冻结",
+  "desc": "纳萨诺斯被冰冻了，必须救他！",
+  "castTime": "瞬发",
+  "range": "1 码",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_ring of frost.jpg"
  },
  "290110": {
   "name": "圣言术：罚",
@@ -2342,6 +2502,14 @@
   "castTime": "瞬发",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_blur.jpg"
+ },
+ "299801": {
+  "name": "寒冰射线",
+  "desc": "造成冰霜伤害并使目标减速，持续4。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostblast.jpg"
  },
  "301667": {
   "name": "急速射击",
@@ -2461,6 +2629,14 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg"
  },
+ "321507": {
+  "name": "大法师之触",
+  "desc": "对你当前的目标施加大法师之触，将你在12内对目标造成伤害的20%积累起来，然后发生爆炸，对目标造成相当于积累量的奥术伤害，并对所有附近的敌人造成较少的伤害。\r\n\r\n产生4层奥术充能.",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "0.5 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_mage_radiantspark.jpg"
+ },
  "321758": {
   "name": "节能施法",
   "desc": "在节能施法状态下，奥术飞弹会额外发射1枚飞弹。",
@@ -2531,6 +2707,14 @@
   "range": "30 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_shadowdance.jpg"
  },
+ "340364": {
+  "name": "解除诅咒",
+  "desc": "从玩家身上驱散1个诅咒。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "cooldown": "0.5 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_removecurse.jpg"
+ },
  "341539": {
   "name": "致命药膏",
   "desc": "使你的致命药膏的直接伤害提高25%。",
@@ -2558,6 +2742,15 @@
   "castTime": "瞬发",
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_moonandstars.jpg"
+ },
+ "352278": {
+  "name": "冰墙",
+  "desc": "召唤出一道30码长的、可以阻挡视线的冰墙。冰墙的生命值相当于你最大生命值的30%，最多持续15。",
+  "castTime": "1.5 秒施法",
+  "range": "30 码",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_icewall.jpg"
  },
  "353313": {
   "name": "静心织魂",
@@ -2839,6 +3032,13 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluehellfire.jpg"
  },
+ "377362": {
+  "name": "预判",
+  "desc": "如果你在未施法时受到了打断效果，则会免疫群体控制、打断和施法推迟效果，持续4。",
+  "castTime": "瞬发",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_focusedmind.jpg"
+ },
  "377514": {
   "name": "割魂索命",
   "desc": "天灾打击、脓疮打击和凋零缠绕对生命值低于%的敌人额外造成%的伤害。\r\n\r\n黑暗突变会重置灵魂收割的冷却时间，并允许对任何目标使用。",
@@ -2894,6 +3094,19 @@
   "castTime": "瞬发",
   "range": "50000 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_mindfreeze.jpg"
+ },
+ "378963": {
+  "name": "纵火者",
+  "desc": "有时会在移动时点燃一片片的火焰。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rhyolith_magmaflow_wave.jpg"
+ },
+ "379049": {
+  "name": "碎裂寒冰",
+  "desc": "寒冰箭和冰风暴有30%的几率产生2根冰刺。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_blueflamestrike.jpg"
  },
  "381689": {
   "name": "生机盎然",
@@ -2982,6 +3195,13 @@
   "cooldown": "1 分钟冷却",
   "duration": "14 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_knife_1h_artifactgarona_d_01.jpg"
+ },
+ "385981": {
+  "name": "奥术宝珠",
+  "desc": "教授从魔法书中召唤出附魔宝珠。宝珠会对击中位置3码范围内的目标造成点奥术伤害，并向维克萨姆斯移动。\r\n\r\n如果宝珠被维克萨姆斯吸收，此元素生物将会对所有玩家造成点奥术伤害。如果宝珠被玩家吸收，则会对其造成10点奥术伤害。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_arcaneorb_nightborne.jpg"
  },
  "386081": {
   "name": "纠缠暗影",
@@ -3236,6 +3456,13 @@
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_livingflame.jpg"
  },
+ "402053": {
+  "name": "灼烧",
+  "desc": "灼热的伤口令玩家痛苦难耐，每1秒造成4.5点火焰伤害。",
+  "castTime": "瞬发",
+  "range": "300 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamering_red.jpg"
+ },
  "404358": {
   "name": "公正之剑",
   "desc": "用圣光的利刃刺穿目标周围6码内的敌人，造成58.5%攻击强度点神圣伤害。\r\n\r\n目标超过5个后造成的伤害降低。\r\n\r\n产生1层神圣能量。",
@@ -3293,6 +3520,14 @@
   "cooldown": "1 分钟冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/pvp_searingglare.jpg"
  },
+ "410259": {
+  "name": "牧羊大师",
+  "desc": "当一名敌方玩家被你的变形术或群体变形术影响时，你的移动速度提高25%，全能提高12%。\r\n\r\n另外，变形术和群体变形术不再使敌人恢复生命值。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_doublepolymorph2.jpg"
+ },
  "410305": {
   "name": "血锻盔甲",
   "desc": "灵界打击使受到的所有物理伤害降低%，持续4。",
@@ -3348,6 +3583,34 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/paladin_holy.jpg"
  },
+ "414662": {
+  "name": "烈焰护体",
+  "desc": "为你施加烈焰护盾，吸收点伤害，并使你受到的物理伤害降低%，持续60。\r\n\r\n对你进行近战攻击的攻击者将受到14.4%法术强度点火焰伤害。",
+  "castTime": "瞬发",
+  "duration": "1 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_moltenarmor.jpg"
+ },
+ "414663": {
+  "name": "棱光护体",
+  "desc": "为你施加奥术护盾，吸收点伤害，使受到的魔法伤害降低15%，持续60。\r\n\r\n你身上所有有害魔法效果的持续时间缩短25%。",
+  "castTime": "瞬发",
+  "duration": "1 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magearmor.jpg"
+ },
+ "414664": {
+  "name": "群体隐形",
+  "desc": "你和码内的盟友立即进入隐形状态，持续12。做出任何动作都会取消此效果。\r\n\r\n$?a415945[]\r\n\r\n[不影响战斗中的盟友。]",
+  "castTime": "瞬发",
+  "cooldown": "5 分钟冷却",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_massinvisibility.jpg"
+ },
+ "415945": {
+  "name": "强化群体隐形",
+  "desc": "群体隐形的冷却时间缩短-3分钟，并且可以影响战斗中的盟友。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_massinvisibility.jpg"
+ },
  "418059": {
   "name": "致死打击",
   "desc": "洛萨敏锐而精准地挥砍两次，每次造成45点物理伤害，并施加致死之伤。该攻击不能被格挡、躲闪或招架。",
@@ -3386,6 +3649,13 @@
   "cooldown": "4 分钟冷却",
   "duration": "6.5 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_ascendance.jpg"
+ },
+ "423896": {
+  "name": "热力迸发",
+  "desc": "能量达到100点时，斯莫德隆火光迸发，造成的伤害提高10%。该效果可叠加。\r\n\r\n热力迸发6次后，斯莫德隆将能够施放末日渐至。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_worldinflames.jpg"
  },
  "424655": {
   "name": "捍卫",
@@ -3665,6 +3935,13 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_overcharge.jpg"
  },
+ "443722": {
+  "name": "冰霜裂片",
+  "desc": "召唤源生的冰霜魔法，凝聚成尖锐的投射物，造成45.3%法术强度点冰霜伤害。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_spellslingermage_splintersblue.jpg"
+ },
  "444244": {
   "name": "天启现世",
   "desc": "亡者大军和冰霜巨龙之怒会召唤全部4名天启骑士协助你作战，持续0秒。",
@@ -3754,6 +4031,12 @@
   "desc": "滚地翻每秒可移除一个诱捕效果。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg"
+ },
+ "450746": {
+  "name": "灼焦",
+  "desc": "火球术对生命值低于30%的敌人必定造成爆击。\r\n\r\n火球术或灼烧对一名生命值低于30%的敌人造成伤害时，火球术的伤害提高25%，灼烧的伤害提高250%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_foregedinflames.jpg"
  },
  "451500": {
   "name": "能量爆裂",
@@ -3862,6 +4145,13 @@
   "duration": "15 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingelixir.jpg"
  },
+ "458964": {
+  "name": "热能闪光",
+  "desc": "燃烧未激活时，点燃造成伤害时有较小的几率使你的下一个灼烧变为瞬发，伤害提高100%，并且将目标的生命值视作低于30%。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rhyolith_magmaflow_wave.jpg"
+ },
  "459120": {
   "name": "滚石",
   "desc": "地壳激变在其位置引发余震，额外造成2次伤害，伤害量等同于其伤害的30%。",
@@ -3894,6 +4184,12 @@
   "castTime": "1.5 秒施法",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_healingway.jpg"
+ },
+ "461260": {
+  "name": "财团的点缀",
+  "desc": "奥术冲击的法力值消耗降低5%，伤害提高8%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_6_2raid_trinket_1b.jpg"
  },
  "461805": {
   "name": "荷枪实弹",
@@ -4041,6 +4337,13 @@
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_cannibalize.jpg"
  },
+ "471742": {
+  "name": "法术冰霜之训",
+  "desc": "奥术裂片的直接伤害会使奥术宝珠的冷却时间缩短0.3.2秒。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/70_inscription_vantus_rune_azure.jpg"
+ },
  "472561": {
   "name": "混乱打击",
   "desc": "挥砍目标，造成点混乱伤害。混乱打击有%的几率返还20点恶魔之怒。",
@@ -4141,6 +4444,20 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_magtheridonshead.jpg"
  },
+ "1221107": {
+  "name": "超强能量屏障",
+  "desc": "你的护盾可吸收60%额外伤害并获得一个额外效果，但只能持续4秒。$?a431066[\r\n\r\n 寒冰护体\r\n如果护盾吸收量完全耗尽，使1220758A1码内的敌人受到点冰霜伤害，并被减速%，持续。\r\n\r\n \r\n反射40%被吸收的伤害。]?a137020&!a431066[\r\n\r\n 寒冰护体\r\n如果护盾吸收量完全耗尽，使1220758A1码内的敌人受到点冰霜伤害，并被减速%，持续。]?a137019&!a431066[\r\n\r\n \r\n反射40%被吸收的伤害。][\r\n\r\n \r\n如果护盾吸收量完全耗尽，你将获得时间扭曲效果，持续。]",
+  "castTime": "瞬发",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_magicalresistance.jpg"
+ },
+ "1223522": {
+  "name": "奥术之魂",
+  "desc": "奥术弹幕会触发节能施法，并产生4层奥术充能。\r\n\r\n每次施放奥术弹幕都会获得5层奥术齐射，并且施放奥术弹幕时不会消耗奥术齐射。",
+  "castTime": "瞬发",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_soulbarrier.jpg"
+ },
  "1224098": {
   "name": "嫁祸诀窍",
   "desc": "从30内的下一次伤害性攻击开始，使目标的伤害提高15%，并将你产生的所有威胁值转移给选中的小队或团队成员，持续6。",
@@ -4149,6 +4466,14 @@
   "cooldown": "30 秒冷却",
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_tricksofthetrade.jpg"
+ },
+ "1224110": {
+  "name": "炽热连击",
+  "desc": "使周围玩家的移动速度提高%，持续。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "duration": "1 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_burningspeed.jpg"
  },
  "1224810": {
   "name": "主人的召唤",
@@ -4194,6 +4519,13 @@
   "castTime": "瞬发",
   "range": "50000 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_62.jpg"
+ },
+ "1231112": {
+  "name": "法术吸取",
+  "desc": "从目标身上窃取所有的增益魔法效果。这些效果最多持续2分钟。你如果成功窃取了一种法术，还可恢复最大生命值的%。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg"
  },
  "1232559": {
   "name": "飞翼打击",
@@ -4264,6 +4596,38 @@
   "duration": "5 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_animamaldraxxus_missile.jpg"
  },
+ "1242220": {
+  "name": "过热高温",
+  "desc": "燃烧未激活时，消耗炽热连击有较低几率使所有的炎爆术和烈焰风暴变为瞬发且必定产生爆击，持续。\r\n\r\n过热高温期间，每次施放炎爆术或烈焰风暴都会使炎爆术和烈焰风暴的伤害提高15%，最多提高%。",
+  "castTime": "瞬发",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_burnout.jpg"
+ },
+ "1243307": {
+  "name": "以太调谐",
+  "desc": "奥术飞弹现在以50%的效能额外攻击2个目标。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchant_essencearcanelarge.jpg"
+ },
+ "1243460": {
+  "name": "奥术脉冲",
+  "desc": "奥术脉冲有50%的几率以30%的效果重复一次爆炸。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanetorrent.jpg"
+ },
+ "1244031": {
+  "name": "空间操控",
+  "desc": "闪光术获得一层额外充能。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg"
+ },
+ "1244340": {
+  "name": "强化闪现",
+  "desc": "闪光术的冷却时间缩短-2秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_blink.jpg"
+ },
  "1245505": {
   "name": "野性咆哮",
   "desc": "",
@@ -4276,6 +4640,13 @@
   "castTime": "瞬发",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_ritualofsacrifice.jpg"
+ },
+ "1246023": {
+  "name": "挫折而已",
+  "desc": "你的屏障法术提供的增益会在屏障移除后以100%的效果额外持续。\r\n\r\n此外，灸灼不再对你造成伤害。",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_robe_raidmage_i_01.jpg"
  },
  "1246169": {
   "name": "恶魔追击",
@@ -4304,11 +4675,39 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_rogue_crimsontempest.jpg"
  },
+ "1247730": {
+  "name": "热能真空",
+  "desc": "消耗冰冷智慧有100%几率使你的下一个冰枪术额外粉碎层冻结。",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_thermalvoid.jpg"
+ },
+ "1247743": {
+  "name": "霜语者",
+  "desc": "霜火之箭和冰川尖刺的伤害提高10%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_manarecharge.jpg"
+ },
+ "1247908": {
+  "name": "裂片风暴",
+  "desc": "施放奥术涌动会生成8个奥术裂片。\r\n\r\n在奥术涌动期间，额外召唤一个奥术裂片的几率提高至100%。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_burstofcold.jpg"
+ },
  "1248704": {
   "name": "天火踢",
   "desc": "每有一个附近的敌人，旭日东升踢的爆击几率就提高% ，最多受个敌人影响。\r\n\r\n旭日东升踢%的伤害会溅射到附近的敌人身上。超过个目标后，伤害降低。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_kick.jpg"
+ },
+ "1249046": {
+  "name": "法术反制",
+  "desc": "反制敌人的法术，使其在4内无法再次施放该法术。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshock.jpg"
  },
  "1249148": {
   "name": "风暴打击",
@@ -4652,6 +5051,31 @@
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_rogue_ancientarts.jpg"
  },
+ "1270169": {
+  "name": "奥术充能",
+  "desc": "为使用者注入不稳定的奥术能量。",
+  "castTime": "瞬发",
+  "duration": "30 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_forcesphere_arcane.jpg"
+ },
+ "1270827": {
+  "name": "强化法术吸取",
+  "desc": "法术吸取会在4后重复其效果，但现在有4.1秒的冷却时间。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg"
+ },
+ "1270847": {
+  "name": "强化解除诅咒",
+  "desc": "对友方目标施放解除诅咒时，也会对自己施放一次，但其冷却时间延长0秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg"
+ },
+ "1270865": {
+  "name": "强化法术反制",
+  "desc": "法术反制使目标无法施法的时间额外延长1.1秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_mage_counterspell.jpg"
+ },
  "1271092": {
   "name": "永恒追猎",
   "desc": "刃舞伤害提高20%。\r\n\r\n完全引导眼棱会使你的下一个刃舞刷新其自身的冷却时间。",
@@ -4686,6 +5110,13 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind.jpg"
  },
+ "1277009": {
+  "name": "过载飞弹",
+  "desc": "获得节能施法时，有25%的几率过载你的下一个奥术飞弹，使其造成的伤害提高100%，产生最大层数的奥术齐射，并以50%的效果额外打击3个目标。",
+  "castTime": "瞬发",
+  "duration": "30 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanereplication.jpg"
+ },
  "1277548": {
   "name": "火力倾泻",
   "desc": "在开始引导和结束引导急速射击时，会释放一发效果为100%的奥术射击。\r\n\r\n如果你的目标生命值高于80%或低于20%，则急速射击改为释放黑蚀箭。",
@@ -4718,6 +5149,12 @@
   "desc": "将虚影尖塔套装的头盔、胸甲或腿甲在竞技场、战场和战争模式中的最低物品等级提升至298。\r\n\r\n头盔将无法通过星河珠宝师的底座获得额外插槽。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_alchemy_90_modifiedreagent_red.jpg"
+ },
+ "1280779": {
+  "name": "冰川之寒",
+  "desc": "冰川尖刺造成的伤害提高5%，并额外施加2层冻结效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshard.jpg"
  },
  "1281949": {
   "name": "治疗之泉图腾",
@@ -4790,12 +5227,26 @@
   "cooldown": "20 秒冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_deathstalkerrogue_deathstalkersmark.jpg"
  },
+ "1294067": {
+  "name": "闪光术",
+  "desc": "将你向前传送码，路线上有阻挡物则会停止。不受公共冷却时间影响，并可在施法过程中施放。\r\n\r\n在你使用闪光术后，获得一个可吸收相当于你最大生命值3%伤害的护盾，持续15。",
+  "castTime": "瞬发",
+  "cooldown": "0.5 秒冷却",
+  "duration": "0.7 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg"
+ },
  "1295923": {
   "name": "棱彩飞弹",
-  "desc": "奥术弹幕每消耗一层奥术齐射，就有%的几率将你的下一次奥术冲击替换为棱彩飞弹。\r\n\r\n 棱彩飞弹\r\n以压倒性的能量摧垮目标，对其造成点奥术伤害，并对附近的其他敌人造成点奥术伤害。超过个目标时造成的伤害降低。\r\n\r\n产生层奥术充能。",
+  "desc": "奥术弹幕每消耗一层奥术齐射，就有%的几率将你的下一次奥术冲击替换为棱彩飞弹。\r\n\r\n 棱彩飞弹\r\n以压倒性的能量摧垮目标，对其造成点奥术伤害，并对附近的其他敌人造成2500%法术强度点奥术伤害。超过个目标时造成的伤害降低。\r\n\r\n产生层奥术充能。",
   "castTime": "瞬发",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_mage_touchofthearchmage.jpg"
+ },
+ "1295924": {
+  "name": "棱彩飞弹",
+  "desc": "以压倒性的能量摧垮目标，对其造成点奥术伤害，并对附近的其他敌人造成2500%法术强度点奥术伤害。超过个目标时造成的伤害降低。\r\n\r\n产生层奥术充能。",
+  "castTime": "2.5 秒施法",
+  "range": "40 码"
  },
  "1297033": {
   "name": "连绵武律",
@@ -4848,10 +5299,32 @@
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelcrafting_jadeserpent.jpg"
  },
+ "1309497": {
+  "name": "折射镜像",
+  "desc": "你承受的伤害的%改为在8内造成。施放镜像会使该效果提高至%，持续15。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_arcane_buff.jpg"
+ },
  "1310575": {
   "name": "征服者的烈毒清漆",
   "desc": "将烈毒之渊套装的头盔、胸甲或腿甲在竞技场、战场和战争模式中的最低物品等级提升至344。\r\n\r\n头盔将无法通过烈毒珠宝师的底座获得额外插槽。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_alchemy_90_modifiedreagent_green.jpg"
+ },
+ "1313448": {
+  "name": "冰霜宝珠",
+  "desc": "一颗冰霜宝珠，触碰后附着在玩家身上，造成25点冰霜伤害，并在16内每1313448t2秒额外造成5点冰霜伤害。使受到冰霜宝珠的伤害提高20%，持续16。此效果可叠加。\r\n\r\n留下。",
+  "castTime": "瞬发",
+  "range": "300 码",
+  "duration": "16 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frozencore.jpg"
+ },
+ "1313456": {
+  "name": "碎裂",
+  "desc": "若冰霜宝珠未被触碰，会剧烈爆炸，对所有玩家造成240点冰霜伤害，并在30内每2秒额外造成35点冰霜伤害。此效果可叠加。",
+  "castTime": "瞬发",
+  "range": "300 码",
+  "duration": "30 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  }
 }
