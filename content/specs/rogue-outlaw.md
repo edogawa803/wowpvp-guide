@@ -3,7 +3,7 @@ title: "狂徒潜行者"
 classId: "rogue"
 specId: "outlaw"
 role: "dps"
-updated: 2026-08-23
+updated: 2026-08-24
 order: 17
 ---
 
@@ -51,6 +51,15 @@ CQQAAAAAAAAAAAAAAAAAAAAAAAgZ2mhZMDzsNzMzMjxss5BMzsNtNYbGAAAAAgllxMYmxMLmZGDAAAgZ
 \*主全能，硬就完事了
 
 2. 套装：四件套不要手（手没有急速），大全能小急速胚子
+
+\*以下特殊攻略写在暴雪削弱/修复之前，注意时效\*
+
+\*S2团本烈毒之渊尾王掉落特效装，在PVP场内是67%效果（PTR）
+
+PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NPC购买贴膜【征服者的恶毒清漆】
+
+狂徒——皮甲头急速特效，可以做胚子
+
 3. 散件：工程全能鞋子，制造业全能急速护腕（美化）+披风（美化）+1个戒指，其他部位大全能小急速
 4. 美化：奥纹内衬（披风+护腕）
 5. 宝石：坚韧鸡血石，无瑕万能榄石（急速全能）
