@@ -138,7 +138,8 @@ export function isRecentlyUpdated(
   if (!f) return false;
   const d = new Date(f);
   const diff = Date.now() - d.getTime();
-  return diff >= 0 && diff <= days * 24 * 3600 * 1000;
+  // 容忍最多 1 天的“未来日期”（构建服务器时区与内容日期错位时，当天更新不至于不显示 NEW）
+  return diff >= -24 * 3600 * 1000 && diff <= days * 24 * 3600 * 1000;
 }
 
 /* ============ 通用攻略 content/guides/*.md ============ */
