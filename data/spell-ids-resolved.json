@@ -16142,5 +16142,281 @@
     "desc": "施法者向前猛踢，对其面前$a1码范围内的所有敌人造成$s1点物理伤害。"
    }
   ]
+ },
+ "众神聚心": {
+  "id": 443592,
+  "candidates": [
+   {
+    "id": 443592,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "天神御身可以在持续期间再施放一次，召唤所有至尊天神同时协助你，产生$s1%的效果。"
+   },
+   {
+    "id": 443591,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "天神御身可以在持续期间再施放一次，召唤所有至尊天神同时协助你，产生$s1%的效果。"
+   },
+   {
+    "id": 443589,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "天神御身可以在持续期间再施放一次，召唤所有至尊天神协助你，产生$s1%的效果。\r\n\r\n如果在天神御身效果结束时未施放，则"
+   }
+  ]
+ },
+ "升龙扫": {
+  "id": 460280,
+  "candidates": [
+   {
+    "id": 460280,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc460276"
+   },
+   {
+    "id": 460276,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "升龙霸将敌人击飞到空中，并使其缓慢下落着地。"
+   }
+  ]
+ },
+ "升龙霸": {
+  "id": 451767,
+  "candidates": [
+   {
+    "id": 451767,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc152175"
+   },
+   {
+    "id": 196742,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc152175"
+   },
+   {
+    "id": 158221,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc152175"
+   },
+   {
+    "id": 152175,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "施展拳法，发动盘旋向上的毁灭性攻击，对附近的所有敌人造成${3*$158221s1}点伤害，并对第一个击中的目标额外造成"
+   }
+  ]
+ },
+ "天神御身": {
+  "id": 443028,
+  "candidates": [
+   {
+    "id": 443028,
+    "score": 5,
+    "misc": true,
+    "n_eff": 8,
+    "desc": "$?c2[至尊天神赋予你力量，使你能够在$d内为$s6码范围内最多$s3名受伤盟友恢复${$443039s1*$s7}点",
+    "cost": true
+   },
+   {
+    "id": 1248992,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc1248989"
+   },
+   {
+    "id": 1248989,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "在召唤白虎雪怒后，你可以在$1248992d内施放天神御身。\r\n\r\n$@spellicon443028 $@spelln"
+   },
+   {
+    "id": 448380,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc443028"
+   },
+   {
+    "id": 443039,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc443028"
+   }
+  ]
+ },
+ "心宁意灵": {
+  "id": 456499,
+  "candidates": [
+   {
+    "id": 456499,
+    "score": 4,
+    "misc": true,
+    "n_eff": 17,
+    "desc": "$@spelldesc455945"
+   },
+   {
+    "id": 455945,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "天神御身现在在其持续期间免疫所有群体控制效果。"
+   }
+  ]
+ },
+ "清创生血": {
+  "id": 218164,
+  "candidates": [
+   {
+    "id": 218164,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "移除目标身上所有的中毒和疾病效果。",
+    "cost": true
+   },
+   {
+    "id": 115450,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "移除目标身上所有魔法$?a388874[、中毒和疾病][]效果。",
+    "cost": true
+   },
+   {
+    "id": 173335,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "驱散目标身上的魔法，移除$s1个有害法术并施加持续治疗效果，持续$s2。"
+   },
+   {
+    "id": 209192,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "白虎下凡": {
+  "id": 358518,
+  "candidates": [
+   {
+    "id": 358518,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "召唤白虎雪怒的幻身，持续$d。雪怒会攻击你的主要目标，并且每$123999t1秒对$123996A1码范围内的3个敌人施"
+   },
+   {
+    "id": 331643,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "召唤白虎雪怒的幻身，持续$d。雪怒会攻击你的主要目标，并且每$123999t1秒对$123996A1码范围内的3个敌人施"
+   },
+   {
+    "id": 123904,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "召唤白虎雪怒的幻身，持续$d。雪怒会攻击你的主要目标，并且每$123999t1秒对$123996A1码范围内的3个敌人施"
+   }
+  ]
+ },
+ "迅风行": {
+  "id": 450627,
+  "candidates": [
+   {
+    "id": 450627,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc450622"
+   },
+   {
+    "id": 450622,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "滚地翻每$proccooldown秒可移除一个诱捕效果。"
+   }
+  ]
+ },
+ "连绵武律": {
+  "id": 1297033,
+  "candidates": [
+   {
+    "id": 1297033,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc1296624"
+   },
+   {
+    "id": 1296624,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "怒雷破每次击中使你的下一次旭日东升踢伤害提高$1297033s1%，或使你的下一次神鹤引项踢伤害提高$1297033s2"
+   }
+  ]
+ },
+ "青龙之心": {
+  "id": 1238904,
+  "candidates": [
+   {
+    "id": 1238904,
+    "score": 4,
+    "misc": true,
+    "n_eff": 9,
+    "desc": "$@spelldesc443294\r\n"
+   },
+   {
+    "id": 456368,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc443294\r\n"
+   },
+   {
+    "id": 443616,
+    "score": 4,
+    "misc": true,
+    "n_eff": 9,
+    "desc": "$@spelldesc443294\r\n"
+   },
+   {
+    "id": 443506,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc443294\r\n"
+   },
+   {
+    "id": 443421,
+    "score": 4,
+    "misc": true,
+    "n_eff": 9,
+    "desc": "$@spelldesc443294\r\n"
+   }
+  ]
  }
 }

@@ -1272,7 +1272,7 @@
  },
  "124009": {
   "name": "迅如猛虎",
-  "desc": "召唤白虎雪怒的幻身，持续20。雪怒会攻击你的主要目标，并且每123999t1秒对123996A1码范围内的3个敌人施放伏虎闪雷，造成点自然伤害。\r\n\r\n雪怒每秒会使用一次伏虎强雷打击你的敌人，伤害量等同于你在过去秒内对相同敌人造成所有伤害的%。",
+  "desc": "召唤白虎雪怒的幻身，持续20。雪怒会攻击你的主要目标，并且每123999t1秒对123996A1码范围内的3个敌人施放伏虎闪雷，造成25.7%攻击强度点自然伤害。\r\n\r\n雪怒每秒会使用一次伏虎强雷打击你的敌人，伤害量等同于你在过去秒内对相同敌人造成所有伤害的%。",
   "castTime": "瞬发",
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_dash.jpg"
@@ -1913,6 +1913,14 @@
   "cooldown": "45 秒冷却",
   "duration": "1 分钟",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_imprison.jpg"
+ },
+ "218164": {
+  "name": "清创生血",
+  "desc": "移除目标身上所有的中毒和疾病效果。",
+  "cost": "10 能量",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg"
  },
  "218903": {
   "name": "瓦解",
@@ -2648,6 +2656,15 @@
   "desc": "你的移动强化技能使你对盟友施放的风行效果提高10%，额外叠加2次。 叠加到3层时移除移动限制效果。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg"
+ },
+ "358518": {
+  "name": "白虎下凡",
+  "desc": "召唤白虎雪怒的幻身，持续12。雪怒会攻击你的主要目标，并且每123999t1秒对123996A1码范围内的3个敌人施放伏虎闪雷，造成25.7%攻击强度点自然伤害。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "2 分钟冷却",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summontigerstatue.jpg"
  },
  "360258": {
   "name": "鲜血之月",
@@ -3615,6 +3632,14 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_harass.jpg"
  },
+ "443028": {
+  "name": "天神御身",
+  "desc": "至尊天神赋予你力量，使你能够在4内为20码范围内最多5名受伤盟友恢复点生命值，并对敌人造成点自然伤害，超过5个目标后效果降低。\r\n\r\n引导期间，你可以移动，但施放其他治疗或伤害法术会取消该效果。",
+  "castTime": "瞬发",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg"
+ },
  "443450": {
   "name": "先祖的召唤",
   "desc": "风暴守护者会为你召唤一位先祖，持续8。\r\n\r\n每当你施放治疗或伤害法术，先祖也会施放相似的法术。",
@@ -3626,6 +3651,13 @@
   "desc": "召唤先祖时，风暴守护者的冷却时间缩短-3秒。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg"
+ },
+ "443592": {
+  "name": "众神聚心",
+  "desc": "天神御身可以在持续期间再施放一次，召唤所有至尊天神同时协助你，产生443591%的效果。",
+  "castTime": "瞬发",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_prideofthetiger.jpg"
  },
  "443663": {
   "name": "静电充能",
@@ -3717,12 +3749,25 @@
   "duration": "15 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/talentspec_druid_balance.jpg"
  },
+ "450627": {
+  "name": "迅风行",
+  "desc": "滚地翻每秒可移除一个诱捕效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg"
+ },
  "451500": {
   "name": "能量爆裂",
   "desc": "当你消耗“幻灭踢！”效果时，有100%的几率产生1点真气。",
   "castTime": "瞬发",
   "range": "50000 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_ healthstone.jpg"
+ },
+ "451767": {
+  "name": "升龙霸",
+  "desc": "施展拳法，发动盘旋向上的毁灭性攻击，对附近的所有敌人造成0点伤害，并对第一个击中的目标额外造成450%攻击强度点伤害。目标超过5个时造成的伤害降低。\r\n\r\n只有在怒雷破和旭日东升踢都在冷却时才能使用。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_hurricanestrike.jpg"
  },
  "452116": {
   "name": "月火术",
@@ -3761,6 +3806,13 @@
   "castTime": "瞬发",
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_reputation_guardiansofcenarius.jpg"
+ },
+ "456499": {
+  "name": "心宁意灵",
+  "desc": "天神御身现在在其持续期间免疫所有群体控制效果。",
+  "castTime": "瞬发",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_serenity.jpg"
  },
  "457022": {
   "name": "虚渺斗篷",
@@ -3828,6 +3880,13 @@
   "castTime": "瞬发",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_impalingbolt.jpg"
+ },
+ "460280": {
+  "name": "升龙扫",
+  "desc": "升龙霸将敌人击飞到空中，并使其缓慢下落着地。",
+  "castTime": "瞬发",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_head_dragon_red.jpg"
  },
  "460438": {
   "name": "治疗之涌",
@@ -4165,6 +4224,14 @@
   "castTime": "瞬发",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg"
+ },
+ "1238904": {
+  "name": "青龙之心",
+  "desc": "风领主之击和升龙霸会召唤玉珑，让怒雷破、风领主之击、旭日东升踢和升龙霸的冷却回复速度加快%，持续$?c2[8秒]?c3[][]。\r\n\r\n玉珑激活时怒雷破的引导时间缩短%。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summonserpentstatue.jpg"
  },
  "1239669": {
   "name": "日月之蚀",
@@ -4729,6 +4796,13 @@
   "castTime": "瞬发",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_mage_touchofthearchmage.jpg"
+ },
+ "1297033": {
+  "name": "连绵武律",
+  "desc": "怒雷破每次击中使你的下一次旭日东升踢伤害提高10%，或使你的下一次神鹤引项踢伤害提高20%，最多可叠加1297033u层。",
+  "castTime": "瞬发",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_boughstrike.jpg"
  },
  "1297686": {
   "name": "黑暗契约",
