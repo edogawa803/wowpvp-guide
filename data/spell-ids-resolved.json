@@ -18386,5 +18386,2357 @@
     "desc": "施法者面前一个锥形范围内的所有目标都在$d内受到$s1点火焰伤害并陷入困惑状态。"
    }
   ]
+ },
+ "传送门大师": {
+  "id": 248855,
+  "candidates": [
+   {
+    "id": 248855,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "使你的恶魔传送门的射程延长$s1码，施法时间缩短$s2%并使玩家使用你的恶魔传送门的间隔时间缩短$s3秒。"
+   }
+  ]
+ },
+ "信仰飞跃": {
+  "id": 97640,
+  "candidates": [
+   {
+    "id": 97640,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "你抓住友方小队或团队目标的灵魂，使其立即移动到你面前。",
+    "cost": true
+   },
+   {
+    "id": 73325,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "拉拽一名小队或团队成员的灵魂，使其立即移动到你面前。",
+    "cost": true
+   },
+   {
+    "id": 173133,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "将一名友方目标拉向施法者，使其急速提高$s2%，移动速度提高$s3%，持续$d。"
+   },
+   {
+    "id": 92833,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc73325"
+   },
+   {
+    "id": 95751,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "内爆": {
+  "id": 65024,
+  "candidates": [
+   {
+    "id": 65024,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "爆击提高$s1点。"
+   }
+  ]
+ },
+ "军团打击": {
+  "id": 30213,
+  "candidates": [
+   {
+    "id": 30213,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "发动强力攻击，对面前所有敌人造成$<damage>点伤害，并使目标受到的任意治疗效果降低$s2%，持续$d。\r\n\r\n|c",
+    "cost": true
+   },
+   {
+    "id": 175779,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对一名敌人造成火焰伤害并使其燃烧，每$t2秒造成一次额外的火焰伤害，持续$d。"
+   },
+   {
+    "id": 464883,
+    "score": 2,
+    "n_eff": 0,
+    "desc": "发动强力攻击，对面前所有敌人造成$<damage>点伤害，并使目标受到的任意治疗效果降低$s2%，持续$d。\r\n\r\n|c",
+    "cost": true
+   },
+   {
+    "id": 1214781,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc473898"
+   },
+   {
+    "id": 473898,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "歼灭者萨祖克斯用战斧猛烈挥击，造成$s1点物理伤害，并使目标受到的治疗效果降低$s2%，持续$d。"
+   }
+  ]
+ },
+ "净化疾病": {
+  "id": 213634,
+  "candidates": [
+   {
+    "id": 213634,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "移除一个友方目标身上所有的疾病效果。",
+    "cost": true
+   },
+   {
+    "id": 440006,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc213634"
+   }
+  ]
+ },
+ "反冲": {
+  "id": 248812,
+  "candidates": [
+   {
+    "id": 248812,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "使范围内的所有敌人昏迷最多$D，玩家距离施法者越远，昏迷时间就越短。"
+   },
+   {
+    "id": 247816,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "附近虚空传送门关闭的反冲使施法者昏迷，并使其受到的伤害提高$s2%，持续$d。"
+   },
+   {
+    "id": 225778,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc225140"
+   },
+   {
+    "id": 87751,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "对附近的敌人造成火焰伤害，并将其击退。"
+   },
+   {
+    "id": 69770,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在受到狂放法力效果影响时，每次施法都会造成奥术伤害。"
+   }
+  ]
+ },
+ "反冲沉默": {
+  "id": null,
+  "candidates": []
+ },
+ "召唤地狱火": {
+  "id": 1122,
+  "candidates": [
+   {
+    "id": 1122,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "从扭曲虚空召唤出地狱火，对坠落区域内的所有敌人造成$22703s1点火焰伤害，并使其昏迷$22703d。\r\n\r\n地狱火会",
+    "cost": true
+   },
+   {
+    "id": 182831,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "合成5块枯竭的恶魔之核，制造一名在短时间内保护你的地狱火仆从。"
+   },
+   {
+    "id": 174548,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "从扭曲虚空召唤出地狱火，对坠落区域内的所有敌人造成$22703s1点火焰伤害，并使其昏迷$22703d。地狱火受施法者支"
+   },
+   {
+    "id": 219563,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 181179,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "召唤恐惧猎犬": {
+  "id": 196281,
+  "candidates": [
+   {
+    "id": 196281,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc104316"
+   },
+   {
+    "id": 196274,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc105174"
+   },
+   {
+    "id": 196273,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc105174"
+   },
+   {
+    "id": 193332,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc104316"
+   },
+   {
+    "id": 193331,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc104316"
+   }
+  ]
+ },
+ "召唤黑眼": {
+  "id": 205180,
+  "candidates": [
+   {
+    "id": 205180,
+    "score": 5,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "从扭曲虚空召唤一只黑眼，激活期间使你的痛楚，$?a445465[枯萎]﻿[腐蚀术]和痛苦无常的伤害提高$1280663s",
+    "cost": true
+   },
+   {
+    "id": 387278,
+    "score": 4,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "从扭曲虚空召唤一个黑眼，使你在所有敌人身上的持续伤害效果延长$s2秒。\r\n\r\n黑眼会为你效命，持续$d，冲击目标，造成$",
+    "cost": true
+   },
+   {
+    "id": 334183,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "使召唤黑眼的冷却时间缩短${-$s1/1000}秒。"
+   },
+   {
+    "id": 1251564,
+    "score": 0,
+    "n_eff": 0
+   }
+  ]
+ },
+ "吸血鬼之触": {
+  "id": 65490,
+  "candidates": [
+   {
+    "id": 65490,
+    "score": 5,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "在$d内对你的目标造成$o2点暗影伤害",
+    "cost": true
+   },
+   {
+    "id": 284402,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "黑暗触摸目标，在$d内造成$o1点暗影伤害，并为你恢复生命值，恢复量相当于伤害量的${$e1*100}%。\r\n\r\n如果吸"
+   },
+   {
+    "id": 250037,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "黑暗触摸目标，在$34914d内造成$34914o2点暗影伤害，并为牧师恢复生命值，恢复量相当于伤害量的${$e2*10"
+   },
+   {
+    "id": 195999,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc194016"
+   },
+   {
+    "id": 34914,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "黑暗之力触摸目标，在$34914d内造成$34914o2点暗影伤害，并为你恢复生命值，恢复量相当于伤害量的${$e2*1"
+   }
+  ]
+ },
+ "地狱火": {
+  "id": 181180,
+  "candidates": [
+   {
+    "id": 181180,
+    "score": 4,
+    "misc": true,
+    "n_eff": 6,
+    "desc": "对目标位置附近$A1码范围内的敌人造成$181180s1点火焰伤害，并生成一个恐惧地狱火。"
+   },
+   {
+    "id": 150716,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "从扭曲虚空中召唤三个地狱火爪牙。"
+   },
+   {
+    "id": 74813,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "地狱的烈焰环绕施法者，周期性地对附近的敌人造成火焰伤害，持续$d。在这段时间里，施法者不能移动或使用任何技能。"
+   },
+   {
+    "id": 39346,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "地狱火包围施法者，周期性对附近的敌人造成火焰伤害，持续$d。烈焰中的施法者不能移动也不能使用技能。"
+   },
+   {
+    "id": 19695,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "地狱的烈焰环绕施法者，周期性地对附近的敌人造成火焰伤害，持续$d。在这段时间里，施法者不能移动或使用任何技能。"
+   }
+  ]
+ },
+ "堕入疯狂": {
+  "id": 199260,
+  "candidates": [
+   {
+    "id": 199260,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc199259"
+   },
+   {
+    "id": 199259,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "虚空形态未激活时，受到攻击会使虚空形态的冷却时间缩短${$199260m1/-1000}秒。"
+   }
+  ]
+ },
+ "夜幕": {
+  "id": 213786,
+  "candidates": [
+   {
+    "id": 213786,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "$@spelldesc213782"
+   }
+  ]
+ },
+ "大恶魔": {
+  "id": null,
+  "candidates": []
+ },
+ "天堂之羽": {
+  "id": 158624,
+  "candidates": [
+   {
+    "id": 158624,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc121536"
+   },
+   {
+    "id": 121557,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc121536"
+   },
+   {
+    "id": 121536,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "将一根羽毛放在目标位置，使第一个触碰羽毛的盟友的移动速度提高$121557s1%，持续$121557d。$?a44067"
+   }
+  ]
+ },
+ "夺魂": {
+  "id": 288388,
+  "candidates": [
+   {
+    "id": 288388,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "每$t1秒造成相当于最大生命值$s1%的伤害。此效果可叠加。"
+   },
+   {
+    "id": 287848,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "接触到复生之魂会造成$s1点暗影伤害。"
+   },
+   {
+    "id": 220893,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc209835"
+   },
+   {
+    "id": 288012,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 288011,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "小鬼本能": {
+  "id": 409835,
+  "candidates": [
+   {
+    "id": 409835,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "受到直接物理伤害会使恶魔法阵的冷却时间缩短${$s1/-1000}秒。\r\n\r\n该效果每$proccooldown秒只能触"
+   }
+  ]
+ },
+ "巨斧投掷": {
+  "id": 285679,
+  "candidates": [
+   {
+    "id": 285679,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "向敌人投出一柄斧头，造成$sw1点物理伤害。"
+   },
+   {
+    "id": 220857,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "向敌人投出一柄斧头，造成$sw1点物理伤害。"
+   },
+   {
+    "id": 193824,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对目标造成物理伤害，使其昏迷$d。"
+   },
+   {
+    "id": 119914,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc89766"
+   },
+   {
+    "id": 275709,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "心灵尖啸": {
+  "id": 27610,
+  "candidates": [
+   {
+    "id": 27610,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "施法者发出心灵尖啸，使附近半径$a1码范围内的$i个敌人逃跑，持续$d。逃跑中的目标受到伤害则可能中断此效果。",
+    "cost": true
+   },
+   {
+    "id": 8122,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "发出心灵尖啸，令$A1码范围内的所有敌人逃跑，使其迷惑$d。对目标造成的任何伤害都可能解除该效果。",
+    "cost": true
+   },
+   {
+    "id": 222414,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "发出一声心灵尖啸，迫使周围最多$i个敌人逃跑，持续$d。"
+   },
+   {
+    "id": 216515,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "发出一声心灵尖啸，迫使周围最多$i个敌人逃跑，持续$d。"
+   },
+   {
+    "id": 205605,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "发出一声心灵尖啸，迫使周围最多$i个敌人逃跑，持续$d。"
+   }
+  ]
+ },
+ "快速治疗": {
+  "id": 225637,
+  "candidates": [
+   {
+    "id": 225637,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "使用神圣魔法治疗一名盟友。",
+    "cost": true
+   },
+   {
+    "id": 71782,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "为一个友方目标恢复$s1点生命值。",
+    "cost": true
+   },
+   {
+    "id": 271836,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "使用神圣魔法治疗一名盟友。"
+   },
+   {
+    "id": 239689,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "使用神圣魔法治疗一名盟友。"
+   },
+   {
+    "id": 204752,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "使用神圣魔法治疗一名盟友。"
+   }
+  ]
+ },
+ "怀抱暗影": {
+  "id": 451571,
+  "candidates": [
+   {
+    "id": 451571,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc451569"
+   },
+   {
+    "id": 451569,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "吸收你受到的所有魔法伤害的$s3%。吸收暗影伤害会为你恢复生命值，治疗量相当于吸收量的$s2%。"
+   }
+  ]
+ },
+ "怨毒": {
+  "id": 226447,
+  "candidates": [
+   {
+    "id": 226447,
+    "score": 6,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true
+   }
+  ]
+ },
+ "恐惧嚎叫": {
+  "id": 253952,
+  "candidates": [
+   {
+    "id": 253952,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "发出可怕的咆哮，造成$s2点暗影伤害，并使附近所有敌人在恐惧中逃跑。"
+   },
+   {
+    "id": 228239,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "发出可怕的嚎叫声，对所有敌人造成暗影伤害，并使其在恐惧中逃跑，持续$d。"
+   },
+   {
+    "id": 178072,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "你的嚎叫使$A1码范围内的$i个敌人因恐惧而逃跑，并使其迷惑$d。对目标造成伤害可能解除效果。"
+   },
+   {
+    "id": 144564,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "近战范围内的敌人因恐惧而逃跑，并且每$T2秒遭受一次相当于武器伤害的暗影伤害，持续$d。"
+   },
+   {
+    "id": 130923,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "发出恶魔般的嚎叫，使$A2码范围内的敌人因恐惧而逃跑，持续$d。"
+   }
+  ]
+ },
+ "恶魔之核": {
+  "id": 270176,
+  "candidates": [
+   {
+    "id": 270176,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc267102"
+   },
+   {
+    "id": 270171,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc267102"
+   },
+   {
+    "id": 267102,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "当你的野生小鬼消失或爆炸时，你有$s1%的几率吸收掉它们的生命精华，使你获得一层恶魔之核。\r\n\r\n当你召唤的恐惧猎犬消失"
+   },
+   {
+    "id": 264173,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc267102"
+   },
+   {
+    "id": 182692,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "恶魔之箭": {
+  "id": 264178,
+  "candidates": [
+   {
+    "id": 264178,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "向敌人发射死亡恶魔的燃烧之魂，造成$s1点暗影烈焰伤害。$?c2[\r\n\r\n|cFFFFFFFF产生2块灵魂碎片。|r][",
+    "cost": true
+   },
+   {
+    "id": 280381,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc264178"
+   },
+   {
+    "id": 280127,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc264178"
+   },
+   {
+    "id": 196300,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc157695"
+   },
+   {
+    "id": 464915,
+    "score": 2,
+    "n_eff": 0,
+    "desc": "向敌人发射死亡恶魔的燃烧之魂，造成$s1点暗影烈焰伤害。$?c2[\r\n\r\n|cFFFFFFFF产生2个灵魂碎片。|r][",
+    "cost": true
+   }
+  ]
+ },
+ "恶魔果实": {
+  "id": 1266805,
+  "candidates": [
+   {
+    "id": 1266805,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "枯萎的周期性伤害有几率使你获得怨毒，持续$s1秒。"
+   }
+  ]
+ },
+ "恶魔治疗石": {
+  "id": 452930,
+  "candidates": [
+   {
+    "id": 452930,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "立即恢复$s1%的生命值$?s262031[，并在$262080d内额外恢复${$262080d/$262080t1*$"
+   }
+  ]
+ },
+ "恶魔法阵": {
+  "id": 268358,
+  "candidates": [
+   {
+    "id": 268358,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc48018\r\n\r\n你还学会了：\r\n\r\n$@spellicon48020 $@spellname48",
+    "cost": true
+   },
+   {
+    "id": 48018,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "召唤一道持续$d的恶魔法阵。施放恶魔法阵：传送可将你传送到恶魔法阵的位置，并移除所有减速效果。$?s58081[\r\n\r\n",
+    "cost": true
+   },
+   {
+    "id": 237249,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "cost": true
+   },
+   {
+    "id": 227732,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 227726,
+    "score": 3,
+    "misc": true,
+    "n_eff": 4
+   }
+  ]
+ },
+ "暗影之怒": {
+  "id": 81441,
+  "candidates": [
+   {
+    "id": 81441,
+    "score": 5,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "对一个随机地方目标周围$A1码范围内的所有敌人造成$s1点暗影伤害，并使其昏迷。",
+    "cost": true
+   },
+   {
+    "id": 224529,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "用黑暗能量打击敌人，造成暗影伤害，并在其位置制造一个暗影之池，每秒造成一次暗影伤害。"
+   },
+   {
+    "id": 126916,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc126911"
+   },
+   {
+    "id": 126911,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "用黑暗能量打击敌人，造成暗影伤害，并在其位置制造一个暗影之池，每秒造成一次暗影伤害。"
+   },
+   {
+    "id": 61463,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "释放暗影之怒，对身边半径$a1码内的所有敌人造成$s1点暗影伤害，并使它们被击退$d。"
+   }
+  ]
+ },
+ "暗影幻灵": {
+  "id": 148859,
+  "candidates": [
+   {
+    "id": 148859,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc341491"
+   },
+   {
+    "id": 413231,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc341491"
+   },
+   {
+    "id": 405746,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc341491"
+   },
+   {
+    "id": 341491,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "暗言术：癫召唤出暗影幻灵，向所有受到你的吸血鬼之触影响的目标飘去，造成$413231s1点暗影伤害。"
+   },
+   {
+    "id": 341263,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc341491"
+   }
+  ]
+ },
+ "暗影灼烧": {
+  "id": 17877,
+  "candidates": [
+   {
+    "id": 17877,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "冲击目标，造成$s1点暗影烈焰伤害，仅可对生命值低于$s4%的敌人使用。\r\n\r\n|cFFFFFFFF如果目标在$1311",
+    "cost": true
+   },
+   {
+    "id": 245731,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc17877"
+   },
+   {
+    "id": 186889,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc186885"
+   },
+   {
+    "id": 131792,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "灼烧敌方目标的灵魂，对其造成普通伤害外加每$131792t1秒$131792s1点暗影伤害，持续$131792d。"
+   },
+   {
+    "id": 153233,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "暗影箭": {
+  "id": 14106,
+  "candidates": [
+   {
+    "id": 14106,
+    "score": 8,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "向目标射出一支暗影箭，对其造成$s1点暗影伤害。",
+    "cost": true
+   },
+   {
+    "id": 13480,
+    "score": 8,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "向目标射出一支暗影箭，对其造成$s1点暗影伤害。",
+    "cost": true
+   },
+   {
+    "id": 17483,
+    "score": 7,
+    "misc": true,
+    "n_eff": 2,
+    "class_scaling": true,
+    "desc": "$@spelldesc248199"
+   },
+   {
+    "id": 16784,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "向目标射出一支暗影箭，对其造成$s1点暗影伤害。"
+   },
+   {
+    "id": 16783,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "向目标射出一支暗影箭，对其造成$s1点暗影伤害。"
+   }
+  ]
+ },
+ "暗言术：灭": {
+  "id": 51818,
+  "candidates": [
+   {
+    "id": 51818,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对一名敌人造成$s1点暗影伤害，但对施法者造成等量伤害。",
+    "cost": true
+   },
+   {
+    "id": 47697,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对一名敌人造成$s1点暗影伤害，但对施法者造成等量伤害。",
+    "cost": true
+   },
+   {
+    "id": 41375,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对一名敌人造成$s1点暗影伤害，但对施法者造成等量伤害。",
+    "cost": true
+   },
+   {
+    "id": 32379,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "黑暗的咒语，对目标造成$s2点暗影伤害。如果目标没有被暗言术：灭消灭，则你会受到相当于最大生命值$s6%的反噬伤害。$?",
+    "cost": true
+   },
+   {
+    "id": 56920,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对一名敌人造成暗影伤害，但对施法者造成等量伤害。"
+   }
+  ]
+ },
+ "暗言术：痛": {
+  "id": 222322,
+  "candidates": [
+   {
+    "id": 222322,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "念诵黑暗的咒语，每$t1秒对敌人造成一次暗影伤害，持续$d。"
+   }
+  ]
+ },
+ "暗言术：癫": {
+  "id": 335467,
+  "candidates": [
+   {
+    "id": 335467,
+    "score": 4,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "用疯狂之语折磨目标的心智，立即对其造成$s1点暗影伤害，并且在$d内额外造成$o3点暗影伤害。为你恢复相当于${$e1*",
+    "cost": true
+   },
+   {
+    "id": 164452,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "每$t2秒造成$s1点暗影伤害和额外的$s2点暗影伤害，持续$d。在造成周期性伤害时还会为施法者进行治疗。"
+   },
+   {
+    "id": 471800,
+    "score": 0,
+    "n_eff": 0
+   }
+  ]
+ },
+ "暴乱": {
+  "id": 268072,
+  "candidates": [
+   {
+    "id": 268072,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "使施法者的近战攻击速度提高$s1%，持续$d。"
+   },
+   {
+    "id": 241987,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc241986"
+   },
+   {
+    "id": 241986,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "疯狂挥击，每$t1秒对施法者前方的所有敌人造成一次物理伤害，持续$D。"
+   },
+   {
+    "id": 238637,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "在$d内发动疯狂的攻击。"
+   },
+   {
+    "id": 238622,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "在$d内发动疯狂的攻击。"
+   }
+  ]
+ },
+ "枯萎": {
+  "id": 236138,
+  "candidates": [
+   {
+    "id": 236138,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc236131"
+   },
+   {
+    "id": 236135,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "$@spelldesc236131"
+   },
+   {
+    "id": 22662,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "敌方目标枯萎，立刻受到$s1点自然伤害，并且每$t2秒受到$s2点自然伤害，持续$d。目标的$pri也会降低$s3%。"
+   },
+   {
+    "id": 176811,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 170488,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   }
+  ]
+ },
+ "梦魇": {
+  "id": 214712,
+  "candidates": [
+   {
+    "id": 214712,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "造成$s1点暗影伤害。"
+   },
+   {
+    "id": 209905,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "受到梦魇的影响。"
+   },
+   {
+    "id": 191642,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "对目标造成$s1点暗影伤害。"
+   },
+   {
+    "id": 191641,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "受害者被注入梦魇能量。当这些能量的效果结束后，会向随机方向释放，对其路径上的所有玩家造成暗影伤害。"
+   },
+   {
+    "id": 122777,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "对$122777A1码内的敌人造成$122777s1点暗影伤害，并使其因恐惧而逃跑，持续$122777d。"
+   }
+  ]
+ },
+ "死亡之影": {
+  "id": 40251,
+  "candidates": [
+   {
+    "id": 40251,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "死亡阴影正在逼近。在$d后杀死目标。被击败的玩家将变为复仇之灵形态。被击败玩家的位置上将额外滋生多个阴影构造体。"
+   },
+   {
+    "id": 186635,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 182141,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 182137,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 182135,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "死亡缠绕": {
+  "id": 6789,
+  "candidates": [
+   {
+    "id": 6789,
+    "score": 5,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "使敌方目标因恐惧而逃跑，瘫痪$6789d，并为你恢复$108396m1%的最大生命值。",
+    "cost": true
+   },
+   {
+    "id": 295459,
+    "score": 4,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "使敌方目标因恐惧而逃跑，瘫痪$d，并为你恢复$295458m1%的最大生命值。",
+    "cost": true
+   },
+   {
+    "id": 108396,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc6789"
+   },
+   {
+    "id": 361064,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "使一名敌方目标因恐惧而逃跑，持续$6789d。"
+   },
+   {
+    "id": 295458,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc295459"
+   }
+  ]
+ },
+ "法术封锁": {
+  "id": 132409,
+  "candidates": [
+   {
+    "id": 132409,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "反制敌人的施法，使其在$19647d内无法施放任何同系法术。",
+    "cost": true
+   },
+   {
+    "id": 205109,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "反制一个敌人的法术，阻止其施法，持续$d。"
+   },
+   {
+    "id": 204884,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "反制一名敌人的法术，使其沉默，在$d内无法施法。"
+   },
+   {
+    "id": 173555,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "打断目标施法并使其沉默，持续$d。"
+   },
+   {
+    "id": 30849,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "反制敌人的法术，使其沉默并在$d内不能再次施放该法术。产生大量的威胁值。"
+   }
+  ]
+ },
+ "消散": {
+  "id": 201250,
+  "candidates": [
+   {
+    "id": 201250,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "污血之怒死亡时会破碎，变成四个污血爆裂者。"
+   },
+   {
+    "id": 47585,
+    "score": 4,
+    "misc": true,
+    "n_eff": 7,
+    "desc": "化为纯粹的暗影能量，受到的所有伤害降低$s1%，持续$d，在此期间恢复$<heal>%的最大生命值，但无法攻击或施放法术"
+   },
+   {
+    "id": 233167,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 232896,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 227379,
+    "score": 3,
+    "misc": true,
+    "n_eff": 4
+   }
+  ]
+ },
+ "混乱狱火": {
+  "id": 278748,
+  "candidates": [
+   {
+    "id": 278748,
+    "score": 7,
+    "misc": true,
+    "n_eff": 2,
+    "class_scaling": true,
+    "desc": "混乱之箭额外造成$s2点伤害，并有$279672h%的几率使你的下一次烧尽变为瞬发。"
+   }
+  ]
+ },
+ "渐隐术": {
+  "id": 20672,
+  "candidates": [
+   {
+    "id": 20672,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "施法者进入隐形状态，移动速度提高$s3%，持续$d。"
+   },
+   {
+    "id": 243587,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 243328,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 206809,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 206808,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "灵魂吸取": {
+  "id": 93863,
+  "candidates": [
+   {
+    "id": 93863,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "使一个敌人无法移动并在$d内吸取其$o1点生命，并为施法者恢复生命值，相当于所吸取生命值的两倍。"
+   },
+   {
+    "id": 41303,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "每$t1秒造成$s1点伤害。\r\n每$t2秒吸取$s2点法力值。"
+   },
+   {
+    "id": 7295,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "使一个敌人定身$d，吸取其$s1点生命值，并将其转移给施法者。"
+   },
+   {
+    "id": 281131,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 281129,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "灵魂燃烧": {
+  "id": 254959,
+  "candidates": [
+   {
+    "id": 254959,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "能量光束攻击目标，每$t1秒造成$s1点自然伤害，并使移动速度降低$s2%，持续$d。"
+   },
+   {
+    "id": 253601,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "$@spelldesc253600"
+   },
+   {
+    "id": 99567,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在$d内对一个敌人造成$o1点火焰伤害，使其不能施法，且造成的物理伤害降低$s3%。"
+   },
+   {
+    "id": 33913,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在$d内对一名敌人造成$o1点火焰伤害，使其无法施法并且造成的物理伤害降低$s3%。"
+   },
+   {
+    "id": 19393,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在$d内对一个敌人造成$o1点火焰伤害，使其不能施法，且物理伤害能力降低$s3%。"
+   }
+  ]
+ },
+ "灵魂碎片": {
+  "id": 281592,
+  "candidates": [
+   {
+    "id": 281592,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "获得一个灵魂碎片。"
+   },
+   {
+    "id": 247054,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc242290"
+   },
+   {
+    "id": 246985,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$?c1[当你的痛楚造成持续伤害时获得灵魂碎片。\r\n\r\n]?c2[你的暗影箭会产生灵魂碎片。\r\n\r\n]?c3[你的许多法"
+   },
+   {
+    "id": 224372,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "造成暗影伤害。"
+   },
+   {
+    "id": 245402,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "烧灼驱魔": {
+  "id": 212623,
+  "candidates": [
+   {
+    "id": 212623,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "命令你召唤的小鬼移除目标身上所有的有害魔法效果，但会对其造成相当于其最大生命值$s1%的火焰伤害。\r\n\r\n只有在你激活小"
+   },
+   {
+    "id": 212620,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "点燃盟友身上所有有害的魔法效果，但会对目标造成相当于其生命值$s2%的火焰伤害。"
+   },
+   {
+    "id": 173512,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "用烈火净化目标身上的有害魔法，从目标附近$a码范围内的所有盟友身上移除有害法术。"
+   },
+   {
+    "id": 43930,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "灼烧一个友方目标，移除所有有害魔法效果，但会对其造成$s2点火焰伤害。"
+   },
+   {
+    "id": 137178,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "狂乱值": {
+  "id": 472766,
+  "candidates": [
+   {
+    "id": 472766,
+    "score": 0,
+    "n_eff": 0
+   },
+   {
+    "id": 472713,
+    "score": 0,
+    "n_eff": 0
+   },
+   {
+    "id": 472518,
+    "score": 0,
+    "n_eff": 0
+   },
+   {
+    "id": 472507,
+    "score": 0,
+    "n_eff": 0
+   },
+   {
+    "id": 472443,
+    "score": 0,
+    "n_eff": 0
+   }
+  ]
+ },
+ "狱火箭": {
+  "id": 434506,
+  "candidates": [
+   {
+    "id": 434506,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "射出一支包裹在深渊狱火中的飞箭，对敌方目标造成$s1点火焰伤害，并产生${$s2/10}个灵魂碎片。"
+   },
+   {
+    "id": 433891,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc428518"
+   }
+  ]
+ },
+ "碎片动荡": {
+  "id": 216457,
+  "candidates": [
+   {
+    "id": 216457,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc185882"
+   },
+   {
+    "id": 1260269,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1260264"
+   },
+   {
+    "id": 1260264,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$?s388667[吸取灵魂][暗影箭]造成的伤害有$?s198590[$s1][$s2]%的几率使你的下一个痛苦无常或"
+   }
+  ]
+ },
+ "祸不单行": {
+  "id": 143955,
+  "candidates": [
+   {
+    "id": 143955,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "鲁克·石趾召唤出亲密伙伴的恶念，以形成困苦的化身、悔恨的化身和阴郁的化身。\r\n\r\n这些灵魂会持续攻击玩家，直到它们全部被"
+   },
+   {
+    "id": 143949,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc143955"
+   },
+   {
+    "id": 143948,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc143955"
+   },
+   {
+    "id": 143946,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc143955"
+   },
+   {
+    "id": 426352,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "施放一个诅咒会同时对目标施加腐蚀术和痛楚，但诅咒现在会消耗${$s1/10}个灵魂碎片。"
+   }
+  ]
+ },
+ "精神鞭笞": {
+  "id": 208697,
+  "candidates": [
+   {
+    "id": 208697,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "用暗影能量攻击目标的意志，每$t1秒造成$s1点暗影伤害，持续$d。"
+   },
+   {
+    "id": 208697,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "用暗影能量攻击目标的意志，每$t1秒造成$s1点暗影伤害，持续$d。"
+   },
+   {
+    "id": 196508,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "对一名敌人造成暗影伤害，持续$d。在持续时间内，受影响者的移动速度降低$s2%。"
+   },
+   {
+    "id": 196508,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "对一名敌人造成暗影伤害，持续$d。在持续时间内，受影响者的移动速度降低$s2%。"
+   },
+   {
+    "id": 65488,
+    "score": 4,
+    "misc": true,
+    "n_eff": 6,
+    "desc": "对目标造成暗影伤害，并使其移动速度降低，持续$d。"
+   }
+  ]
+ },
+ "绝望祷言": {
+  "id": 19236,
+  "candidates": [
+   {
+    "id": 19236,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "使最大生命值提高$?s373450[${$s1+$373450s1}][$s1]%，持续$?a458718[${($45"
+   },
+   {
+    "id": 290109,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "使最大生命值提高$s1%，持续$d。同时立即为你恢复等量的生命值。"
+   }
+  ]
+ },
+ "腐化枯萎": {
+  "id": 212371,
+  "candidates": [
+   {
+    "id": 212371,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "暗影箭的伤害使你在目标身上的腐蚀术和痛楚的持续时间延长${$s2/1000}.1秒。\r\n\r\n吸取生命和吸取灵魂的伤害使你"
+   }
+  ]
+ },
+ "腐蚀之种": {
+  "id": 39367,
+  "candidates": [
+   {
+    "id": 39367,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在目标体内埋下恶魔之种，在$d内造成$o1点暗影伤害。当目标受到总计$s2点伤害之后，恶魔之种将对该目标周围半径$328",
+    "cost": true
+   },
+   {
+    "id": 36123,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "在目标体内埋下恶魔之种，在$d内造成$o1点暗影伤害。当目标受到总计$s2点伤害之后，恶魔之种将对该目标周围半径$328",
+    "cost": true
+   },
+   {
+    "id": 27243,
+    "score": 5,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "将恶魔之种嵌入敌人身体，$d后爆炸，对$27285A1码范围内所有施法者的敌人造成$27285s1点暗影伤害，并对其施放",
+    "cost": true
+   },
+   {
+    "id": 211503,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "在目标体内埋下恶魔之种，在$d内造成$o1点暗影伤害。当目标受到总计$s2点伤害之后，恶魔之种将对该目标周围半径$328"
+   },
+   {
+    "id": 196208,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "在目标体内埋下恶魔之种，在$d内造成$o1点暗影伤害。当目标受到总计$s2点伤害之后，恶魔之种将对该目标周围半径$214"
+   }
+  ]
+ },
+ "腐蚀术": {
+  "id": 18656,
+  "candidates": [
+   {
+    "id": 18656,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "腐蚀目标，在$d内造成累计$o1点伤害。"
+   },
+   {
+    "id": 18088,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "$@spelldesc248269"
+   },
+   {
+    "id": 17510,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "腐蚀目标，在$d内造成累计$o1点伤害。"
+   },
+   {
+    "id": 13530,
+    "score": 7,
+    "misc": true,
+    "n_eff": 1,
+    "class_scaling": true,
+    "desc": "腐蚀目标，在$d内造成累计$o1点伤害。"
+   }
+  ]
+ },
+ "虚空冲击": {
+  "id": 245766,
+  "candidates": [
+   {
+    "id": 245766,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "用黑暗魔法冲击目标，造成$s1点暗影伤害。"
+   },
+   {
+    "id": 245289,
+    "score": 4,
+    "misc": true,
+    "n_eff": 6,
+    "desc": "向目标发射一支虚空能量箭，造成$s1点暗影伤害，并且每$t2秒额外造成$s2点暗影伤害，持续$d。"
+   },
+   {
+    "id": 207813,
+    "score": 4,
+    "misc": true,
+    "n_eff": 6,
+    "desc": "对目标玩家及$A1码内的所有玩家造成$s1点物理伤害，并召唤一个不祥之物。"
+   },
+   {
+    "id": 157769,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "高里亚战争法师用奥术能量轰击一名玩家，对目标及其附近$A1码范围内的敌人造成$s1点奥术伤害。"
+   },
+   {
+    "id": 153501,
+    "score": 4,
+    "misc": true,
+    "n_eff": 4,
+    "desc": "$@spelldesc152792"
+   }
+  ]
+ },
+ "虚空尖啸": {
+  "id": 393919,
+  "candidates": [
+   {
+    "id": 393919,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc375767"
+   },
+   {
+    "id": 375767,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "暗言术：癫使你的暗言术：痛和吸血鬼之触对所有目标造成伤害的速度提高$s1%，持续$393919d。"
+   },
+   {
+    "id": 1232359,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1228501"
+   },
+   {
+    "id": 1232348,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1232359"
+   },
+   {
+    "id": 1232343,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1232359"
+   }
+  ]
+ },
+ "虚空形态": {
+  "id": 284508,
+  "candidates": [
+   {
+    "id": 284508,
+    "score": 4,
+    "misc": true,
+    "n_eff": 15,
+    "desc": "$@spelldesc228264"
+   },
+   {
+    "id": 250844,
+    "score": 4,
+    "misc": true,
+    "n_eff": 14,
+    "desc": "$@spelldesc228264"
+   },
+   {
+    "id": 194249,
+    "score": 4,
+    "misc": true,
+    "n_eff": 10,
+    "desc": "$@spelldesc228264"
+   },
+   {
+    "id": 253253,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   },
+   {
+    "id": 185916,
+    "score": 3,
+    "misc": true,
+    "n_eff": 3
+   }
+  ]
+ },
+ "虚空抽取": {
+  "id": 250767,
+  "candidates": [
+   {
+    "id": 250767,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 451964,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc451311"
+   },
+   {
+    "id": 451963,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc451311"
+   },
+   {
+    "id": 451311,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "如果$s3码内有盟友的生命值高于你，每$t1秒吸取其相当于你生命值的$s1%的生命值。"
+   }
+  ]
+ },
+ "虚空洪流": {
+  "id": 263165,
+  "candidates": [
+   {
+    "id": 263165,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对目标引导一股虚空能量流，在$d内造成$o点暗影伤害，并撕开一道$@spellname447444。\r\n\r\n$@spel"
+   },
+   {
+    "id": 214860,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "获得虚空洪流技能，造成大量暗影伤害，并延缓你堕入疯狂的速度。"
+   },
+   {
+    "id": 205065,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "将你的匕首举向天空，把虚空能量的洪流引导进目标体内，在$d内造成$o点暗影伤害。引导此法术期间不再消耗狂乱值。\r\n\r\n需"
+   },
+   {
+    "id": 166799,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 166797,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "虚空齐射": {
+  "id": 276894,
+  "candidates": [
+   {
+    "id": 276894,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "对所有玩家造成$s1点暗影伤害。"
+   },
+   {
+    "id": 273945,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc276894"
+   },
+   {
+    "id": 273944,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc276894\r\n"
+   },
+   {
+    "id": 283903,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 1269563,
+    "score": 0,
+    "n_eff": 0
+   }
+  ]
+ },
+ "血魔贪欲": {
+  "id": 1270701,
+  "candidates": [
+   {
+    "id": 1270701,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "吸取生命的引导速度加快${$s1*-2}%，恢复生命的速度加快${$s1*-2}%。"
+   }
+  ]
+ },
+ "触须猛击": {
+  "id": 267385,
+  "candidates": [
+   {
+    "id": 267385,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "一只暗影触手从深渊中伸出，重击地面并对击中的目标造成$s1点暗影伤害。"
+   },
+   {
+    "id": 228731,
+    "score": 4,
+    "misc": true,
+    "n_eff": 5,
+    "desc": "如果没有目标被触须打击击中，打击会制造横扫平台的冲击波，对所有玩家造成$228731s1点自然伤害。"
+   },
+   {
+    "id": 102848,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "猛击造成$s1%的武器伤害，将目标击退并使其承受的伤害提高$s3%，持续$d。"
+   },
+   {
+    "id": 271487,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   },
+   {
+    "id": 267382,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "邪毒收割": {
+  "id": 449826,
+  "candidates": [
+   {
+    "id": 449826,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc449631"
+   },
+   {
+    "id": 449631,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "你的恶魔之魂造成的伤害提高$s1%。\r\n\r\n消耗$?s137043[夜幕][恶魔之核]会滋养你体内的恶魔实体，使其现身并"
+   }
+  ]
+ },
+ "邪能裂痕": {
+  "id": 223637,
+  "candidates": [
+   {
+    "id": 223637,
+    "score": 4,
+    "misc": true,
+    "n_eff": 13,
+    "desc": "施法者将他的斧头砸向地面，释放一股邪焰对冲击点$a1码内的敌人造成火焰伤害，同时还将投出多个邪能法球。"
+   },
+   {
+    "id": 218885,
+    "score": 4,
+    "misc": true,
+    "n_eff": 3,
+    "desc": "猛击施法者前方的地面，对命中的敌人造成$s1点火焰伤害，并将其击退。这会产生一个持续$d的邪能裂缝，对站在里面的敌人每$"
+   },
+   {
+    "id": 200587,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "$@spelldesc200586"
+   },
+   {
+    "id": 197589,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   },
+   {
+    "id": 197573,
+    "score": 3,
+    "misc": true,
+    "n_eff": 2
+   }
+  ]
+ },
+ "野生小鬼": {
+  "id": 279910,
+  "candidates": [
+   {
+    "id": 279910,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc105174"
+   },
+   {
+    "id": 104317,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc105174"
+   },
+   {
+    "id": 215819,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 215818,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   },
+   {
+    "id": 215817,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "防护圣光": {
+  "id": 193065,
+  "candidates": [
+   {
+    "id": 193065,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "$@spelldesc193063"
+   },
+   {
+    "id": 193063,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "对自己施放$?c1[快速治疗或暗影愈合][快速治疗]会使你受到的所有伤害降低$193065s1%，持续$193065d。"
+   }
+  ]
+ },
+ "阿古斯支配": {
+  "id": 1276318,
+  "candidates": [
+   {
+    "id": 1276318,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1276163"
+   },
+   {
+    "id": 1276222,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "当阿古斯支配激活时，古尔丹之手会返还${$1276318s1/10}个灵魂碎片。\r\n\r\n由阿古斯支配召唤的恶魔持续时间额"
+   },
+   {
+    "id": 1276190,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "使阿古斯支配的持续时间延长${$s1/1000}秒，并使古尔丹之手造成的伤害提高$s2%。"
+   },
+   {
+    "id": 1276166,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1276163"
+   },
+   {
+    "id": 1276163,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "召唤你的恶魔暴君会打开一个通往阿古斯的传送门，持续$1276166d，每施放$s1次古尔丹之手就会召唤一个被征服的恶魔为"
+   }
+  ]
+ },
+ "陨灭": {
+  "id": 434636,
+  "candidates": [
+   {
+    "id": 434636,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc434635"
+   },
+   {
+    "id": 434635,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "从扭曲虚空的深处召唤一颗恶魔滋孽的流星，对目标周围$434636a1码内的所有敌人造成$434636s1点混乱伤害$?s"
+   },
+   {
+    "id": 433885,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc428522"
+   },
+   {
+    "id": 428522,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "召唤深渊领主会使你的下一个$?s137044[古尔丹之手][混乱之箭]变为陨灭。\r\n\r\n$@spellicon43463"
+   }
+  ]
+ },
+ "驱散魔法": {
+  "id": 65546,
+  "candidates": [
+   {
+    "id": 65546,
+    "score": 5,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "驱散目标身上的魔法效果，从友方身上移除$s1个有害法术，或是从敌人身上移除$s1个有益法术。",
+    "cost": true
+   },
+   {
+    "id": 63499,
+    "score": 5,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "驱散一个盟友身上的魔法，移除一个有害法术。",
+    "cost": true
+   },
+   {
+    "id": 182887,
+    "score": 4,
+    "misc": true,
+    "n_eff": 1,
+    "desc": "驱散友方目标身上的$s1个有害法术。"
+   },
+   {
+    "id": 173127,
+    "score": 4,
+    "misc": true,
+    "n_eff": 2,
+    "desc": "驱散盟友身上的魔法效果，移除$s1个有害法术，并使其免疫魔法效果，持续$d。"
+   },
+   {
+    "id": 286556,
+    "score": 3,
+    "misc": true,
+    "n_eff": 1
+   }
+  ]
+ },
+ "魔性凶残": {
+  "id": 1245664,
+  "candidates": [
+   {
+    "id": 1245664,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "$@spelldesc1245633"
+   },
+   {
+    "id": 1245633,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "混乱之箭、燃烧或烧尽的爆击有$s1%的几率使你在$1245664d内施放的下一个暗影灼烧不消耗灵魂碎片，且可以对任意目标"
+   },
+   {
+    "id": 456943,
+    "score": 1,
+    "n_eff": 0,
+    "desc": "暗影灼烧未能消灭一个生命值不高于$s2%的目标时，其冷却时间缩短$s1秒。"
+   }
+  ]
+ },
+ "黑化灵魂": {
+  "id": 209158,
+  "candidates": [
+   {
+    "id": 209158,
+    "score": 4,
+    "misc": true,
+    "n_eff": 6,
+    "desc": "萨维斯使目标的灵魂堕入黑暗，每$t1秒对其造成$s1点暗影伤害，直到被移除为止。\r\n驱散此效果将会在目标身上触发$@sp"
+   },
+   {
+    "id": 445736,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc440043"
+   },
+   {
+    "id": 445731,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc440043"
+   },
+   {
+    "id": 441638,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "$@spelldesc440043"
+   },
+   {
+    "id": 440043,
+    "score": 3,
+    "misc": true,
+    "n_eff": 0,
+    "desc": "如果目标受到了你的枯萎影响，施放$?s1259790[痛苦无常][混乱之箭和暗影灼烧]会使其叠加层数增加$s1层。\r\n\r"
+   }
+  ]
  }
 }

@@ -322,6 +322,15 @@
   "range": "5 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ambush.jpg"
  },
+ "10060": {
+  "name": "能量灌注",
+  "desc": "将能量注入目标体内，使急速提高20%，持续15。\r\n\r\n只能对玩家施放。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "2 分钟冷却",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_powerinfusion.jpg"
+ },
  "11366": {
   "name": "炎爆术",
   "desc": "发射一颗巨大的烈焰巨石，造成638.8%法术强度点火焰伤害，并在6内造成321712o2点火焰伤害。",
@@ -1268,6 +1277,13 @@
   "castTime": "3 秒施法",
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_chaosbolt.jpg"
+ },
+ "117828": {
+  "name": "爆燃",
+  "desc": "燃烧将使你的下一个烧尽或混乱之箭或灵魂之火的施法时间缩短30%。最多可拥有次使用次数。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_backdraft.jpg"
  },
  "117952": {
   "name": "碎玉闪电",
@@ -3217,6 +3233,12 @@
   "cooldown": "3 秒冷却",
   "duration": "-0 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_defensivestance.jpg"
+ },
+ "386648": {
+  "name": "梦魇",
+  "desc": "打破你的恐惧效果需要的伤害量提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_possession.jpg"
  },
  "387018": {
   "name": "幽冥收割",
@@ -5327,18 +5349,454 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "10060": {
-  "name": "能量灌注",
-  "desc": "将能量注入目标体内，使急速提高20%，持续15。\r\n\r\n只能对玩家施放。",
+ "589": {
+  "name": "暗言术：痛",
+  "desc": "黑暗的咒语，立即造成点暗影伤害，并在接下来的16内额外造成点暗影伤害。\r\n\r\n产生3点狂乱值。",
   "castTime": "瞬发",
   "range": "40 码",
-  "cooldown": "2 分钟冷却",
-  "duration": "15 秒"
+  "duration": "16 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowwordpain.jpg"
  },
- "117828": {
-  "name": "爆燃",
-  "desc": "燃烧将使你的下一个烧尽或混乱之箭或灵魂之火的施法时间缩短30%。最多可拥有次使用次数。",
+ "528": {
+  "name": "驱散魔法",
+  "desc": "驱散敌方目标身上的魔法，移除1个增益魔法效果。",
   "castTime": "瞬发",
-  "duration": "10 秒"
+  "range": "30 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_nullifydisease.jpg"
+ },
+ "172": {
+  "name": "腐蚀术",
+  "desc": "腐蚀目标，造成点暗影伤害，并且每146739t1秒造成33.1%法术强度点暗影伤害。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_abominationexplosion.jpg"
+ },
+ "686": {
+  "name": "暗影箭",
+  "desc": "向敌人发射一支暗影箭，对其造成174.1%法术强度点暗影伤害。\r\n\r\n产生1个灵魂碎片。",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowbolt.jpg"
+ },
+ "1122": {
+  "name": "召唤地狱火",
+  "desc": "从扭曲虚空召唤出地狱火，对坠落区域内的所有敌人造成60%法术强度点火焰伤害，并使其昏迷2。\r\n\r\n地狱火会在30内为你作战，每19483t1秒对附近所有敌人造成点伤害，并且每264364t1秒就会产生1块灵魂碎片裂片。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "cooldown": "2 分钟冷却",
+  "duration": "0.2 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_summoninfernal.jpg"
+ },
+ "2061": {
+  "name": "快速治疗",
+  "desc": "快捷的法术，为一名盟友恢复682%法术强度点生命值。",
+  "castTime": "1.5 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_flashheal.jpg"
+ },
+ "5484": {
+  "name": "恐惧嚎叫",
+  "desc": "施放出恐怖的嚎叫，使附近码内的名敌人在恐惧中逃走，并使其陷入迷惑，持续20。受到伤害可能取消此效果。",
+  "castTime": "瞬发",
+  "cooldown": "40 秒冷却",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_howlofterror.jpg"
+ },
+ "6789": {
+  "name": "死亡缠绕",
+  "desc": "使敌方目标因恐惧而逃跑，瘫痪3，并为你恢复20%的最大生命值。",
+  "castTime": "瞬发",
+  "range": "20 码",
+  "cooldown": "45 秒冷却",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_mortalcoil.jpg"
+ },
+ "15407": {
+  "name": "精神鞭笞",
+  "desc": "用暗影能量攻击目标的精神，在4.5内造成点暗影伤害，并使移动速度降低50%。\r\n\r\n持续期间产生18点狂乱值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "4.5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_siphonmana.jpg"
+ },
+ "17877": {
+  "name": "暗影灼烧",
+  "desc": "冲击目标，造成496.8%法术强度点暗影烈焰伤害，仅可对生命值低于%的敌人使用。\r\n\r\n如果目标在内死亡，则恢复1块灵魂碎片并重置其冷却时间。",
+  "cost": "10 灵魂碎片",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_scourgebuild.jpg"
+ },
+ "19236": {
+  "name": "绝望祷言",
+  "desc": "使最大生命值提高25%，持续0秒，同时立即为你恢复等量的生命值。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg"
+ },
+ "27243": {
+  "name": "腐蚀之种",
+  "desc": "将恶魔之种嵌入敌人身体，12后爆炸，对27285A1码范围内所有施法者的敌人造成236.5%法术强度点暗影伤害，并对其施放枯萎。超过个目标后伤害降低。\r\n\r\n如果目标被其他腐蚀之种的爆炸击中，或从你的法术中受到点伤害，则会提前引爆。",
+  "cost": "10 灵魂碎片",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_seedofdestruction.jpg"
+ },
+ "19647": {
+  "name": "法术封锁",
+  "desc": "反制敌人的施法，使其在7内无法施放任何同系法术。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "24 秒冷却",
+  "duration": "7 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindrot.jpg"
+ },
+ "30213": {
+  "name": "军团打击",
+  "desc": "发动强力攻击，对面前所有敌人造成点伤害，并使目标受到的任意治疗效果降低20%，持续12。\r\n\r\n(点击右键以启用或禁用该技能)",
+  "cost": "60 能量",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_axe_09.jpg"
+ },
+ "30283": {
+  "name": "暗影之怒",
+  "desc": "使码范围内的所有敌人昏迷，持续3。",
+  "castTime": "1.5 秒施法",
+  "range": "35 码",
+  "cooldown": "1 分钟冷却",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_shadowfurytga.jpg"
+ },
+ "32379": {
+  "name": "暗言术：灭",
+  "desc": "黑暗的咒语，对目标造成85%法术强度点暗影伤害。如果目标没有被暗言术：灭消灭，则你会受到相当于最大生命值%的反噬伤害。\r\n\r\n对生命值低于20%的目标造成的伤害提高0%。\r\n\r\n产生0点狂乱值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg"
+ },
+ "34914": {
+  "name": "吸血鬼之触",
+  "desc": "黑暗之力触摸目标，在21内造成34914o2点暗影伤害，并为你恢复生命值，恢复量相当于伤害量的%。如果吸血鬼之触被驱散，驱散者会因恐惧而逃跑，持续3。\r\n\r\n产生4点狂乱值。",
+  "castTime": "1.5 秒施法",
+  "range": "40 码",
+  "duration": "21 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_stoicism.jpg"
+ },
+ "47585": {
+  "name": "消散",
+  "desc": "化为纯粹的暗影能量，受到的所有伤害降低75%，持续6，在此期间恢复%的最大生命值，但无法攻击或施放法术。\r\n\r\n移动速度提高50%，并使你免疫所有移动限制效果。\r\n\r\n可以在昏迷、恐惧或沉默状态下施放。",
+  "castTime": "瞬发",
+  "cooldown": "2 分钟冷却",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_dispersion.jpg"
+ },
+ "73325": {
+  "name": "信仰飞跃",
+  "desc": "拉拽一名小队或团队成员的灵魂，使其立即移动到你面前。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "1 秒冷却",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/priest_spell_leapoffaith_a.jpg"
+ },
+ "48018": {
+  "name": "恶魔法阵",
+  "desc": "召唤一道持续900的恶魔法阵。施放恶魔法阵：传送可将你传送到恶魔法阵的位置，并移除所有减速效果。\r\n\r\n如果你在控制一个基尔罗格之眼时施放恶魔法阵：传送，法阵将出现在基尔罗格之眼的位置。",
+  "castTime": "0.5 秒施法",
+  "range": "50000 码",
+  "cooldown": "10 秒冷却",
+  "duration": "15 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demoniccirclesummon.jpg"
+ },
+ "89766": {
+  "name": "巨斧投掷",
+  "desc": "愤怒卫士掷出武器，使目标昏迷并打断目标4。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "cooldown": "30 秒冷却",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_titansgrip.jpg"
+ },
+ "89808": {
+  "name": "烧灼驱魔",
+  "desc": "用烈火净化有害魔法，从一个盟友身上移除1个有害的魔法效果。\r\n\r\n自动施放：\r\n在主人受魔法效果影响，无法施法时对其施放。\r\n\r\n（点击右键以启用或禁用该技能）",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "cooldown": "15 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg"
+ },
+ "104317": {
+  "name": "野生小鬼",
+  "desc": "召唤一枚装满野生小鬼的恶魔流星，爆炸后攻击敌人。\r\n\r\n命中时对目标周围86040A1码内的所有敌人造成最多点暗影烈焰伤害，对其施放末日降临，并召唤0个野生小鬼。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "40 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_impoweredimp.jpg"
+ },
+ "121536": {
+  "name": "天堂之羽",
+  "desc": "将一根羽毛放在目标位置，使第一个触碰羽毛的盟友的移动速度提高40%，持续5。当盟友触碰羽毛时，你也会获得%的效果。同一时间只能放置3根羽毛。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicfeather.jpg"
+ },
+ "196277": {
+  "name": "内爆",
+  "desc": "恶魔之力将你的6只野生小鬼吸引到目标周围，然后使其发生强烈的爆炸，对196278A3码范围内的所有敌人造成点暗影烈焰伤害。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "15 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_implosion.jpg"
+ },
+ "193065": {
+  "name": "防护圣光",
+  "desc": "对自己施放快速治疗或暗影愈合会使你受到的所有伤害降低10%，持续10。",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holyprotection.jpg"
+ },
+ "194249": {
+  "name": "虚空形态",
+  "desc": "用虚空之力扭曲你的暗影形态，持续20，使你造成的法术伤害提高20%，并用虚空齐射代替虚空爆发。\r\n\r\n 虚空齐射\r\n释放一股纯粹虚空能量汇集的齐射，向你的目标发射发飞弹，并向你目标码范围内所有敌人额外发射发飞弹，每发造成点暗影伤害。\r\n\r\n产生0点狂乱值。",
+  "castTime": "瞬发",
+  "cooldown": "2 分钟冷却",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_void blast.jpg"
+ },
+ "199260": {
+  "name": "堕入疯狂",
+  "desc": "虚空形态未激活时，受到攻击会使虚空形态的冷却时间缩短-3秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg"
+ },
+ "200586": {
+  "name": "邪能裂痕",
+  "desc": "混乱之箭会在目标脚下制造一滩宽达5码的邪火，使其移动速度降低50%，并使裂隙内所有敌人受到的所有治疗降低25%，持续6。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felhellfire.jpg"
+ },
+ "205180": {
+  "name": "召唤黑眼",
+  "desc": "从扭曲虚空召唤一只黑眼，激活期间使你的痛楚，$?a445465[枯萎]﻿[腐蚀术]和痛苦无常的伤害提高%。\r\n\r\n黑眼会为你效命，持续20，冲击目标，造成487%法术强度点暗影伤害。你在其当前目标身上每有一个持续伤害效果激活，就会使此伤害提高10%。",
+  "castTime": "瞬发",
+  "cooldown": "2 分钟冷却",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_beholderwarlock.jpg"
+ },
+ "212371": {
+  "name": "腐化枯萎",
+  "desc": "暗影箭的伤害使你在目标身上的腐蚀术和痛楚的持续时间延长0.1秒。\r\n\r\n吸取生命和吸取灵魂的伤害使你在目标身上的腐蚀术和痛楚的持续时间延长1.1秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_soulburn_haunt.jpg"
+ },
+ "213634": {
+  "name": "净化疾病",
+  "desc": "移除一个友方目标身上所有的疾病效果。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_nullifydisease.jpg"
+ },
+ "213786": {
+  "name": "夜幕",
+  "desc": "你的伤害性法术有几率从空中召唤一颗梦魇之星，造成一个腐蚀之池，在内对区域内的所有敌人造成0点暗影伤害。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_starfall.jpg"
+ },
+ "216457": {
+  "name": "碎片动荡",
+  "desc": "每当吸取生命或吸取灵魂造成伤害时，会有%的几率使你的下一个痛苦无常不消耗灵魂碎片。",
+  "castTime": "瞬发",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_destructivesoul.jpg"
+ },
+ "226447": {
+  "name": "怨毒",
+  "desc": "",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_inv_elemental_primal_shadow_nightmare.jpg"
+ },
+ "236138": {
+  "name": "枯萎",
+  "desc": "使一个玩家的灵魂枯萎，每3秒造成点暗影伤害，持续60。受到的伤害提高100%。",
+  "castTime": "1.5 秒施法",
+  "range": "200 码",
+  "duration": "1 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_cripple.jpg"
+ },
+ "248855": {
+  "name": "传送门大师",
+  "desc": "使你的恶魔传送门的射程延长20码，施法时间缩短30%并使玩家使用你的恶魔传送门的间隔时间缩短30秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicportal_green.jpg"
+ },
+ "250767": {
+  "name": "虚空抽取",
+  "desc": "",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
+ },
+ "263165": {
+  "name": "虚空洪流",
+  "desc": "对目标引导一股虚空能量流，在3内造成点暗影伤害，并撕开一道熵能裂隙。\r\n\r\n 熵能裂隙\r\n撕开一道追踪敌人的裂隙，持续。位于路径中的敌人处于范围内时，每459314t1秒受到点暗影伤害。\r\n\r\n持续过程中产生0点狂乱值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "30 秒冷却",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidsear.jpg"
+ },
+ "267102": {
+  "name": "恶魔之核",
+  "desc": "当你的野生小鬼消失或爆炸时，你有10%的几率吸收掉它们的生命精华，使你获得一层恶魔之核。\r\n\r\n当你召唤的恐惧猎犬消失时，你有100%的几率吸收它们的生命精华，使你获得一层恶魔之核。\r\n\r\n恶魔之核可以使恶魔之箭的施法时间降低100%，最多叠加264173u次。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_spelldrain.jpg"
+ },
+ "267385": {
+  "name": "触须猛击",
+  "desc": "一只暗影触手从深渊中伸出，重击地面并对击中的目标造成49.6点暗影伤害。",
+  "castTime": "4 秒施法",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidtendrils.jpg"
+ },
+ "278748": {
+  "name": "混乱狱火",
+  "desc": "混乱之箭额外造成点伤害，并有279672h%的几率使你的下一次烧尽变为瞬发。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_burnout.jpg"
+ },
+ "288388": {
+  "name": "夺魂",
+  "desc": "每3秒造成相当于最大生命值2%的伤害。此效果可叠加。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "9 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg"
+ },
+ "375767": {
+  "name": "虚空尖啸",
+  "desc": "暗言术：癫使你的暗言术：痛和吸血鬼之触对所有目标造成伤害的速度提高%，持续3。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_lifedrain02_purple.jpg"
+ },
+ "335467": {
+  "name": "暗言术：癫",
+  "desc": "用疯狂之语折磨目标的心智，立即对其造成点暗影伤害，并且在6内额外造成点暗影伤害。为你恢复相当于%伤害量的生命值。\r\n\r\n如果重新施加此效果，所有剩余伤害都会添加到新的效果中。",
+  "cost": "5000 疯狂",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_powerwordmadness_eye.jpg"
+ },
+ "341491": {
+  "name": "暗影幻灵",
+  "desc": "暗言术：癫召唤出暗影幻灵，向所有受到你的吸血鬼之触影响的目标飘去，造成点暗影伤害。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_shadowyapparition.jpg"
+ },
+ "385899": {
+  "name": "灵魂燃烧",
+  "desc": "消耗一块灵魂碎片，解锁你法术中的隐藏能力。\r\n\r\n恶魔法阵：传送：使你的移动速度提高%，并且使你免疫诱捕和定身效果，持续6。\r\n\r\n恶魔传送门：变为瞬发。\r\n\r\n吸取生命：获得与治疗量等量的吸收盾，持续30。护盾的吸收总量不超过你最大生命值的%。\r\n\r\n治疗石：使你的治疗石的治疗效果提高%，使用治疗石还会使你的最大生命值提高%，持续12。",
+  "cost": "10 灵魂碎片",
+  "castTime": "瞬发",
+  "cooldown": "6 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_soulburn.jpg"
+ },
+ "387506": {
+  "name": "暴乱",
+  "desc": "你的单体目标法术有%的几率对附近一名敌人施加浩劫灾祸，持续0.1秒。\r\n\r\n 浩劫灾祸\r\n用恶魔灾祸诅咒一片土地，使你所有单体法术对受到灾祸标记的目标造成50%的伤害。持续0.1秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonbolt.jpg"
+ },
+ "387384": {
+  "name": "反冲",
+  "desc": "你的爆击几率提高%。\r\n\r\n对你发起的物理攻击有%的几率使你的下一个烧尽变为瞬发。此效果每秒只能触发一次。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_playingwithfire.jpg"
+ },
+ "409835": {
+  "name": "小鬼本能",
+  "desc": "受到直接物理伤害会使恶魔法阵的冷却时间缩短0秒。\r\n\r\n该效果每秒只能触发一次。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demoniccircleteleport.jpg"
+ },
+ "426352": {
+  "name": "祸不单行",
+  "desc": "施放一个诅咒会同时对目标施加腐蚀术和痛楚，但诅咒现在会消耗0个灵魂碎片。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_jinx.jpg"
+ },
+ "434506": {
+  "name": "狱火箭",
+  "desc": "射出一支包裹在深渊狱火中的飞箭，对敌方目标造成点火焰伤害，并产生0个灵魂碎片。",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fel_firebolt.jpg"
+ },
+ "434636": {
+  "name": "陨灭",
+  "desc": "从扭曲虚空的深处召唤一颗恶魔滋孽的流星，对目标周围434636a1码内的所有敌人造成点混乱伤害并召唤个敬魔小鬼。\r\n\r\n爆击几率可以提高伤害，目标超过个时造成的伤害降低。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamestrike.jpg"
+ },
+ "440043": {
+  "name": "黑化灵魂",
+  "desc": "如果目标受到了你的枯萎影响，施放痛苦无常会使其叠加层数增加层。\r\n\r\n每当枯萎叠加一层时，都有几率开始塌缩，每445731t1秒消耗一层效果对宿主造成点暗影烈焰伤害，直到只剩余1层。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg"
+ },
+ "449638": {
+  "name": "死亡之影",
+  "desc": "你的$?s137043[幽冥收割]法术被体内的恶魔实体强化，使其在引导期间每秒获得0个灵魂碎片，每个碎片内含一个诱人灵魂。][召唤恶魔暴君]法术被体内的恶魔实体强化，使其获得0个灵魂碎片，每个碎片内含一个诱人灵魂。",
+  "castTime": "瞬发"
+ },
+ "449826": {
+  "name": "邪毒收割",
+  "desc": "你的恶魔之魂造成的伤害提高%。\r\n\r\n消耗夜幕会滋养你体内的恶魔实体，使其现身并对目标造成点暗影伤害。",
+  "castTime": "瞬发"
+ },
+ "450983": {
+  "name": "虚空冲击",
+  "desc": "向敌人射出一股宇宙虚空能量，造成点暗影伤害。\r\n\r\n产生0点狂乱值。",
+  "castTime": "瞬发"
+ },
+ "452930": {
+  "name": "恶魔治疗石",
+  "desc": "立即恢复%的生命值，并在6内额外恢复%的生命值。",
+  "castTime": "瞬发",
+  "cooldown": "1 分钟冷却"
+ },
+ "451569": {
+  "name": "怀抱暗影",
+  "desc": "吸收你受到的所有魔法伤害的%。吸收暗影伤害会为你恢复生命值，治疗量相当于吸收量的%。",
+  "castTime": "瞬发"
+ },
+ "1242173": {
+  "name": "虚空齐射",
+  "desc": "释放一股纯粹虚空能量汇集的齐射，向你的目标发射发飞弹，并向你目标码范围内所有敌人额外发射发飞弹，每发造成点暗影伤害。\r\n\r\n产生0点狂乱值。",
+  "castTime": "瞬发"
+ },
+ "1245664": {
+  "name": "魔性凶残",
+  "desc": "混乱之箭、燃烧或烧尽的爆击有%的几率使你在内施放的下一个暗影灼烧不消耗灵魂碎片，且可以对任意目标使用，无视其当前生命值。",
+  "castTime": "瞬发"
+ },
+ "1266805": {
+  "name": "恶魔果实",
+  "desc": "枯萎的周期性伤害有几率使你获得怨毒，持续秒。",
+  "castTime": "瞬发"
+ },
+ "1276318": {
+  "name": "阿古斯支配",
+  "desc": "召唤你的恶魔暴君会打开一个通往阿古斯的传送门，持续，每施放次古尔丹之手就会召唤一个被征服的恶魔为你战斗。",
+  "castTime": "瞬发"
+ },
+ "1270701": {
+  "name": "血魔贪欲",
+  "desc": "吸取生命的引导速度加快0%，恢复生命的速度加快0%。",
+  "castTime": "瞬发"
  }
 }
