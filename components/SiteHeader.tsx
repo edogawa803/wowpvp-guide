@@ -7,6 +7,7 @@ const navItems = [
   { href: "/guides/addons-guide", label: "插件指南" },
   { href: "/classes", label: "职业攻略" },
   { href: "/guides/pvp-gearing", label: "装备指南" },
+  { href: "/quickref", label: "技能速查" },
   { href: "/changes", label: "近期改动" },
   { href: "/news", label: "资讯聚合" },
   // 管理后台不在导航展示，管理员直接访问 /admin
