@@ -3,7 +3,7 @@ title: "踏风武僧"
 classId: "monk"
 specId: "windwalker"
 role: "dps"
-updated: 2026-08-24
+updated: 2026-08-25
 order: 20
 ---
 
@@ -41,7 +41,7 @@ C0QAAAAAAAAAAAAAAAAAAAAAAMzYM2GGsNzMbzAAAAAAAAAAAAsMMCzMbDjBYGzMMjZZWYGzyMBAsYmt
 \*主全能，挨打目标之一，舍弃急速暴击
 
 2. 套装：四件套不头（全是精通），大全能小精通胚子
-3. 散件：工程全能头+鞋子，制造业全能精通护腕（美化）+披风（美化）+1个戒指，其他部位大全能小精通
+3. 散件：工程全能头+鞋子，制造业全能精通护腕（美化）+披风（美化）+1个戒指，其他部位大全能小精通（追求伤害也可以做制造业全能精通）
 4. 美化：奥纹内衬（披风+护腕）
 5. 宝石：坚韧鸡血石，无瑕精湛青金石（全能精通）
 6. 附魔：

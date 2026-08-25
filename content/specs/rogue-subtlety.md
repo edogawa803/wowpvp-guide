@@ -3,7 +3,7 @@ title: "敏锐潜行者"
 classId: "rogue"
 specId: "subtlety"
 role: "dps"
-updated: 2026-08-23
+updated: 2026-08-25
 order: 15
 ---
 
@@ -54,7 +54,7 @@ CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmtZmZZiZZbMmZMDMzMzsMzsNjZmllhBzMGwMGAAAAGmh
 实战中，做制造业征服全能+急速护腕，再加上急速饰品，就满足9%急速
 
 2. 套装：四件套不头（全是精通），大全能小精通胚子
-3. 散件：工程精通头+鞋子，制造业全能精通护腕（美化）+全能急速披风（美化）+1个戒指，其他部位大全能小精通
+3. 散件：工程精通头+鞋子，制造业全能精通护腕（美化）+全能急速披风（美化）+1个戒指，其他部位大全能小精通（追求伤害也可以做制造业全能精通）
 4. 美化：奥纹内衬（披风+护腕）
 5. 宝石：坚韧鸡血石，无瑕精湛青金石（全能精通）
 6. 附魔：
