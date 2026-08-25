@@ -5326,5 +5326,19 @@
   "range": "300 码",
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
+ },
+ "10060": {
+  "name": "能量灌注",
+  "desc": "将能量注入目标体内，使急速提高20%，持续15。\r\n\r\n只能对玩家施放。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "2 分钟冷却",
+  "duration": "15 秒"
+ },
+ "117828": {
+  "name": "爆燃",
+  "desc": "燃烧将使你的下一个烧尽或混乱之箭或灵魂之火的施法时间缩短30%。最多可拥有次使用次数。",
+  "castTime": "瞬发",
+  "duration": "10 秒"
  }
 }
