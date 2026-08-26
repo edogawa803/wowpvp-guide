@@ -3,7 +3,7 @@ title: "踏风武僧"
 classId: "monk"
 specId: "windwalker"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 20
 ---
 
@@ -12,12 +12,12 @@ order: 20
 ## 一、种族天赋
 
 1. 种族：至高岭(天梯）>=兽人
-2. 天赋：天神（强大的单体，恐怖的顺劈，四件套后使用NN）
+2. 天赋：天神（强大的单体，恐怖的顺劈，四件套后使用）
 
 ![踏风武僧天赋树](/uploads/talents/monk-windwalker-talents.jpg)
 
 ```Plain Text
-C0QAAAAAAAAAAAAAAAAAAAAAAMzYM2GGsNzMbzAAAAAAAAAAAAsMMCzMbDjBYGzMMjZZWYGzyMBAsYmtxMmZmZAAsYmlZbMBBAMjBwMAswYiZmZzDA
+C0QAAAAAAAAAAAAAAAAAAAAAAMzYMgZYbmZ2mBAAAAAAAAAAAYZYEmZ2GGDwMmZYGzyswMmlZCAYxMbzMjZmZGAALmZZ2GTQAAzYAMDALMmYmZ28A
 ```
 
 （1）左侧天赋：无变化
