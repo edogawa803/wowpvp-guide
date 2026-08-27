@@ -54,6 +54,13 @@
   "duration": "3 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_kidneyshot.jpg"
  },
+ "465": {
+  "name": "虔诚光环",
+  "desc": "使码范围内的小队和团队成员受到自身虔诚的激励，受到的伤害降低3%。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_devotionaura.jpg"
+ },
  "528": {
   "name": "驱散魔法",
   "desc": "驱散敌方目标身上的魔法，移除1个增益魔法效果。",
@@ -512,6 +519,15 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_07.jpg"
  },
+ "19574": {
+  "name": "狂野怒火",
+  "desc": "使你和你的宠物进入狂怒状态，立即对宠物的目标造成点物理伤害，你和宠物造成的所有伤害提高20%，持续15。移除你的宠物受到的所有控制效果。\r\n\r\n激活狂野怒火会提供层倒刺射击。。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_ferociousbite.jpg"
+ },
  "19577": {
   "name": "胁迫",
   "desc": "命令你的宠物胁迫目标，使其昏迷5并使附近敌人昏迷.1秒。",
@@ -528,6 +544,27 @@
   "cooldown": "24 秒冷却",
   "duration": "7 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindrot.jpg"
+ },
+ "19750": {
+  "name": "圣光闪现",
+  "desc": "快速为一名友方目标恢复$?&点生命值。\r\n\r\n产生1点神圣能量。",
+  "castTime": "1.5 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_flashheal.jpg"
+ },
+ "20473": {
+  "name": "神圣震击",
+  "desc": "在目标身上引发圣光爆发，对一名敌人造成216%法术强度点神圣伤害，或为一个盟友恢复1117%法术强度点生命值。额外有10%的几率造成爆击。\r\n\r\n产生层神圣能量。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_searinglight.jpg"
+ },
+ "20594": {
+  "name": "石像形态",
+  "desc": "移除所有有害的中毒、疾病、诅咒、魔法和流血效果，并使你受到的所有物理伤害降低10%，持续8。此效果与其他类似效果共享30秒的冷却时间。",
+  "castTime": "瞬发",
+  "cooldown": "2 分钟冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholystrength.jpg"
  },
  "21874": {
   "name": "强化消失",
@@ -569,12 +606,28 @@
   "range": "30 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_lightning.jpg"
  },
+ "24275": {
+  "name": "愤怒之锤",
+  "desc": "掷出一把神圣之锤击打一名敌人，造成点神圣伤害。\r\n\r\n产生1点神圣能量。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_paladin_hammerofwrath.jpg"
+ },
  "24431": {
   "name": "强化旋风斩",
   "desc": "使你的旋风斩所消耗的怒气值减少3点。",
   "castTime": "瞬发",
   "duration": "-0 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
+ },
+ "25771": {
+  "name": "自律",
+  "desc": "圣盾术、保护之手和圣疗术在30之内不起作用。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "duration": "30 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_removecurse.jpg"
  },
  "27243": {
   "name": "腐蚀之种",
@@ -647,6 +700,14 @@
   "cooldown": "2 分钟冷却",
   "duration": "5 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_nethercloak.jpg"
+ },
+ "31821": {
+  "name": "光环掌握",
+  "desc": "强化你选择的光环，持续8。\r\n\r\n虔诚光环：伤害减免提高至-9%。\r\n\r\n十字军光环：骑乘速度加成提高至40%。\r\n\r\n专注光环：受影响的盟友免疫打断和沉默效果。",
+  "castTime": "瞬发",
+  "cooldown": "3 分钟冷却",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_auramastery.jpg"
  },
  "31884": {
   "name": "复仇之怒",
@@ -943,6 +1004,20 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_frozenruneweapon.jpg"
  },
+ "53563": {
+  "name": "圣光道标",
+  "desc": "用神圣能量包裹一名队友，你对其他小队或团队成员的直接治疗也会为这名盟友恢复生命值，相当于初始治疗量的10%。",
+  "castTime": "瞬发",
+  "range": "60 码",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_beaconoflight.jpg"
+ },
+ "53576": {
+  "name": "圣光灌注",
+  "desc": "你的神圣震击有10%几率强化你的下一个法术：\r\n\r\n圣光闪现：治疗效果提高200%并变为瞬发。\r\n审判：强效审判抵挡目标的伤害提高-100%并额外产生层神圣能量。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_infusionoflight.jpg"
+ },
  "55090": {
   "name": "天灾打击",
   "desc": "一次邪恶的打击，造成135%攻击强度点暗影伤害，并引爆目标身上的瘟疫，以35%效果额外爆发一次伤害。\r\n\r\n施放恶性瘟疫，或将其传播至附近的一名敌人。",
@@ -1150,6 +1225,21 @@
   "castTime": "瞬发",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_painspike.jpg"
+ },
+ "82326": {
+  "name": "圣光术",
+  "desc": "强大但消耗很高的法术，为一个友方目标恢复3250%法术强度点生命值。\r\n\r\n产生1层神圣能量。",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight.jpg"
+ },
+ "85673": {
+  "name": "荣耀圣令",
+  "desc": "召唤圣光，使一个友方目标恢复点生命值，并在10内额外恢复%治疗量。\r\n\r\n防护：如果对自身施放，则根据你损失的生命值，最多可提高%的治疗效果，并返还%的法力值消耗。\r\n\r\n如果对其他目标施放，最多可提高%的治疗效果。",
+  "cost": "3 神圣能量",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helmet_96.jpg"
  },
  "85948": {
   "name": "脓疮打击",
@@ -1615,6 +1705,14 @@
   "duration": "16 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_torch_thrown.jpg"
  },
+ "156910": {
+  "name": "信仰道标",
+  "desc": "将另一个目标设成道标，效果形同圣光道标。你的治疗现在同时影响两个道标，但效果会降低30%。",
+  "castTime": "瞬发",
+  "range": "60 码",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_beaconsoflight.jpg"
+ },
  "157997": {
   "name": "寒冰新星",
   "desc": "在敌人周围制造一场凛冽的寒风，对目标和码范围内的所有其他敌人造成138%法术强度点冰霜伤害，并将其冻结在原地，持续2。目标超过8个时造成的伤害降低。",
@@ -1739,6 +1837,14 @@
   "range": "40 码",
   "cooldown": "30 秒冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chainsofice.jpg"
+ },
+ "188389": {
+  "name": "烈焰震击",
+  "desc": "使用火焰烧灼目标，对其造成22.4%法术强度点熔火伤害，并在18内额外造成点熔火伤害。\r\n\r\n烈焰震击可以对最多个目标施加。\r\n\r\n如果烈焰震击被驱散，驱散者脚下会发生火山喷发，造成3175.2%法术强度点熔火伤害，并将其击飞到空中。\r\n\r\n产生61点漩涡值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "18 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_flameshock.jpg"
  },
  "190319": {
   "name": "燃烧",
@@ -1976,6 +2082,30 @@
   "desc": "虚空形态未激活时，受到攻击会使虚空形态的冷却时间缩短-3秒。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg"
+ },
+ "199324": {
+  "name": "神圣视野",
+  "desc": "使你的光环范围扩大30码，你的光环掌握的冷却时间减少0秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindvision.jpg"
+ },
+ "199325": {
+  "name": "无拘自由",
+  "desc": "自由祝福同时使移动速度提高30%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofvalor.jpg"
+ },
+ "199422": {
+  "name": "神圣仪式",
+  "desc": "当你对盟友施放保护祝福或牺牲祝福时，同时使其获得2000%法术强度点治疗。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_libramoftruth.jpg"
+ },
+ "199456": {
+  "name": "广布圣言",
+  "desc": "在你施放保护祝福或自由祝福后，受到你光环影响的盟友会获得下列效果。\r\n\r\n 保护祝福\r\n受到的物理伤害降低30%，持续6。\r\n\r\n 自由祝福\r\n移除所有移动限制效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_17.jpg"
  },
  "200586": {
   "name": "邪能裂痕",
@@ -2265,6 +2395,14 @@
   "duration": "20 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulgem.jpg"
  },
+ "216331": {
+  "name": "复仇十字军",
+  "desc": "你化身成为圣光的终极战士，持续15。自动攻击伤害提高1000%，审判和十字军打击会治疗216371A码范围内最多5名受伤的盟友，治疗量相当于技能造成伤害的55%，由这些盟友均摊。\r\n\r\n此法术激活时会被十字军打击替代。\r\n\r\n十字军打击：\r\n打击目标，造成点神圣打击伤害。\r\n\r\n审判的冷却时间缩短0.1秒。\r\n\r\n产生1层神圣能量。",
+  "castTime": "瞬发",
+  "cooldown": "1 分钟冷却",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_veneration.jpg"
+ },
  "216457": {
   "name": "碎片动荡",
   "desc": "每当吸取生命或吸取灵魂造成伤害时，会有%的几率使你的下一个痛苦无常不消耗灵魂碎片。",
@@ -2446,6 +2584,12 @@
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_bladedance.jpg"
  },
+ "239296": {
+  "name": "信仰之盾",
+  "desc": "当你的生命值降至40%以下时，你的护甲提高80%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_armorkit_23.jpg"
+ },
  "239487": {
   "name": "营救",
   "desc": "正在操作",
@@ -2615,12 +2759,6 @@
   "desc": "使月火术的持续时间延长1.1秒，并且月火术可使精通提高，持续15。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg"
- },
- "273887": {
-  "name": "杀手本能",
-  "desc": "杀戮命令造成的伤害提高10%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_killcommand.jpg"
  },
  "274837": {
   "name": "野性狂乱",
@@ -3614,6 +3752,18 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonbolt.jpg"
  },
+ "387801": {
+  "name": "回响祝福",
+  "desc": "自由祝福会使目标的移动速度提高%。破咒祝福和牺牲祝福会使目标受到的伤害降低%。这些效果在祝福结束后持续8。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_heroic_gloryoftheraider.jpg"
+ },
+ "387805": {
+  "name": "神圣顿悟",
+  "desc": "神圣震击和审判的爆击几率提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_healingaura.jpg"
+ },
  "388215": {
   "name": "吞噬魔法",
   "desc": "从一名敌人身上移除1个增益魔法效果。每吞噬一个魔法效果，术士就会回复80%法术强度点生命值。",
@@ -3865,6 +4015,12 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
  },
+ "406835": {
+  "name": "愤怒复仇",
+  "desc": "愤怒之锤对生命值低于%的目标造成的伤害提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_hammerofwrath.jpg"
+ },
  "406971": {
   "name": "压迫怒吼",
   "desc": "对你前方锥形区域内的敌人发出震耳欲聋的咆哮，在接下来的10内使影响他们的群体控制持续时间提高50%。\r\n\r\n从每个敌人身上移除1个激怒效果。",
@@ -3999,6 +4155,12 @@
   "cooldown": "5 分钟冷却",
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_massinvisibility.jpg"
+ },
+ "414720": {
+  "name": "提里奥的虔诚",
+  "desc": "圣疗术的冷却时间缩短%，并恢复%的法力值。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_revivechampion.jpg"
  },
  "415945": {
   "name": "强化群体隐形",
@@ -4188,12 +4350,61 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_sacredweapon.jpg"
  },
+ "432496": {
+  "name": "神圣壁垒",
+  "desc": "持有神圣壁垒时，获得一个吸收护盾，吸收量相当于你最大生命值的0.1%，并且每秒吸收量提高0.1%。持续20。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_holybulwark.jpg"
+ },
  "432502": {
   "name": "圣洁武器",
   "desc": "持有圣洁武器时，你的法术和技能有几率对附近的目标额外造成点神圣伤害或治疗。圣洁武器仅击中一个目标时效果会提高，目标数量超过个时效果降低。持续20。",
   "castTime": "瞬发",
   "range": "100 码",
   "duration": "20 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_sacredweapon.jpg"
+ },
+ "432802": {
+  "name": "勠力同心",
+  "desc": "如果你为盟友赋予军备，你也会获得其效果。\r\n\r\n如果你为自己赋予军备，附近的一名盟友也会获得其效果。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_heroism.jpg"
+ },
+ "432834": {
+  "name": "不惧妖邪",
+  "desc": "持有军备时，恐惧效果的持续时间缩短%。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_senseundead.jpg"
+ },
+ "432866": {
+  "name": "铸剑为光",
+  "desc": "当你身上的军备消散时，圣疗术的冷却时间缩短0.1秒，并使你获得闪耀之光。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_handoflight.jpg"
+ },
+ "432919": {
+  "name": "骁勇",
+  "desc": "消耗闪耀之光会使神圣军备的冷却时间缩短0.1秒。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mace_47.jpg"
+ },
+ "432964": {
+  "name": "神圣鼓舞",
+  "desc": "你的法术和技能有几率为附近的一名盟友显化一件神圣军备。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_flashoflight.jpg"
+ },
+ "433011": {
+  "name": "锻炉的祝福",
+  "desc": "复仇之怒额外召唤一把圣洁武器，在复仇之怒期间，你的圣洁武器会对目标施放法术，并模仿你施放神圣能量技能。",
+  "castTime": "瞬发",
+  "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_sacredweapon.jpg"
  },
  "433998": {
@@ -4740,11 +4951,21 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_cyclone.jpg"
  },
+ "469304": {
+  "name": "自由之驹",
+  "desc": "神圣马驹还会使你获得自由祝福，持续0.1秒。\r\n\r\n 自由祝福:\r\n祝福一名小队或团队成员，使其免疫任何移动限制效果，并使其移动速度提高30%，持续8。",
+  "castTime": "瞬发"
+ },
  "469321": {
   "name": "正义保护",
   "desc": "牺牲祝福现在会移除并防止所有中毒和疾病效果。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blessingofprotection.jpg"
+ },
+ "469411": {
+  "name": "公正嘉奖",
+  "desc": "清洁术成功移除盟友身上的效果后，会为其恢复0点生命值。",
+  "castTime": "瞬发"
  },
  "469637": {
   "name": "至黑之夜",
@@ -4753,6 +4974,11 @@
   "range": "100 码",
   "duration": "0.2 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_twilight.jpg"
+ },
+ "469770": {
+  "name": "福佑召唤",
+  "desc": "受你祝福影响的盟友移动速度提高%。",
+  "castTime": "瞬发"
  },
  "469930": {
   "name": "复苏之风",
@@ -5377,12 +5603,6 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_hunter_raptorswipe.jpg"
  },
- "1262442": {
-  "name": "野兽之心",
-  "desc": "精通提高3%。\r\n\r\n你从所有精通来源获得的精通提高5%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_beastwithin.jpg"
- },
  "1263594": {
   "name": "狂野扑击",
   "desc": "以狂野怒火扑向敌人，造成物理伤害并使码范围内的所有敌人昏迷1.5。",
@@ -5666,14 +5886,6 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_aldrachireaverdemonhunter_reaversglaive.jpg"
  },
- "1285912": {
-  "name": "狂野怒火",
-  "desc": "使你和你的宠物进入狂怒状态，立即对宠物的目标造成点物理伤害，你和宠物造成的所有伤害提高20%，持续15。移除你的宠物受到的所有控制效果。\r\n\r\n激活狂野怒火会提供层倒刺射击。。",
-  "castTime": "瞬发",
-  "range": "100 码",
-  "duration": "15 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_ferociousbite.jpg"
- },
  "1288190": {
   "name": "狂野冲锋",
   "desc": "施法者向前冲刺，对路径上的玩家造成7点物理伤害，并每1秒额外造成3点物理伤害，同时将其击退。",
@@ -5681,6 +5893,11 @@
   "range": "100 码",
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elementalearth2.jpg"
+ },
+ "1289892": {
+  "name": "神圣军备",
+  "desc": "让圣光凝聚并显化为一件神圣军备，由你的目标持有。\r\n\r\n 圣洁武器：\r\n\r\n持有圣洁武器时，你的法术和技能有几率对附近的目标额外造成点神圣伤害或治疗。圣洁武器仅击中一个目标时效果会提高，目标数量超过个时效果降低。持续20。\r\n\r\n使用后变为神圣壁垒。\r\n\r\n产生3层神圣能量。",
+  "castTime": "瞬发"
  },
  "1290138": {
   "name": "撕裂猛击",
@@ -5807,232 +6024,16 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "20473": {
-  "name": "神圣震击",
-  "desc": "在目标身上引发圣光爆发，对一名敌人造成216%法术强度点神圣伤害，或为一个盟友恢复1117%法术强度点生命值。额外有10%的几率造成爆击。\r\n\r\n产生层神圣能量。",
+ "356976": {
+  "name": "野兽之心",
+  "desc": "狂野怒火现在会使你和你的宠物免疫恐惧与惊骇效果，持续8。附近的友方宠物也会得到激励，攻击速度提高%。",
   "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_searinglight.jpg"
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_beastwithin.jpg"
  },
- "465": {
-  "name": "虔诚光环",
-  "desc": "使码范围内的小队和团队成员受到自身虔诚的激励，受到的伤害降低3%。",
+ "108299": {
+  "name": "杀手本能",
+  "desc": "物理伤害和护甲提高6%。",
   "castTime": "瞬发",
-  "duration": "-0 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_devotionaura.jpg"
- },
- "19750": {
-  "name": "圣光闪现",
-  "desc": "快速为一名友方目标恢复$?&点生命值。\r\n\r\n产生1点神圣能量。",
-  "castTime": "1.5 秒施法",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_flashheal.jpg"
- },
- "25771": {
-  "name": "自律",
-  "desc": "圣盾术、保护之手和圣疗术在30之内不起作用。",
-  "castTime": "瞬发",
-  "range": "50000 码",
-  "duration": "30 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_removecurse.jpg"
- },
- "24275": {
-  "name": "愤怒之锤",
-  "desc": "掷出一把神圣之锤击打一名敌人，造成点神圣伤害。\r\n\r\n产生1点神圣能量。",
-  "castTime": "瞬发",
-  "range": "30 码",
-  "duration": "5 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_paladin_hammerofwrath.jpg"
- },
- "20594": {
-  "name": "石像形态",
-  "desc": "移除所有有害的中毒、疾病、诅咒、魔法和流血效果，并使你受到的所有物理伤害降低10%，持续8。此效果与其他类似效果共享30秒的冷却时间。",
-  "castTime": "瞬发",
-  "cooldown": "2 分钟冷却",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholystrength.jpg"
- },
- "31821": {
-  "name": "光环掌握",
-  "desc": "强化你选择的光环，持续8。\r\n\r\n虔诚光环：伤害减免提高至-9%。\r\n\r\n十字军光环：骑乘速度加成提高至40%。\r\n\r\n专注光环：受影响的盟友免疫打断和沉默效果。",
-  "castTime": "瞬发",
-  "cooldown": "3 分钟冷却",
-  "duration": "8 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_auramastery.jpg"
- },
- "53576": {
-  "name": "圣光灌注",
-  "desc": "你的神圣震击有10%几率强化你的下一个法术：\r\n\r\n圣光闪现：治疗效果提高200%并变为瞬发。\r\n审判：强效审判抵挡目标的伤害提高-100%并额外产生层神圣能量。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_infusionoflight.jpg"
- },
- "53563": {
-  "name": "圣光道标",
-  "desc": "用神圣能量包裹一名队友，你对其他小队或团队成员的直接治疗也会为这名盟友恢复生命值，相当于初始治疗量的10%。",
-  "castTime": "瞬发",
-  "range": "60 码",
-  "duration": "-0 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_beaconoflight.jpg"
- },
- "82326": {
-  "name": "圣光术",
-  "desc": "强大但消耗很高的法术，为一个友方目标恢复3250%法术强度点生命值。\r\n\r\n产生1层神圣能量。",
-  "castTime": "2 秒施法",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight.jpg"
- },
- "156910": {
-  "name": "信仰道标",
-  "desc": "将另一个目标设成道标，效果形同圣光道标。你的治疗现在同时影响两个道标，但效果会降低30%。",
-  "castTime": "瞬发",
-  "range": "60 码",
-  "duration": "-0 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_beaconsoflight.jpg"
- },
- "85673": {
-  "name": "荣耀圣令",
-  "desc": "召唤圣光，使一个友方目标恢复点生命值，并在10内额外恢复%治疗量。\r\n\r\n防护：如果对自身施放，则根据你损失的生命值，最多可提高%的治疗效果，并返还%的法力值消耗。\r\n\r\n如果对其他目标施放，最多可提高%的治疗效果。",
-  "cost": "3 神圣能量",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helmet_96.jpg"
- },
- "188389": {
-  "name": "烈焰震击",
-  "desc": "使用火焰烧灼目标，对其造成22.4%法术强度点熔火伤害，并在18内额外造成点熔火伤害。\r\n\r\n烈焰震击可以对最多个目标施加。\r\n\r\n如果烈焰震击被驱散，驱散者脚下会发生火山喷发，造成3175.2%法术强度点熔火伤害，并将其击飞到空中。\r\n\r\n产生61点漩涡值。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "duration": "18 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_flameshock.jpg"
- },
- "199325": {
-  "name": "无拘自由",
-  "desc": "自由祝福同时使移动速度提高30%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofvalor.jpg"
- },
- "199324": {
-  "name": "神圣视野",
-  "desc": "使你的光环范围扩大30码，你的光环掌握的冷却时间减少0秒。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindvision.jpg"
- },
- "199422": {
-  "name": "神圣仪式",
-  "desc": "当你对盟友施放保护祝福或牺牲祝福时，同时使其获得2000%法术强度点治疗。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_libramoftruth.jpg"
- },
- "199456": {
-  "name": "广布圣言",
-  "desc": "在你施放保护祝福或自由祝福后，受到你光环影响的盟友会获得下列效果。\r\n\r\n 保护祝福\r\n受到的物理伤害降低30%，持续6。\r\n\r\n 自由祝福\r\n移除所有移动限制效果。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_17.jpg"
- },
- "216331": {
-  "name": "复仇十字军",
-  "desc": "你化身成为圣光的终极战士，持续15。自动攻击伤害提高1000%，审判和十字军打击会治疗216371A码范围内最多5名受伤的盟友，治疗量相当于技能造成伤害的55%，由这些盟友均摊。\r\n\r\n此法术激活时会被十字军打击替代。\r\n\r\n十字军打击：\r\n打击目标，造成点神圣打击伤害。\r\n\r\n审判的冷却时间缩短0.1秒。\r\n\r\n产生1层神圣能量。",
-  "castTime": "瞬发",
-  "cooldown": "1 分钟冷却",
-  "duration": "15 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_veneration.jpg"
- },
- "239296": {
-  "name": "信仰之盾",
-  "desc": "当你的生命值降至40%以下时，你的护甲提高80%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_armorkit_23.jpg"
- },
- "387801": {
-  "name": "回响祝福",
-  "desc": "自由祝福会使目标的移动速度提高%。破咒祝福和牺牲祝福会使目标受到的伤害降低%。这些效果在祝福结束后持续8。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_heroic_gloryoftheraider.jpg"
- },
- "387805": {
-  "name": "神圣顿悟",
-  "desc": "神圣震击和审判的爆击几率提高%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_healingaura.jpg"
- },
- "406835": {
-  "name": "愤怒复仇",
-  "desc": "愤怒之锤对生命值低于%的目标造成的伤害提高%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_hammerofwrath.jpg"
- },
- "414720": {
-  "name": "提里奥的虔诚",
-  "desc": "圣疗术的冷却时间缩短%，并恢复%的法力值。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_revivechampion.jpg"
- },
- "432496": {
-  "name": "神圣壁垒",
-  "desc": "持有神圣壁垒时，获得一个吸收护盾，吸收量相当于你最大生命值的0.1%，并且每秒吸收量提高0.1%。持续20。",
-  "castTime": "瞬发",
-  "range": "100 码",
-  "duration": "20 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_holybulwark.jpg"
- },
- "432802": {
-  "name": "勠力同心",
-  "desc": "如果你为盟友赋予军备，你也会获得其效果。\r\n\r\n如果你为自己赋予军备，附近的一名盟友也会获得其效果。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_heroism.jpg"
- },
- "432834": {
-  "name": "不惧妖邪",
-  "desc": "持有军备时，恐惧效果的持续时间缩短%。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_senseundead.jpg"
- },
- "432866": {
-  "name": "铸剑为光",
-  "desc": "当你身上的军备消散时，圣疗术的冷却时间缩短0.1秒，并使你获得闪耀之光。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_handoflight.jpg"
- },
- "432919": {
-  "name": "骁勇",
-  "desc": "消耗闪耀之光会使神圣军备的冷却时间缩短0.1秒。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mace_47.jpg"
- },
- "432964": {
-  "name": "神圣鼓舞",
-  "desc": "你的法术和技能有几率为附近的一名盟友显化一件神圣军备。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_flashoflight.jpg"
- },
- "433011": {
-  "name": "锻炉的祝福",
-  "desc": "复仇之怒额外召唤一把圣洁武器，在复仇之怒期间，你的圣洁武器会对目标施放法术，并模仿你施放神圣能量技能。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_sacredweapon.jpg"
- },
- "469304": {
-  "name": "自由之驹",
-  "desc": "神圣马驹还会使你获得自由祝福，持续0.1秒。\r\n\r\n 自由祝福:\r\n祝福一名小队或团队成员，使其免疫任何移动限制效果，并使其移动速度提高30%，持续8。",
-  "castTime": "瞬发"
- },
- "469770": {
-  "name": "福佑召唤",
-  "desc": "受你祝福影响的盟友移动速度提高%。",
-  "castTime": "瞬发"
- },
- "469411": {
-  "name": "公正嘉奖",
-  "desc": "清洁术成功移除盟友身上的效果后，会为其恢复0点生命值。",
-  "castTime": "瞬发"
- },
- "1289892": {
-  "name": "神圣军备",
-  "desc": "让圣光凝聚并显化为一件神圣军备，由你的目标持有。\r\n\r\n 圣洁武器：\r\n\r\n持有圣洁武器时，你的法术和技能有几率对附近的目标额外造成点神圣伤害或治疗。圣洁武器仅击中一个目标时效果会提高，目标数量超过个时效果降低。持续20。\r\n\r\n使用后变为神圣壁垒。\r\n\r\n产生3层神圣能量。",
-  "castTime": "瞬发"
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_predatoryinstincts.jpg"
  }
 }
