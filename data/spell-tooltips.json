@@ -1436,6 +1436,12 @@
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_healingtide.jpg"
  },
+ "108299": {
+  "name": "杀手本能",
+  "desc": "物理伤害和护甲提高6%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_predatoryinstincts.jpg"
+ },
  "109132": {
   "name": "滚地翻",
   "desc": "进行短距离翻滚。",
@@ -3311,6 +3317,12 @@
   "desc": "宠物掌控的独特技能冷却时间缩短50%，并获得额外效果。$?a264663[\r\n\r\n狂野：原始暴怒使急速提高12%，持续20，但不再施加心满意足效果。]?a264662[\r\n\r\n坚韧：巨熊之韧\r\n使你和盟友的最大生命值额外提高5%。]?a264656[\r\n\r\n狡诈：主人的召唤使附近的盟友解除移动限制效果。][]",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_invigeration.jpg"
+ },
+ "356976": {
+  "name": "野兽之心",
+  "desc": "狂野怒火现在会使你和你的宠物免疫恐惧与惊骇效果，持续8。附近的友方宠物也会得到激励，攻击速度提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_beastwithin.jpg"
  },
  "356995": {
   "name": "裂解",
@@ -6024,16 +6036,9 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "356976": {
-  "name": "野兽之心",
-  "desc": "狂野怒火现在会使你和你的宠物免疫恐惧与惊骇效果，持续8。附近的友方宠物也会得到激励，攻击速度提高%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_beastwithin.jpg"
- },
- "108299": {
-  "name": "杀手本能",
-  "desc": "物理伤害和护甲提高6%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_predatoryinstincts.jpg"
+ "1262667": {
+  "name": "玉珑化身",
+  "desc": "青龙之心还会在你施放乾元之巅后，以%的效果额外触发0秒。",
+  "castTime": "瞬发"
  }
 }
