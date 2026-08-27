@@ -3,7 +3,7 @@ title: "恢复德鲁伊"
 classId: "druid"
 specId: "restoration"
 role: "healer"
-updated: 2026-07-22
+updated: 2026-08-27
 order: 31
 ---
 
@@ -33,7 +33,6 @@ CkGAAAAAAAAAAAAAAAAAAAAAAMMmZjZMzMmlxMjxsxsYbGAAAAAAAAAAsMDZzMmmZmZwsZmZmZxgBAAA
 右侧：无变化
 
 PVP天赋：打双菜刀[森林守护者]可以换[解缠]
-
 
 ## 二、套装属性
 
@@ -89,8 +88,7 @@ E.大小野心：攻防转换高手，双野性灵活参与进攻（晕/吹）�
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDEwYWQzZWQ1MzRhZDE2ODcwNDk2YTIxYTQ2ZTgwOWRfM2I4NTM4NjZmZWM3MjY4YWE5MmY3Y2IwMDg2ODc3ZjBfSUQ6NzYxMzQxNTMyMjQwOTgzMTYyMF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
 
-
-## 四、输出循环
+## 四、加血手法
 
 1. 技能优先级
 
@@ -290,7 +288,7 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 #showtooltips 
 /cast !熊形态(变形)
 ```
-## 五、技能解析
+
 （2）急救与免控
 
 A.保持大树、小大树覆盖率
@@ -320,10 +318,11 @@ C.隐遁免控，当作牧师渐影用
 
 D.敌方上来控制，可以用瞬发吹来打断\反控
 
+## 五、位置
 
-## 六、位置
 *（待补充）*
-## 七、致胜策略
+
+## 六、致胜策略
 
 1. 对局思路
 
@@ -369,6 +368,6 @@ A.自然迅捷+旋风：
 
 >阵容是以连控点爆发为主，敌方半血以下，迅捷吹给治疗，造成击杀
 
-## 八、对位技巧
+## 七、对位技巧
 
 *（待补充）*

@@ -3,7 +3,7 @@ title: "神圣牧师"
 classId: "priest"
 specId: "holy"
 role: "healer"
-updated: 2026-07-22
+updated: 2026-08-27
 order: 34
 ---
 
@@ -35,7 +35,6 @@ PVP天赋：常驻[救赎者之魂]和[相位变换]，面对毁灭\痛苦\暗�
 法刀队友考虑出[神圣之地]钢条，**联动右侧天赋，静送钢条（待测试）**
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGQ2ZmU4NzNjNTZiMTYzOWE5ZWMxZjQxYzI4M2I4ZDhfZGQyNWI3ZDQ2ZDU1YWI4ZWQ5NDJlOWZmYWVlNDIxZDdfSUQ6NzYxNjIzOTA2MjY4NDYxNzY3M18xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
 
 ## 二、套装属性
 
@@ -93,8 +92,7 @@ F.神牧打伤害（神谕）
 
 ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTA4YjY2YmI3ZTMwZTg5OWQ3ZDVlNTZiMTc2MWM4MzdfMGQyZTZmODM0ZTdiZjkzZjZjZjhkZGViMmI1NTg3OWNfSUQ6NzYxMzYzNjM1NTAwODM4NDE5OF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
 
-
-## 四、输出循环
+## 四、加血手法
 
 1. 技能优先级
 
@@ -149,7 +147,7 @@ F.神牧打伤害（神谕）
 ```Plain Text
 /cast [@player]天堂之羽
 ```
-## 五、技能解析
+
 （2）急救与免控
 
 A.下地唱歌：唱歌能吃到能量灌注全部增益（能量灌注最后一秒唱歌，也是快速唱歌），下地唱歌是不吃控制的，通常应对起手的大爆发轮次，非常强大，守备神牧在下地结束前2秒读光晕（如果没有下地就在柱子后面读）
@@ -171,10 +169,11 @@ D.渐影术：没有GCD的强大免控，类似于隐遁，关键还解减速，
 
 E.信仰飞跃：拉冰墙、预判拉烟雾弹（比如敏锐凿DPS起手）、拉迪凯的拉人，拉有时候>=一个守护之魂
 
+## 五、位置
 
-## 六、位置
 *（待补充）*
-## 七、致胜策略
+
+## 六、致胜策略
 
 （3）控制与伤害
 
@@ -209,6 +208,6 @@ D.伤害：经典罚火火，神谕伤害高很多，罚火火开了化身刷新
 
 1. 对局思路
 
-## 八、对位技巧
+## 七、对位技巧
 
 *（待补充）*
