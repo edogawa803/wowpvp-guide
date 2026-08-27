@@ -3,7 +3,7 @@ title: "狂徒潜行者"
 classId: "rogue"
 specId: "outlaw"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 17
 ---
 

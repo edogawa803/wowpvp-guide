@@ -3,7 +3,7 @@ title: "生存猎人"
 classId: "hunter"
 specId: "survival"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 8
 ---
 

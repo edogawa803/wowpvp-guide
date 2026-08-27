@@ -3,7 +3,7 @@ title: "敏锐潜行者"
 classId: "rogue"
 specId: "subtlety"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 15
 ---
 

@@ -3,7 +3,7 @@ title: "噬灭恶魔猎手"
 classId: "demon-hunter"
 specId: "devourer"
 role: "dps"
-updated: 2026-08-21
+updated: 2026-08-27
 order: 18
 ---
 

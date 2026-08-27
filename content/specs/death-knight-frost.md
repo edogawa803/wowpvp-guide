@@ -3,7 +3,7 @@ title: "冰霜死亡骑士"
 classId: "death-knight"
 specId: "frost"
 role: "dps"
-updated: 2026-08-21
+updated: 2026-08-27
 order: 2
 ---
 

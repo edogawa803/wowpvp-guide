@@ -3,7 +3,7 @@ title: "射击猎人"
 classId: "hunter"
 specId: "marksmanship"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 7
 ---
 

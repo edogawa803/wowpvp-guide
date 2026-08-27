@@ -3,7 +3,7 @@ title: "惩戒圣骑士"
 classId: "paladin"
 specId: "retribution"
 role: "dps"
-updated: 2026-08-21
+updated: 2026-08-27
 order: 5
 ---
 

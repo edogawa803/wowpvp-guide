@@ -3,7 +3,7 @@ title: "元素萨满"
 classId: "shaman"
 specId: "elemental"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 9
 ---
 

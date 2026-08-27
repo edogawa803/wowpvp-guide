@@ -3,7 +3,7 @@ title: "野性德鲁伊"
 classId: "druid"
 specId: "feral"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 14
 ---
 

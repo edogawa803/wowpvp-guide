@@ -3,7 +3,7 @@ title: "奥术法师"
 classId: "mage"
 specId: "arcane"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 23
 ---
 

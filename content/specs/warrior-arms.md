@@ -3,7 +3,7 @@ title: "武器战士"
 classId: "warrior"
 specId: "arms"
 role: "dps"
-updated: 2026-08-21
+updated: 2026-08-27
 order: 4
 ---
 

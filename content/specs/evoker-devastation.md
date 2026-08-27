@@ -3,7 +3,7 @@ title: "湮灭唤魔师"
 classId: "evoker"
 specId: "devastation"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 11
 ---
 

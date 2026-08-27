@@ -3,7 +3,7 @@ title: "奇袭潜行者"
 classId: "rogue"
 specId: "assassination"
 role: "dps"
-updated: 2026-08-25
+updated: 2026-08-27
 order: 16
 ---
 

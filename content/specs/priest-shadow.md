@@ -3,7 +3,7 @@ title: "暗影牧师"
 classId: "priest"
 specId: "shadow"
 role: "dps"
-updated: 2026-08-26
+updated: 2026-08-27
 order: 27
 ---
 

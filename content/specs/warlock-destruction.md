@@ -3,7 +3,7 @@ title: "毁灭术士"
 classId: "warlock"
 specId: "destruction"
 role: "dps"
-updated: 2026-08-26
+updated: 2026-08-27
 order: 25
 ---
 
