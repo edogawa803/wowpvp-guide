@@ -5615,6 +5615,11 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_hunter_raptorswipe.jpg"
  },
+ "1262667": {
+  "name": "玉珑化身",
+  "desc": "青龙之心还会在你施放乾元之巅后，以%的效果额外触发0秒。",
+  "castTime": "瞬发"
+ },
  "1263594": {
   "name": "狂野扑击",
   "desc": "以狂野怒火扑向敌人，造成物理伤害并使码范围内的所有敌人昏迷1.5。",
@@ -6036,9 +6041,101 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "1262667": {
-  "name": "玉珑化身",
-  "desc": "青龙之心还会在你施放乾元之巅后，以%的效果额外触发0秒。",
+ "58875": {
+  "name": "幽魂步",
+  "desc": "移除所有的移动限制效果，并使你的移动速度提高60%，持续8。",
+  "castTime": "瞬发",
+  "cooldown": "1 分钟冷却",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_tracking.jpg"
+ },
+ "61295": {
+  "name": "激流",
+  "desc": "恢复之水洗刷一名友方目标，为其恢复600%法术强度点生命值，并在18内额外恢复点生命值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "18 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_riptide.jpg"
+ },
+ "53390": {
+  "name": "潮汐奔涌",
+  "desc": "施放激流会获得1层潮汐奔涌。潮汐奔涌使你的下一个治疗波或治疗链的施法时间缩短20%。\r\n\r\n最多可积攒53390U层。",
+  "castTime": "瞬发",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_tidalwaves.jpg"
+ },
+ "73685": {
+  "name": "生命释放",
+  "desc": "释放生命的元素力量，为一个友方目标恢复1220%法术强度点生命值。\r\n\r\n你的下一个激流、治疗链或治疗波的治疗效果提高25%，且施法时间缩短30%。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_life.jpg"
+ },
+ "77472": {
+  "name": "治疗波",
+  "desc": "高效的治疗能量波，为一名友方目标恢复1501%法术强度点生命值。",
+  "castTime": "2 秒施法",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_healingwavelesser.jpg"
+ },
+ "98008": {
+  "name": "灵魂链接图腾",
+  "desc": "在目标位置召唤一个图腾，持续6，使98007a1码范围内的所有小队或团队成员受到的伤害降低10%。受到影响的所有玩家的生命值会立即平均分配，此后每隔98017t1秒也会重新平均分配一次生命值。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritlink.jpg"
+ },
+ "260878": {
+  "name": "幽灵狼",
+  "desc": "当变形为幽魂之狼形态时，每过260882t1秒，你的移动速度就会提高5%，伤害减免提高5%，最多叠加260881u次。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_lonewolf.jpg"
+ },
+ "355580": {
+  "name": "静电力场图腾",
+  "desc": "在目标位置召唤一个相当于你生命值%的图腾，持续6，产生一个电能之环，让敌人无法穿过。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_stormtotem.jpg"
+ },
+ "378075": {
+  "name": "雷霆之爪",
+  "desc": "幽魂之狼会移除诱捕效果，且在前3内，你的移动速度额外提高%。每秒只能触发一次。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_longevity.jpg"
+ },
+ "382021": {
+  "name": "大地生命武器",
+  "desc": "为你的武器注入大地元素的能量，持续3600。使你的激流、治疗波和治疗链的治疗效果有%的几率在目标身上触发大地生命效果，在6内恢复382024o1点生命值。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_giftearthmother.jpg"
+ },
+ "382197": {
+  "name": "先祖狼魂亲和",
+  "desc": "施放净化灵魂、风剪、净化术和图腾不再会取消幽魂之狼效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_beastmaster_wolf.jpg"
+ },
+ "443425": {
+  "name": "灵魂行者之势",
+  "desc": "使用带有施法时间的法术会使灵魂行者的恩赐和灵魂行者的神盾的持续时间延长0秒，最多可延长0秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritwalkersgrace.jpg"
+ },
+ "443445": {
+  "name": "例行交流",
+  "desc": "闪电箭、熔岩爆裂、烈焰震击、流电炽焰和闪电链有%的几率在你身边召唤一个先祖，持续8。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_undyingstrength.jpg"
+ },
+ "1267068": {
+  "name": "风暴涌流图腾",
+  "desc": "在你的脚下召唤一个图腾，立即为1名受伤的盟友恢复点生命值，且每1267765t1秒额外为52042A1码范围内的1名受伤盟友恢复点生命值，持续。",
   "castTime": "瞬发"
  }
 }
