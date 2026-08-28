@@ -124,6 +124,15 @@
   "cooldown": "1 秒冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_feint.jpg"
  },
+ "845": {
+  "name": "顺劈斩",
+  "desc": "横扫你面前的所有敌人，造成232.8%攻击强度点物理伤害。超过5个目标后伤害递减。\r\n\r\n施加撕裂效果于所有目标",
+  "cost": "200 怒气",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "cooldown": "4.5 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_cleave.jpg"
+ },
  "853": {
   "name": "制裁之锤",
   "desc": "使目标昏迷6。",
@@ -3772,6 +3781,12 @@
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ancestralguardian.jpg"
  },
+ "384361": {
+  "name": "血涌",
+  "desc": "撕裂造成的伤害有几率产生0点怒气。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodsurge.jpg"
+ },
  "385060": {
   "name": "奥丁之怒",
   "desc": "释放你的力量，造成点物理伤害，并在4内对385060A2码范围内的所有敌人额外造成385060o2点流血伤害。目标超过8个时造成的伤害降低。\r\n\r\n使你进入激怒状态，产生20点怒气。",
@@ -5899,6 +5914,11 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_endlessrage.jpg"
  },
+ "1271926": {
+  "name": "战场急救",
+  "desc": "受到的治疗效果提高%，所有自我治疗效果额外提高%。",
+  "castTime": "瞬发"
+ },
  "1272099": {
   "name": "血溅十方",
   "desc": "狂野怒火使你的宠物撕咬目标，使目标流血，12内造成321538o1点伤害。",
@@ -6138,24 +6158,152 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "845": {
-  "name": "顺劈斩",
-  "desc": "横扫你面前的所有敌人，造成232.8%攻击强度点物理伤害。超过5个目标后伤害递减。\r\n\r\n施加撕裂效果于所有目标",
-  "cost": "200 怒气",
+ "363534": {
+  "name": "回溯",
+  "desc": "回溯码内所有盟友此前秒中受到的所有伤害的0%，至少治疗点生命值。\r\n\r\n不在团队中时，治疗量提高%。",
   "castTime": "瞬发",
-  "range": "5 码",
-  "cooldown": "4.5 秒冷却",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_cleave.jpg"
+  "range": "40 码",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_rewind.jpg"
  },
- "384361": {
-  "name": "血涌",
-  "desc": "撕裂造成的伤害有几率产生0点怒气。",
+ "33206": {
+  "name": "痛苦压制",
+  "desc": "使一个友方目标受到的所有伤害降低40%，持续8。昏迷时仍可施放。",
   "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodsurge.jpg"
+  "range": "40 码",
+  "cooldown": "1.5 秒冷却",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_painsupression.jpg"
  },
- "1271926": {
-  "name": "战场急救",
-  "desc": "受到的治疗效果提高%，所有自我治疗效果额外提高%。",
+ "64843": {
+  "name": "神圣赞美诗",
+  "desc": "在5内为64844A1码范围内的所有小队或团队成员恢复点生命值。每次治疗都会使所有目标受到的治疗提高4%，持续15，此效果可叠加。\r\n\r\n在引导神圣赞美诗期间，你获得守护之魂。\r\n\r\n目标超过个时治疗效果降低。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "3 分钟冷却",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinehymn.jpg"
+ },
+ "364342": {
+  "name": "青铜龙的祝福",
+  "desc": "编织时间线，使小队和团队所有成员的主要移动技能的冷却时间缩短%，持续3600。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "15 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_blessingofthebronze.jpg"
+ },
+ "364343": {
+  "name": "回响",
+  "desc": "用时光能量封裹一名盟友，为其恢复点生命值，并使你下一个治疗法术对该盟友额外施放一次，治疗量为正常的%。精华法术无法回响。",
+  "cost": "2 精华",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_echo.jpg"
+ },
+ "366155": {
+  "name": "逆转",
+  "desc": "逆转一名盟友的伤势，立即为其恢复前秒内受到伤害的%，并在12内为其恢复点生命值。\r\n\r\n当逆转的治疗爆击时，其持续时间延长2秒，最多延长秒。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_reversion.jpg"
+ },
+ "369990": {
+  "name": "上古之火",
+  "desc": "使用翡翠之花或青翠之拥治疗你自己会使你下一个活化烈焰的施法时间缩短%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_mote_fire01.jpg"
+ },
+ "370537": {
+  "name": "静滞",
+  "desc": "复制你接下来的0个有益法术，将其存入一道时空谜锁。你可以在秒内随时重新激活静滞，快速释放出其中的魔法。",
+  "castTime": "瞬发",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stasis.jpg"
+ },
+ "370960": {
+  "name": "翡翠交融",
+  "desc": "沟通翡翠梦境，每秒恢复%的生命值和%的法力值，持续5。过量治疗会转移到370984r码内一名受伤的盟友身上。\r\n\r\n可以在昏迷、迷惑、瘫痪或沉默时施放。",
+  "castTime": "瞬发",
+  "cooldown": "3 分钟冷却",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_green_01.jpg"
+ },
+ "372527": {
+  "name": "时光之主",
+  "desc": "回响复制治疗量提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_innatemagic4.jpg"
+ },
+ "373270": {
+  "name": "缚誓生命",
+  "desc": "青翠之拥会暂时将你的生命与一名盟友联结在一起，使你对你们其中一人产生治疗效果时，该效果可以让另一名伙伴获得%的治疗。持续8。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_hoverred.jpg"
+ },
+ "374346": {
+  "name": "震魂摄魄",
+  "desc": "压迫怒吼从每个敌人身上移除个激怒效果，冷却时间缩短0秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_oppressingroar2.jpg"
+ },
+ "374348": {
+  "name": "新生光焰",
+  "desc": "黑曜鳞片用新生光焰环绕着你，将所阻挡伤害的%转化为治疗效果，持续8。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_masterylifebinder_red.jpg"
+ },
+ "376164": {
+  "name": "本源奥秘",
+  "desc": "你造成的魔法伤害提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_studentofmagic.jpg"
+ },
+ "378196": {
+  "name": "黄金时刻",
+  "desc": "逆转会立即恢复目标在最近秒内所受伤害的%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_armor_waistoftime_d_01.jpg"
+ },
+ "406732": {
+  "name": "空间悖论",
+  "desc": "为你和最近的友方治疗者唤起悖论，使你们能够在移动时施法，并使大部分法术的射程提高%，持续10。\r\n\r\n如果你的目标不是治疗者，则会影响407497A1码内最近的治疗者。",
+  "castTime": "瞬发",
+  "range": "60 码",
+  "cooldown": "3 分钟冷却",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stretchtime.jpg"
+ },
+ "443264": {
+  "name": "泰坦之赐",
+  "desc": "精华迸发使你下一个精华技能的效果提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg"
+ },
+ "444088": {
+  "name": "吞噬烈焰",
+  "desc": "裂解造成的伤害会消耗受到伤害的敌人身上0.1秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。\r\n\r\n葬火造成的伤害会消耗受到伤害的敌人身上0秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowflames_wave.jpg"
+ },
+ "444322": {
+  "name": "生命烬火",
+  "desc": "黑曜鳞片还会施加给目标或附近个受伤的盟友，产生%的效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_cinderbloom_petal.jpg"
+ },
+ "1256581": {
+  "name": "麦琳瑟拉的祝福",
+  "desc": "从你的目标处绽放生命之花，为其和码内最多名其他盟友治疗点生命值。如果附近没有受伤的盟友，绽放可能会多次治疗你的主要目标。",
+  "castTime": "瞬发"
+ },
+ "1265993": {
+  "name": "精华之泉",
+  "desc": "火焰吐息有%的几率产生精华迸发。",
   "castTime": "瞬发"
  }
 }
