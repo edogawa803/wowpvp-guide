@@ -131,7 +131,7 @@ C4DAAAAAAAAAAAAAAAAAAAAAAMstMzyMzMbYG0MjZAAAMAgZmpZZZZGAI2AAYBmZG2sMzMzyMGzDMzMD
 
 ④当【奥术涌动】<3秒时，不要用【奥术弹幕】清除【齐射】，除非能击杀
 
-⑤【奥术之魂】时，只打【奥术飞弹】，其他技能都夹断
+⑤【奥术之魂】时，只打【奥术弹幕】，其他技能都夹断
 
 （2）45秒【大法师之触】小爆发
 
