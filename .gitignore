@@ -28,3 +28,5 @@ scripts/fetch*.log
 scripts/resolve*.log
 data/comments/
 .tmp/
+.feishu-*
+.tmp/
