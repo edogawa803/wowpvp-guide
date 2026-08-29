@@ -13,7 +13,7 @@ order: 30
 
 1. 天赋：塑焰
 
-![天赋](/public/uploads/talents/evoker-preservation-talents.jpg)
+![天赋](/uploads/talents/evoker-preservation-talents.jpg)
 
 ```Plain Text
 CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDAMmBWALgZYCZzwmhBwMDD
@@ -152,7 +152,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 
 高效释放1段蓄力：选项-战斗-蓄力法术（按下后放开），按一下红绿喷然后松开按键，自动1段蓄力
 
-![蓄力设置](/public/uploads/position/evoker-preservation-01.jpg)
+![蓄力设置](/uploads/position/evoker-preservation-01.jpg)
 
 常用连招：
 
@@ -464,7 +464,7 @@ B.解控
 
 A.梦游：
 
-![黑曜之勇](/public/uploads/talents/evoker-preservation-pvp-talent.jpg)
+![黑曜之勇](/uploads/talents/evoker-preservation-pvp-talent.jpg)
 
 \>无CD，搭配PVP天赋盾墙免打断沉默，非常强势的连控
 
