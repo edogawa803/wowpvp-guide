@@ -3,7 +3,7 @@ title: "痛苦术士"
 classId: "warlock"
 specId: "affliction"
 role: "dps"
-updated: 2026-08-27
+updated: 2026-08-30
 order: 24
 ---
 
@@ -290,7 +290,7 @@ CkQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAmZWsZmZxMAwYbZgBMBzwWghtBAAgZAAAMzMzM
 
 1. 致死驱散
 
-狗进攻驱散：法师的【操控时间】、火法燃烧期的【炽热连击】、毁灭术【爆燃】、暗牧【能量灌注】、猎人【主人的召唤】、萨满【嗜血】、骑士各种祝福
+狗进攻驱散：法师的【操控时间】、火法燃烧期的【炽热连击】、毁灭术【爆燃】、暗牧【能量灌注】、猎人【主人的召唤】、萨满【嗜血】、骑士各种祝福、牧师【精神控制】
 
 ```Plain Text
 /cast 吞噬魔法
