@@ -3,7 +3,7 @@ title: "恢复德鲁伊"
 classId: "druid"
 specId: "restoration"
 role: "healer"
-updated: 2026-08-27
+updated: 2026-08-29
 order: 31
 ---
 
@@ -12,225 +12,254 @@ order: 31
 ## 一、种族天赋
 
 1. 种族：暗夜
+2. 天赋：树奶（更高的大树覆盖率，铁木树皮作为急救爆发治疗）
 
-2. 天赋1：树奶（更高的大树覆盖率，铁木树皮作为急救爆发治疗）
-
-考虑到奶德数值不够，无论猫奶还是树奶，有化身都能抬血，没化身都抬不起来
-
-树奶的铁木树皮更强大，可以勉强对抗一些牛福的DPS爆发
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDc1OTdiM2JkMDQ1YzgwOWYxY2Q4ZjIxN2MyODIxMGVfNjk0YWM0OGI3NjUzMDEzYWZmNmZlYTA5YzZlNzM0OGJfSUQ6NzY0MzM4MTAyMzM2MzQzNTQ4MV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+![奶德天赋树](/uploads/talents/druid-restoration-talents.jpg)
 
 ```Plain Text
-CkGAAAAAAAAAAAAAAAAAAAAAAMMmZjZMzMmlxMjxsxsYbGAAAAAAAAAAsMDZzMmmZmZwsZmZmZxgBAAAAgBAwA22GLYamZZAAACYBmZGmxGoZAwMDAYA
+CkGAAAAAAAAAAAAAAAAAAAAAAMMmZBjxMzsMmZMmNmNbzAAAAAAAAAAglZIbmx0MzMwsZmZmZxgZAAAAAMAAGw22YBTzMLDAAQALMm5BGmxGoZAwMDAYA
 ```
 
+（1）左侧天赋：
 
-左侧：根据队友阵容（是否有羊递减控制），9-1选择[夺魂咆哮]或者[蛮力猛击]
+①根据队友阵容（是否有羊递减控制），选择【夺魂咆哮】或者【蛮力猛击】
 
-敌方双近战，7-7选择[群体缠绕]，反之[乌索克旋风]，或者看阵容
+②敌方双近战，7-7选择【群体缠绕】，反之【乌索克旋风】，或者看队友有没有定身
 
-右侧：无变化
+（2）右侧天赋：
 
-PVP天赋：打双菜刀[森林守护者]可以换[解缠]
+①面对盗贼、火法、迪凯，由于对面有【烟雾弹】【冰墙】【死亡之握】，【赋新源生】换【宁静】多一张卡视野急救牌
+
+②单排不考虑回蓝，【变形大师】换成【跃动活力】
+
+（3）PVP天赋：常驻【万物复苏】【森林守护者】
+
+①没有特殊需求就选【解缠】
+
+②队友是点控爆发阵容，选【欧恩哈拉的召唤】
+
+③队友双远法刀，可以选【高天狂风】
 
 ## 二、套装属性
 
-1. 精通>全能（无印记25%）>急速（13%~15%，读条吹<1.5秒）
+1. 精通>全能>=15%急速（读条旋风<1.5秒）
 
-*主精通，急速达到13%~15%（读条吹<1.5秒，有小野心1秒读条）
+\*主精通，急速达到15%（读条吹<1.5秒，有小野心1秒读条）
 
-2. 套装：只要手+腿
+1. 套装：四件套不要胸（都是精通，胸精通最少），大全能小精通胚子
 
-3. 美化：奥纹内衬
+\*以下特殊攻略写在暴雪削弱/修复之前，注意时效\*
 
-4. 宝石：感知鸡血石，无瑕迅捷紫晶（精通急速）
+\*S2团本烈毒之渊尾王掉落特效装，在PVP场内是67%效果（PTR）
 
-5. 附魔：
+PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NPC购买贴膜【征服者的恶毒清漆】
+
+奶德——皮甲头急速特效，可以做胚子
+
+1. 散件：工程精通鞋子，制造业全能精通护腕（美化）+披风（美化）+2个急速精通戒指，其他部位全能精通制造业
+2. 美化：奥纹内衬（护腕+披风）
+3. 宝石：感知鸡血石，无瑕迅捷紫晶（精通急速）
+4. 附魔：
 
 附魔头盔 - 强化加速祝福
-
 附魔护肩 - 埃基尔松的迅捷
-
 附魔胸甲 - 魔导师印记
-
 奥纹魔线
-
-附魔靴子 - 莎拉达希尔之根（伤害触发美化，提升美化覆盖率）
-
+附魔靴子 - 远行者的狩猎
 附魔戒指 - 祖尔金的精通
-
 武器：附魔武器 - 朗多雷之锐
 
 ## 三、核心机制
 
-（0）机制理解
+1. 【精通：相生】
 
-A.精通：更多HOT=更多精通=更高治疗量
+游戏内置天赋页面搜“精通：相生”理解机制，奶德需要保持3个HOT以上来保持精通
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZGRiY2Y0MGQwZDZhNzVhOGZlYmY2ZmJmYzAxNjdjZGZfNTZjMzgyZWIxZDVmNzliOWE3OWQ5NzExMThlMzQwNTdfSUQ6NzYxMzMwNzUxNzI0Mzg1Mzc5Ml8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+1. 【迅捷治愈】
 
-B.迅捷治愈（以下简称小迅捷）：奶德的所有联动都在迅捷上
+游戏内置天赋页面搜“迅捷治愈”理解机制
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OWI1YzM1ZmI0OTNkN2Q0YTJjYmY1YzcyODc1YzlhZmRfYjBiMDZlMTJkMTI5MjYyZTA1MmE0N2VjNWIxNDAzMGZfSUQ6NzYxMzMwOTEzMTQyMzk2MDAyOF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+最核心的联动是【丛林之魂】和【永茂】，奶德最强加血技能
 
-C.野性成长：PVP本来不用，但是树德英雄天赋有联动，野性成长能刷大树CD，凑合过
+天赋出【欣欣向荣】后，【迅捷治愈】吞噬HOT的优先级为：【愈合】>【野性成长】>【回春术】>【萌芽】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MzJiYmZmYTgyODRhMWQ1M2JlNjJmYjU4YTUwNGJmM2ZfOGQ5ZDZiNzA5YmVhODA2MWQyY2RlYzYyNGFhYTdkNmFfSUQ6NzYxMzMxMjg3NzUzNzg1NjQ1Nl8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+1. 【野性成长】
 
-D.大小大树：大树的覆盖率奇高，法师克星
+游戏内置天赋页面搜“野性成长”理解机制
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTM4OTU0MDc0YjM4ZDY2Zjc1OTIxNmMwM2M2ZmE4NDFfNjViMGM4YTViNWVjZTJjYzVlNDBlMjI5M2EzMjY3NzlfSUQ6NzYxMzMxMzIzNDUwMjExMDQyOV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+最核心的机制是【万物复苏】【林莽卫士】，缺点是蓝耗，有血线压力时使用
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YWY0ZGM3ZGU4N2ZhYTZiOWQwZGJkZDgwNzA2YmIyN2VfNWIwYTI3YmVlOGZjMjEzNDNiYjRkNWUyYzI1ZDViOTFfSUQ6NzYxMzQxNTI3NjEyNTcwMzEyOV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+1. 【化身：生命之树】
 
-E.大小野心：攻防转换高手，双野性灵活参与进攻（晕/吹），和防守（熊），注意小野心触发方式：星涌、斜掠、狂暴回复
+游戏内置天赋页面搜“生命之树”理解机制
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDEwYWQzZWQ1MzRhZDE2ODcwNDk2YTIxYTQ2ZTgwOWRfM2I4NTM4NjZmZWM3MjY4YWE5MmY3Y2IwMDg2ODc3ZjBfSUQ6NzYxMzQxNTMyMjQwOTgzMTYyMF8xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+核心联动【森林再生】，奶德的核心爆发技能，还能省蓝
+
+1. 【野性之心】/【德鲁伊长者之唤】
+
+奶德特色变形类天赋，攻防转换高手，灵活参与进攻（更多的晕和更快的【旋风】），注意【德鲁伊长者之唤】触发方式：星涌、斜掠、狂暴回复
+
+1. HOT补偿机制：HOT剩余25%图标高亮时，补HOT不会损失，而且能触发一次【最终绽放】
+
+1. S2套装机制
+
+2件套：回春术有15%的几率触发源生，自然迅捷有100%的几率触发源生，使你的所有持续治疗效果提高7%，持续8秒。该效果可重叠。
+
+4件套：自然迅捷、宁静和万灵之召有100%的几率赋予源生，并且源生的持续时间延长4秒。
+
+引入【源生】增疗BUFF，全专精最强PVP套装之一（跟火法并列第一），相当于提升15%以上全局治疗
 
 ## 四、加血手法
 
-1. 技能优先级
+（1）战前准备
 
-（1）稳血
+①保持【野性印记】
 
-A.保持HOT：生命绽放>回春*2>野性成长>星涌>愈合
+②给挨打目标保持【共生关系】
 
-*回春：小迅捷、大树都给回春增疗，建议起手大树形态下保持迅捷回春+回春
+（2）稳血线
 
-*生命绽放：1个GCD上3个BUFF，防驱散之神
+①保持挨打目标【生命绽放】
 
-*星涌：加快HOT生效速度，PVP天赋，同时触发小野性之心（更快的旋风读条）
+②保持【回春术】+萌芽【回春术】
 
-*PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低，愈合HOT只为多1层精通
+a.【化身：生命之树】能增强【回春术】，多保持大树下的回春
 
-*奶德巅峰是稳血核心，丛林之魂消耗后触发巅峰，择机消耗丛林
+b.【丛林之魂】优先给【回春术】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=N2JlNmMwOTlkZDI4YjQ3NmM2MjI3YzZlYWIwOTM3MjJfODk0NWRhN2UwN2ZjN2MzYjI1MzlhNDBlZjJiYzI2YjVfSUQ6NzYxNTA4MjMxMDYxNDE0MTg5MV8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+c.尽可能不要用小【回春术】覆盖大【回春术】
 
-B.卡CD小迅捷，丛林之魂的消耗：
+③【迅捷治愈】：需要急救时
 
-b1.没有读条环境，回春（PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低，永远不给单愈合）
+a.迅捷治愈吞噬HOT优先级：【愈合】>【野性成长】>【回春术】>【萌芽】
 
-b2.有读条环境，单目标-读条愈合+回春-回春有能吃到丛林60%加成
+b.迅捷治愈触发的【永茂】是一个40码无视视野的AOE治疗效果，假设A挨打，B有【生命绽放】，C有【愈合】，AC都离B40码范围，AC都卡B视角，那么对ABC任何一个人使用【迅捷治愈】，AC都能吃到【永茂】治疗
 
-b4.小迅捷卡CD用，但是丛林之魂可以等等，在血量<80%再用回春消耗，触发巅峰3回血
+\*可以穿透【烟雾弹】或者【冰墙】，非常强大
 
+c.迅捷治愈触发【丛林之魂】，建议规划如下
 
-C.变猫横扫：满HOT之后，可以选择变猫横扫
+c1.没有读条环境，给【回春术】
 
-c1.横扫会延长HOT时间，即使没有攻击目标（柱子后面空扫）
+c2.有读条环境，读条【愈合】+【回春术】可以同时吃到【丛林之魂】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODM5YjFiNjAyNDBkN2VhNjMzZTVlYzJhYjgyZGMzNmFfNzY1ZjA5ZmU4ZmFlMDZkMjEwYzk0MDI1YTZlYmVlZDhfSUQ6NzYxNTg5NjQ5MjQzNjM2MDE0MF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
+c3.急救时，出【过度生长】天赋，【迅捷治愈】-【自然迅捷】-【愈合】
 
-c2.有小野心的情况下，空扫也攒豆
+④【野性成长】：有血线压力时
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjE4NTY1ZGMyNTRhM2MyNzcyMDI3NWYyMDQ2MDE0MWRfYTJjMmM1MThjODYzY2QzOWE2ZDI0NDNmMTUyMDJlNjJfSUQ6NzYxNTg5ODgzMTQwNzMyMDAyN18xNzg0Njk3ODAwOjE3ODQ3ODQyMDBfVjM)
+⑤【愈合】：触发【清晰预兆】
 
-c3.能打到人/宠物最好，攒豆给下一次五星肾
+a.注意读条机会，如果吃到远程打断，就没必要用，因为【化身：生命之树】期间可以瞬发
 
-c4.柱子后面空扫，甚至可以脱战进潜行，多一次偷袭
+b.可以在柱子后面，对自己释放，预铺
 
+⑥【星涌术】：PVP天赋，联动【森林守护者】加快HOT生效速度，同时能触发【德鲁伊长者之唤】
 
-D.起手示范：
+⑦【斜掠】：赞星+变猫解减速+触发【德鲁伊长者之唤】，需要摆脱或者控制时使用
 
->开场倒数1秒，预判挨打目标，愈合（倒数）-绽放-小迅捷（偷一次小迅捷，更快触发森林再生，起手多一次丛林之魂）
+\*丝滑释放星涌、斜掠方案
 
->潜行疾跑找机会斜掠，或者找个好位置起身读条吹风\开大树，取决于阵容策略
-
->斜掠-横扫-择机选择夺魂咆哮\蛮力猛击\野性狂乱猫肾-读条\瞬发吹风
-
->变大树开始铺回春-小迅捷-回春-野性成长-愤怒*n
-
->星涌\斜掠触发小野心，横扫赞星等下一轮猫肾
-
-
-（3）控制与伤害
-
-A.起手控制：斜掠（触发小野心）-横扫-咆哮*（可选）-旋风
-
-B.盘中控制：星涌（触发小野心）-变豹子横扫（赞星+延长HOT）-野性冲锋5星割裂-横扫*2-咆哮*（可选）-旋风
-
-C.盘中控制2：任意目标猫形态野性狂乱（大野心）-野性冲锋5星割裂-横扫*2-咆哮*（可选）-旋风
-
-D.出拍晕也可以双控，放弃咆哮控制把羊递减给队友
-
-E.奶德打伤害就是野性狂乱+5星割裂
-
-
-2. 丝滑小连招
-
-（1）~~读条愈合+小迅捷：愈合读条按小迅捷，愈合能吃到所有小迅捷加成~~
-
-PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGNmNzNkYmQ1OGE0NzBiOTlhYTg1MWZkNGFiYTAxZThfN2VjZTY0NmY3ZWM2Mjg2ZTkyNWU0YjkyMDllMzYxOGNfSUQ6NzYxMTA4ODg3ODEyNDI0MDA3N18xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-（2）小迅捷+读条愈合+回春：回春有能吃到丛林60%加成
-
-小迅捷，愈合接序列绽放，可以让绽放炸在新目标上，用于有读条环境的救急
-
-（3）满HOT后（绽放+双回春+成长+愈合），星涌触发小野心，变豹子柱子后面横扫=延长HOT时间+被动攒豆
-
-（4）瞬发旋风，我采用的方案是鼠标侧键单独绑自然迅捷，alt123框体123旋风
-
-（5）目标的敌对目标星涌，丝滑星涌
-
-（6）战斗中隐遁潜行，非战斗潜行，潜行中最近目标偷袭
-
-（7）其他形态取消形态（大树除外），飞队友1
-
-（8）他形态变豹子冲锋框体1，潜行偷袭，非潜行肾击
-
-（9）丝滑影遁、潜行、冲锋+斜掠宏
-
-（10）取消形态：更加快速解的定身\避免被休眠，可以直接绑在框体旋风里面
-
->人形态减速-变熊解一次-取消变熊再解一次
-
-（11）打开自动瞄准，斜掠最近目标变猫\触发小野心
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MWM4NDAyMmU2YjE3MGNkNWFiNTFmMmI0Yzk4M2JlNzhfM2EyM2NiZjVkZjI2YmE2YzA0NGMyOGZkN2M2N2IwMjFfSUQ6NzYxMzQyNTI4ODI5MDA5NDMwNF8xNzg0Njk3ODAxOjE3ODQ3ODQyMDFfVjM)
-
-（12）飞树人宏
-
->用野性成长\小迅捷招树人，被DK拉的空中，飞树人回去
-
->再被拉野性咆哮\狂奔怒吼变熊
-
->高低地地图，树人放上面，跳下去飞上来
-
-（13）变身不取消宏：德的变形技能如果连按会取消变形，建议都做宏
-### 宏
-
-```Plain Text
-#showtooltips 野性成长
-/cast [@player] 激活
-/cast 野性成长
-/cqs
-```
+系统-战斗-开启动作瞄准
 
 ```Plain Text
 #showtooltips
-/castsequence [@targettarget,harm][] 星涌术
+/cast [@targettarget,harm][] 星涌术
 ```
 
-```Plain Text
-#showtooltips 
-/cast 自然迅捷
-/cast 愈合
-```
+起手示范：
 
-```Plain Text
-#showtooltip
-/stopcasting
-/cast 影遁
-```
+①开场倒数1秒，预判挨打目标，【愈合】-【绽放】-【回春术】
+
+②【潜行】找机会【斜掠】，或者找个好位置【化身：生命之树】开始铺HOT，取决于阵容策略
+
+（3）急救
+
+①【迅捷治愈】：联动【永茂】本身就是一口急救
+
+a.如果3个人都没有【生命绽放】，先补【生命绽放】，触发【永茂】
+
+b.如果挨打目标没有可以吞噬的HOT，【野性成长】+【迅捷治愈】+【回春术】
+
+c.如果情况很紧急没GCD补HOT，直接【自然迅捷】+【愈合】
+
+②【自然迅捷】：联动【过度生长】，非常强大的急救技能
+
+a.目标身上没有HOT，直接【自然迅捷】+【愈合】+【迅捷治愈】
+
+b.目标身上有HOT，可以【迅捷治愈】+【自然迅捷】+【愈合】
 
 ```Plain Text
 #showtooltips
-/castsequence [@targettarget,harm][] reset=6 星涌术,愤怒,愤怒,愤怒,愤怒,愤怒
+/castsequence reset=5 自然迅捷，愈合
 ```
+
+③【铁木树皮】：联动【林地仙灵】【繁茂合成】，奶德版本的“牺牲祝福”，用在敌方爆发/自己被控之前，树德的铁皮非常强大，召唤的树妖治疗甚至可以穿透烟雾弹
+
+④【宁静】：奶德一张吃位置的急救牌，通常在远距离柱子后面使用，在面对盗贼、法师、迪凯或者双远队伍时很好用
+
+⑤【化身：生命之树】：奶德神级大招，加血+省蓝+增强控制能力+免疫变形，联动【塞纳留斯的指引】【森林再生】【梦境掌控】，覆盖率极高
+
+a.大树期间先铺【回春】、【野性成长】，效果高耗蓝少，铺满hot再根据血量【愈合】
+
+b.大树期间【迅捷治愈】不要停，联动【塞纳留斯的指引】【森林再生】，刷大树cd，攒被动大树
+
+c.卡cd小迅捷触发被动大树，优先级跟大树一样
+
+d.大树期间，血线稳，直接瞬发【星涌术】【愤怒】打人回蓝+续HOT
+
+（4）自保
+
+①点爆转火型
+
+常见于VS迪凯或者盗贼的对局，敌方两个DPS爆发全开，希望在【绞袭】【肾击】里秒杀
+
+a.一旦识别出关键爆发【冰霜巨龙之怒】、【燃烧】甚至可能有鸟德【化身：艾露恩之眷】或者增强萨的【升腾】
+
+不要犹豫，直接【角斗士的勋章】+【铁木树皮】+拉开距离，单【树皮术】是扛不住的
+
+b.最好的方法还是足够的预判和预铺
+
+b1.先保持距离，给自己预判足够反应时间
+
+如何预判？
+
+b11 看对方的走位，己方递减，比如贼X，队友才吃完晕，盗贼往你这边靠，大概率是要晕你转
+
+b12 借助插件sarena看敌方目标，近战的转火是要切目标的，很少有人看A打B（最多控B）
+
+![sarena插件](/uploads/position/druid-restoration-01.jpg)
+
+b2.利用【防护愈合】，提前给自己铺【愈合】，既方便【迅捷治愈】也能提供8%减伤
+
+b3.如果是面对迪凯就先卡柱子，被【死亡之握】时，飞自己树人，再次被【死亡之握】在空中【狂奔怒吼】/【惊魂咆哮】变熊
+
+飞树人宏
+
+```Plain Text
+#showtooltips
+/cancelform [stance: 1/2/3]!
+/tar 树人
+/cast 野性冲锋
+/targetlasttarget
+```
+
+b4.如果是面对盗贼，看对面动向距离，提前变熊
+
+c.能转火你的近战基本上都是90秒的大伤害，把【角斗士的勋章】+【铁木树皮】留给大爆发，另一波小爆发再交【树皮术】+【狂暴回复】
+
+②持续分压型
+
+常见于VS带惩戒、浩劫的双近战，敌方没挨打的DPS可能来采取分压战术，规避一些AOE伤害
+
+a.把【生命绽放】和【愈合】给自己，依靠【解缠】【防护愈合】来增加拉扯能力
+
+b.往后带位置，既要卡住对方治疗视野，又要让己方远程可以帮你拆火
+
+c.击晕/沉默时根据敌方爆发技能来选择【树皮术】+【狂暴回复】还是【铁木树皮】
+
+d.利用【惊魂咆哮】/【蛮力猛击】，以及【隐遁】+【斜掠】来拆火敌方爆发
+
+战斗中隐遁潜行，非战斗潜行，潜行中最近目标偷袭
 
 ```Plain Text
 #showtooltips [nostealth]影遁;[stealth]斜掠
@@ -241,13 +270,143 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 /targetlasttarget
 ```
 
+d.利用【野性冲锋】队友、原地变鹿跳来风筝敌方
+
+其他形态取消形态（大树除外），飞队友1
+
 ```Plain Text
 #showtooltip
 /cancelform [form:2/3]
 /cast [@party1] 野性冲锋
 ```
 
-```Bash
+其他形态变旅行形态，前跳
+
+```Plain Text
+#showtooltips 乌索尔旋风
+/cast [stance: 0/1/2/3/4] !旅行形态(变形)
+/cast 野性冲锋
+```
+
+e.利用变形解定身效果来拉扯敌方
+
+利用【夺魂咆哮】【狂奔怒吼】【急奔】和近战范围敌人【斜掠】快速变身
+
+然后用取消形态宏再一次解除减速，人形态加血拉开距离
+
+取消变形宏
+
+```Plain Text
+/cancelform
+```
+
+\*挨打时最重要的是不要卡远程队友的视角，可以向后拉或者绕大圈去卡敌方治疗的视角
+
+（5）防御驱散
+
+以下技能可以作为“加血”的防御驱散：
+
+增强/元素萨：在保持足够距离不容易被转火时，驱散【烈焰震击】
+
+猎人：驱散【奇美拉钉刺】，奶德可以无限解减速，直接驱散自己身上的【奇美拉钉刺】
+
+踏风：【业报之触】
+
+鸟德：优先留CD驱散【精灵虫群】，其次在它开启化身时，驱散【阳炎术】
+
+法师：留驱散给各种控制，优先驱散羊，队友如果有打断，可以驱散【龙息术】
+
+痛苦术：驱散【鬼影缠身】；8层【痛楚】
+
+毁灭术：【怨毒】后，驱散【枯萎】；【浩劫】
+
+暗牧：【虚空形态】后，酌情驱散【暗言术：癫】
+
+（6）免控与解控
+
+A.免控
+
+治疗通过预判局势实现免控，让队伍防守更加稳固，可以投入更多GCD打进攻，从而获得胜利
+
+①各种形态：免疫【变形术】和【妖术】，当前版本奶德【生命之树】形态覆盖率太高，基本上不会有法师萨满浪费GCD去裸控奶德
+
+②【铁木树皮】：既是一张急救牌也是一张免控牌，在敌方开启大爆发，吃到硬控前交出，能有效实现免控，举例而言
+
+a.VS战惩龙，惩戒隔着30码骑马过来，明显是要丢【制裁之锤】，敌方战士已经【天神下凡】【巨人打击】，提前给挨打目标【铁木树皮】
+
+b.VS法师/术士，队友要追击，你得想办法换柱子，敌方毁灭术已经砸下【地狱火】，交出【铁木树皮】，利用位移技能换柱子
+
+③【隐遁】：奶德神级免控牌，没有GCD，强制无敌效果，可以说是更高配的【相位变换】
+
+敌方奶骑、牧师或者各种施法职业的控制，都可以用【隐遁】来躲
+
+```Plain Text
+#showtooltip
+/stopcasting
+/cast 影遁
+```
+
+④【野性冲锋】【台风】瞬发【纠缠根须】【乌索尔旋风】
+
+位移和击飞类技能，不让近战范围控制型的专精靠近你，比如牧师、近战职业，利用击飞和位移始终保持安全距离
+
+⑤【夺魂咆哮】/【旋风】
+
+对于奶德而言，控制也是一种“免控”+拆火
+
+a.奶骑骑马过来想【制裁之锤】，先【隐遁】规避，然后【夺魂咆哮】-【旋风】反控
+
+b.术士骑脸想读条控制，先【隐遁】规避，再尝试【旋风】拿预判，之后继续【旋风】反控
+
+c.天赋出【欧恩哈拉的召唤】可以实现【自然迅捷】+【旋风】
+
+\*瞬发旋风，我采用的方案是鼠标侧键单独绑自然迅捷，alt123框体123旋风
+
+B.解控
+
+（1）解控的难点在于时机，建议两种时机：
+
+①当你不解控交技能队友就要死，或者是队友的徽章要留给特殊技能如【烟雾弹】【绞袭】【沉默】等
+
+②当你吃到连续控制，都进入控制递减时，比如【肾击】+【致盲】/【胁迫】+【冰冻陷阱】，直接交章进行防守，同时还有时机参与进攻
+
+③具体打起来策略可能是多种多样的，最基础的原则是跟队友沟通好，错开防守牌，避免重复
+
+（2）解控技能：
+
+①【角斗士的勋章】：通常配合【铁木树皮】使用，如果用【铁木树皮】预判免控了，也可以配合【自然迅捷】+【愈合】+【迅捷治愈】使用
+
+（7）控制与伤害
+
+①2V1策略
+
+在VS一近一远的策略中，挨打的远程把敌方近战拖入后场
+
+择机使用【夺魂咆哮】【蛮力猛击】【割碎】【旋风】限制对面近战，解放己方DPS
+
+A.起手控制：【斜掠】（触发小野心）-【斜掠】攒星-【夺魂咆哮】【割碎】【蛮力猛击】（可选）-【旋风】（可选）
+
+B.盘中控制：【斜掠】变豹子【斜掠】攒5星-【野性冲锋】5星【割裂】-【旋风】
+
+C.盘中控制2：任意目标猫形态【野性之心】（【野性狂乱】）攒5星-【野性冲锋】5星【割裂】-【斜掠】\*2-【旋风】
+
+D.奶德出【蛮力猛击】，理论上可以【隐遁】【斜掠】A，【斜掠】【割碎】B，【蛮力猛击】C，实现3晕
+
+E.天赋出【欧恩哈拉的召唤】，直接【自然迅捷】+【旋风】
+
+阵容是以持续伤害/拆火为主的，比如恶魔术/狂暴战/法刀之类，迅捷吹多给没有徽章的敌方DPS爆发，挡住爆发
+
+阵容是以连控点爆发为主，敌方半血以下，迅捷吹给治疗，造成击杀
+
+②控奶策略
+
+控制方案同上
+
+己方进攻火热时，自己已经有控制递减或者敌方控制技能CD，果断先找个近战/挨打目标攒星，【野性冲锋】+【割裂】/【蛮力猛击】/【夺魂咆哮】控奶
+
+丝滑变豹子+【野性冲锋】+【割碎】/【斜掠】宏
+
+```Plain Text
 #showtooltip 野性冲锋
 /cast [nostance] 猎豹形态
 /cast [form:3] 猎豹形态
@@ -255,118 +414,118 @@ PVP里小迅捷永远给回春，愈合的HOT在PVP里数值太低太低太低
 /cast [form:2,@arena1] 野性冲锋
 /cast [form:2,@arena1,nostealth] 割碎
 /cast [form:2,@arena1,stealth] 斜掠
-/stopattack
 ```
 
-```Bash
+战斗中隐遁潜行，非战斗潜行，潜行中最近目标偷袭
+
+```Plain Text
 #showtooltips [nostealth]影遁;[stealth]斜掠
 /startattack [nostealth]
-/cast [nostealth,combat] 影遁
-/cast [nostealth,nocombat] !潜行
+/cast [nostealth,combat] 影遁;!潜行
 /cleartarget
-/cast [stealth]野性冲锋
 /cast [stealth]斜掠
 /targetlasttarget
 ```
 
-```Plain Text
-#showtooltip
-/cancelform
-/cast [@arena1] 旋风
-```
+③伤害
 
-```Plain Text
-#showtooltips
-/cancelform [stance: 1/2/3/4]!
-/cleartarget [exists]
-/target [@树人,noharm,nodead]
-/cast [noharm,exists,nodead] 野性冲锋
-/targetlasttarget
-```
-
-```Plain Text
-#showtooltips 
-/cast !熊形态(变形)
-```
-
-（2）急救与免控
-
-A.保持大树、小大树覆盖率
-
-a1.大树期间先铺，效果高耗蓝少，铺满hot在根据血量愈合
-
-a2.大树期间小迅捷不要停，为了刷大树cd，攒小大树
-
-a3.卡cd小迅捷触发小大树，优先级跟大树一样
-
-a4.大树期间，血线稳，直接瞬发星涌、愤怒打人回蓝+续HOT
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTkxYjM4OTU4NjQ5NmIxOGIzZTZmOTUyMzdmYzhkYzRfNjAwYTcwOGY4YmM3ZGUyMTgyM2E4ZmE1OTUyYjdhMjRfSUQ6NzYxNTA4NDcwMjE0Mzk1ODIzOF8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
-
-
-B.其他
-
->铁木树皮：奶德版牺牲，用在敌方爆发\自己被控之前，树德的铁皮非常强大，召唤的树妖可以穿透烟雾弹
-
->自然迅捷：通常给旋风做控制，~~实在不行给愈合，~~死都不给，给DPS拆火！
-
->宁静：择机在柱子后面读，超大治疗，也是破冰墙\烟雾弹的手段
-
-
-C.隐遁免控，当作牧师渐影用
-
-
-D.敌方上来控制，可以用瞬发吹来打断\反控
+奶德的大伤害就是猎豹形态下的【野性之心】，系统-战斗-开启动作瞄准，直接近战范围对着集火目标使用，然后用5星【割裂】去控制
 
 ## 五、位置
 
-*（待补充）*
+（1）柱子与空地
+
+①当你和敌方DPS保持远距离时（30码以上），柱子是最好的免控牌，尤其面对读条职业时比如法师、术士、龙、小德，柱子能帮你阻挡读条控制
+
+②当敌方近战DPS或者猎人距离你较近时，柱子并非最好的选择
+
+a.比如猎人的【胁迫】+【冰冻陷阱】连招，如果你在柱子里恰好卡住了队友暗牧或者恶魔术的视角，反而让你队友无法帮你破解猎人的控制，此时应该沿柱子外侧向后退，给队友破解连控的机会
+
+b.比如野德在你20码附近了，你刻意躲柱子，反而会让野德【野性冲锋】+【惊魂咆哮】+卡视角的【旋风】，不如给队友视角，让队友帮你打断
+
+③面对双近战时，保持30码距离在空地上也是不错的选择，把柱子留给你挨打的队友，让他有更多拉扯的空间
+
+总结一下，当和敌人保持远距离时，柱子是必需品
+
+当敌人靠近时，要么选择给队友视角让队友协防，要么告诉队友自己要换一个更远的柱子
+
+（2）距离
+
+①第一原则，在自己没有吃到控制或者双方均势时，尽可能保持30码以上的安全距离，稳住队友血线让队友打出更多进攻GCD是最高优先级
+
+奶德可以用【台风】【乌索尔旋风】（比如【旋风】战士+【乌索尔旋风】浪费他位移）【纠缠根须】来保持距离
+
+②无论对方是一近一远、双近战还是双远，总有一个人会离你更近，建议选择远离控制更多的那个敌方DPS
+
+a.比如VS贼法，选择远离法师
+
+b.VS战惩，选择远离惩戒
+
+c.VS法术，只能选择远离敌方挨打的DPS，同时找柱子卡那个骑脸的远程
+
+③如果队友打出优势，要进攻；又或者自己吃到了控制，进入控制真空期（比如从【冰冻陷阱】/【制裁之锤】/【致盲】中醒来），大胆拉近距离，交出自己的控制牌参与进攻
+
+（3）拉扯与换柱
+
+①实战中，位置永远是变换的，简单说就是敌进我退、敌跑我追，不断寻找合适的位置
+
+②在面对野猎组合、战死组合、贼X组合时，要尽可能回避被对面压在一个狭窄的空间，让对面不断打出连控，很容易打穿防守，这个时候要跟队友一起换柱子、绕大圈，“拉开距离”是第一要义
+
+③在面对双远时（假设你不是双远），没被打法系会来卡你位置，建议结合免控牌/控制牌果断换柱子，去到离敌方挨打远程最近的柱子，压缩双远的拉扯空间
+
+④加远程队友的血时，因为远程队友也会拉扯，导致会和你距离靠近，部分地图让他去另一个柱子跑，更多的地图你也要跟他一起跑甚至是带着他跑，你跑的方向就是他接下来要向后拉扯风筝的方向
+
+⑤加术士血时，绝大部分时候你要和他的法阵站在同一根柱子，保证他第一时间传送回来能加血
+
+\*在面对盗贼、野德和猎人时，尽可能治疗和术士、恶魔法阵成三角站位，术士顶出去拦截对面，法阵和治疗各选一个柱子（箱子），要保证治疗的位置既能加到术士血，也能加到法阵位置
 
 ## 六、致胜策略
 
-1. 对局思路
+1. 阵容解读
 
-（1）急救
+进场后第一时间分析敌我双方的阵容，思考维度如下：
 
+①我方获胜的方式是点控爆发还是总伤压制？
 
-（2）自保
+如果是点控爆发就要关注敌方治疗控制递减情况，尽可能连控；如果是总伤压制就尽可能做好免控，稳住队友血线做好驱散让队友出伤更舒服
 
->判断对面的阵容会转奶德，死瞎/贼法/贼暗/毁暗
+②我方被集火/击杀目标是谁？
 
->预先给自己铺愈合，在出柱子去干杂活
+这是治疗最需要识别的问题，你的防守牌是有限的，不可能两个DPS都保，一定留给那个容易被击杀的目标
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTVkZjYxOGY0ODc4NDhhMmEyYjcwYjgxYTE5MzhjMDJfMDU3NTUwOTQ5MTY4NzBhMjJlOTJjMTI0MTQ1MzIwZTVfSUQ6NzYxNjI2NTk0ODA4MTY1NDk3Ml8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+③敌方可能对我做出哪些控制？
 
->预判对面转火，提前变熊吃晕，如果没有被晕只是被贴，直接起身绽放-回春-小迅捷-回春，同时拉扯对方位置
+一是关注读条类和近距离范围的控制，通过位移+柱子+反控来规避
 
->根据对方爆发情况，选择交出[狂暴回复]还是[树皮]
+二是规划应对敌方的硬控，用免控和解控轮流应对，和队友的防守牌错开应对
 
->树皮应该是最后交，或者用来换45秒以上的大牌
+以奶德VS猎人为例，一个预想的规划如下：
 
->抗过晕之后，绽放-小迅捷（如有，否则回春）-回春，继续变熊拉扯距离
+a.起手【胁迫】-【冰冻陷阱】：先隐身等，尽可能和猎人拉开距离预铺高质量HOT硬吃
 
->或者手里有大树牌，吃完晕后直接交
+b.第二波【束缚射击】-【铁木树皮】
 
+c.第三波【胁迫】-【冰冻陷阱】，考虑【角斗士的勋章】
 
-**变熊可以通过释放[惊魂咆哮]、[狂奔怒吼]来实现
+……以此类推
 
+2. 防守
 
-？如何预判
+这是治疗的核心玩法，最重要的是和队友错开防守牌，尽可能避免重复
 
-**>>看对方的走位，己方递减，比如贼X，队友才吃完晕，盗贼往你这边靠，大概率是要晕你转
+场面是复杂的，由于拆火和风筝的存在，并非敌方开爆发，我方就开防守；有的时候敌方没开爆发，我方也得开防守；有的时候敌方爆发非常大，可能你和队友要同时交牌（比如【树皮术】+【铁木树皮】），没关系，避不开比交重复更重要
 
->>借助插件[ArenaTargeted]看敌方目标，近战的转火是要切目标的，很少有人看A打B（最多控B）
+奶德自己的防守牌总是以先交CD短为原则，【化身：生命之树】（没错化身CD更短）>【自然迅捷】>【铁木树皮】>【化身：生命之树】>【宁静】
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MGQxMjAwZWU0ODJlMTIxM2I3N2Q2NGZiYTkzOTIwOWNfZThlY2U0OGJjN2RmMTRkYTA0MTNhZDYxNTVkMTk2MTJfSUQ6NzYxNjI2NzE2NzU3NTExNjc1Ml8xNzg0Njk3ODAyOjE3ODQ3ODQyMDJfVjM)
+3. 进攻
 
+治疗通过三种方式参与进攻
 
-（3）控制
+①防御驱散，解除队友控制：现在版本失控可驱散提示很明显（蓝色边框），直接驱散
 
-A.自然迅捷+旋风：
+②控制：可以是给敌方DPS拆火/双控让己方DPS更舒服输出，也可以是直接连控治疗
 
->阵容是以持续伤害\拆火为主的，比如恶魔术\狂暴战\法刀之类，迅捷吹多给没有徽章的敌方DPS爆发，挡住爆发
-
->阵容是以连控点爆发为主，敌方半血以下，迅捷吹给治疗，造成击杀
+③打伤害/进攻驱散：在做好防守的前提下有富裕GCD，打伤害
 
 ## 七、对位技巧
 
