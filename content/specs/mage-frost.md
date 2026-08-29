@@ -3,7 +3,7 @@ title: "冰霜法师"
 classId: "mage"
 specId: "frost"
 role: "dps"
-updated: 2026-08-27
+updated: 2026-08-29
 order: 21
 ---
 
@@ -17,26 +17,14 @@ order: 21
 ![冰霜法师天赋树](/uploads/talents/mage-frost-talents.jpg)
 
 ```Plain Text
-CAEAAAAAAAAAAAAAAAAAAAAAAMmtlZWmZmZDzMxMMzMzMzsYmZGzYGAAAYmZmllZm2AAgFAAAwGAbLjZmBsMPgxMjFAAAmZBYmMmBMYA
+CAEAAAAAAAAAAAAAAAAAAAAAAMmtlZWmZmZDzMxMMzMzMzsYmZGzYGAAAYmZmllZm2AAgFAAAwGAbLjZmBsMjxMWWAAAYmFgZyYGAMA
 ```
 
-（1）左侧天赋：
+（1）左侧天赋：如果打动物园要风筝宠物，8-2【头脑风暴】换7-1【寒冰结界】
 
-①面对非盗贼、野德、战士，【强化闪现】可以换【闪光术】
+（2）右侧天赋：无
 
-②面对痛苦术时，【强化法术吸取】换成【强化解除诅咒】
-
-（2）右侧天赋：敌方是双远，难以AOE双目标，【碎冰】【碎裂寒冰】换【霜语者】【冰川之寒】
-
-（3）PVP天赋：
-
-①常驻【超强能量屏障】、【强化群体隐形】
-
-②面对近战且队友不是敏锐贼，出【积雪】多一张连控牌
-
-③面对双远，出【牧羊大师】
-
-④面对野德或者有敏锐贼，出【冰墙】
+（3）PVP天赋：常驻【超强能量屏障】、【强化群体隐形】，队友晕少出【积雪】，反之出【冰墙】，用不好【冰墙】，出【牧羊大师】
 
 ## 二、装备属性
 
