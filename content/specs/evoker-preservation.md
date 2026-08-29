@@ -3,7 +3,7 @@ title: "恩护唤魔师"
 classId: "evoker"
 specId: "preservation"
 role: "healer"
-updated: 2026-08-28
+updated: 2026-08-29
 order: 30
 ---
 
@@ -134,12 +134,16 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 
 ⑤【活化烈焰】：过度技能，主要打人用，触发【精华迸发】，只在有【上古之火】（即使用【青翠之拥】后）使用，施法更快（插件miniaura-个人光环-监视【上古之火】BUFF）
 
+系统-战斗-开启动作瞄准
+
 ```Plain Text
 #showtooltips
 /cast [@targettarget,harm][]活化烈焰
 ```
 
 ⑥【裂解】：核心的伤害技能+回蓝技能，主要用来回蓝
+
+系统-战斗-开启动作瞄准
 
 ```Plain Text
 #showtooltips
