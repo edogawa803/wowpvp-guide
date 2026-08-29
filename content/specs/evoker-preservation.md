@@ -3,7 +3,7 @@ title: "恩护唤魔师"
 classId: "evoker"
 specId: "preservation"
 role: "healer"
-updated: 2026-08-29
+updated: 2026-08-30
 order: 30
 ---
 
@@ -153,6 +153,8 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 高效释放1段蓄力：选项-战斗-蓄力法术（按下后放开），按一下红绿喷然后松开按键，自动1段蓄力
 
 ![蓄力设置](/uploads/position/evoker-preservation-01.jpg)
+
+⑦【梦游】：主要的骗打断技能，也可以拆火或者控治疗
 
 常用连招：
 
