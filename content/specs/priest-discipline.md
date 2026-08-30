@@ -14,6 +14,8 @@ order: 35
 1. 种族：亡灵
 2. 天赋-神谕
 
+![戒律牧师天赋树](/uploads/talents/priest-discipline-talents.jpg)
+
 ```Plain Text
 CAQAAAAAAAAAAAAAAAAAAAAAAADsMGWmZMzAmZbGzMzMjZGAAAAAAAAAAzMzyAzMGLzMzMssYamYAmZDDhxsMAjBLAAwYGGDGAzMzEMA
 ```
