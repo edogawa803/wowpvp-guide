@@ -278,7 +278,7 @@ d.利用【野性冲锋】队友、原地变鹿跳来风筝敌方
 
 ```Plain Text
 #showtooltip
-/cancelform [form:2/3]
+/cancelform [form:1/2/3]
 /cast [@party1] 野性冲锋
 ```
 
@@ -286,7 +286,7 @@ d.利用【野性冲锋】队友、原地变鹿跳来风筝敌方
 
 ```Plain Text
 #showtooltips 乌索尔旋风
-/cast [stance: 0/1/2/3/4] !旅行形态(变形)
+/cast [stance: 0/1/2/3/4/5/6] !旅行形态(变形)
 /cast 野性冲锋
 ```
 
@@ -426,9 +426,7 @@ E.天赋出【欧恩哈拉的召唤】，直接【自然迅捷】+【旋风】
 
 ```Plain Text
 #showtooltip 野性冲锋
-/cast [nostance] 猎豹形态
-/cast [form:3] 猎豹形态
-/cast [form:1] 猎豹形态
+/cast [stance: 0/1/3/4/5/6] 猎豹形态(变形)
 /cast [form:2,@arena1] 野性冲锋
 /cast [form:2,@arena1,nostealth] 割碎
 /cast [form:2,@arena1,stealth] 斜掠
