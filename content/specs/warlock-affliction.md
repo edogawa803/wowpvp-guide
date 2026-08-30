@@ -214,7 +214,7 @@ CkQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAmZWsZmZxMAwYbZgBMBzwWghtBAAgZAAAMzMzM
 
 *游戏设置ESC——选项——控制——开启交互按键——与目标互动设置一个快捷键（我是鼠标中键），点交互快捷键就可以快速点【恶魔传送门】
 
-1. 打断
+2. 打断
 
 【法术封锁】，靠宠物打断，需要一定的控宠物能力，考虑到现在各种顺劈技能，建议把地狱猎犬定位到一个岁月静好的大空地
 
@@ -252,7 +252,15 @@ CkQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAmZWsZmZxMAwYbZgBMBzwWghtBAAgZAAAMzMzM
 
 黑戒律：-
 
-1. 控制
+
+告诉队友使用了打断技能宏，根据焦点、框体宏自行修改：
+
+```Plain Text
+/cast 打断技能名称
+/pingspell 打断技能
+```
+
+3. 控制
 
 【死亡缠绕】：变形递减，绝大部分时候给敌方爆发拆火用，少部分时候给击杀目标接击晕的连控
 
@@ -260,7 +268,7 @@ CkQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAmZWsZmZxMAwYbZgBMBzwWghtBAAgZAAAMzMzM
 
 【群体恐惧】：恐惧递减，主要用来群控，其次用来拆火爆发
 
-1. 免控
+4. 免控
 
 【灵魂燃烧】-【恶魔法阵】：解减速、解定身，应对敌方爆发或者治疗被控，风筝用
 
@@ -268,13 +276,21 @@ CkQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAmZWsZmZxMAwYbZgBMBzwWghtBAAgZAAAMzMzM
 
 【角斗士的勋章】：术士的防守牌【不灭决心】【黑暗契约】，被晕了也能用，【法术封锁】被控了也能用，徽章主要用来解除不能驱散的长控打总伤或者拆火，只有面对迪凯、暗牧时考虑交防守徽章
 
-1. 爆发
+
+告诉队友你使用了徽章宏，自行调整徽章名称：
+
+```Plain Text
+/use 烈毒角斗士的勋章
+/pingitem 烈毒角斗士的勋章
+```
+
+5. 爆发
 
 痛苦术跟湮灭龙很像，没有很强的点爆发，但是如果能惬意的读条，总伤将不可阻挡，很容易打穿对面
 
 打出总伤，不断的风筝对面DPS爆发，硬防守牌规避伤害，通过读条施法打穿对面
 
-1. 减伤
+6. 减伤
 
 【不灭决心】：术士的盾墙，被晕可用，沉默不可用，绝大部分时候作为最后的底牌，极少部分可以用来获得”钢条“打伤害
 

@@ -3,7 +3,7 @@ title: "奇袭潜行者"
 classId: "rogue"
 specId: "assassination"
 role: "dps"
-updated: 2026-08-27
+updated: 2026-08-30
 order: 16
 ---
 
@@ -17,7 +17,7 @@ order: 16
 ![奇袭潜行者天赋树](/uploads/talents/rogue-assassination-talents.jpg)
 
 ```Plain Text
-CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsNzAAAAAAY2mxsNDAAAAAollhZYmxYbmZmtZWmZYmZmZwMmxMGGYgFYGjGzCIbDYbG2AmZGMA
+CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZGAAAAAAz2MmtZAAAAAAtsMmZYmxYbmZmtZWmZMzMzYwMmxMGGYgFYGjGzCIbDYbwGwMzgB
 ```
 
 （1）左侧天赋：
@@ -255,6 +255,14 @@ C.君王之灾
 
 黑戒律：【心灵震爆】=【暗影愈合】>【苦修】=【终极苦修】
 
+
+告诉队友使用了打断技能宏，根据焦点、框体宏自行修改：
+
+```Plain Text
+/cast 打断技能名称
+/pingspell 打断技能
+```
+
 3. 控制
 
 【锁喉】：4秒沉默递减，刺杀贼攻防一体技能，就像敏锐的偷袭一样，可以打出4+2连续沉默
@@ -313,6 +321,14 @@ C.君王之灾
 【闪避】：物理免疫，强力的防守牌，可以进攻时开防止敌方拆火，也可以作为保命使用，策略多样
 
 【角斗士的勋章】：刺杀贼是一个持续压制+超大爆发的专精，他的核心伤害基本无法拆火（双流血+君王之灾），【角斗士的勋章】通常用来保命
+
+
+告诉队友你使用了徽章宏，自行调整徽章名称：
+
+```Plain Text
+/use 烈毒角斗士的勋章
+/pingitem 烈毒角斗士的勋章
+```
 
 5. 爆发
 
