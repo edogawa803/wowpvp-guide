@@ -38,8 +38,8 @@ export default function QuickrefClient({ classes, data }: Props) {
   );
   const firstSlug = classes[0]?.specs[0]?.slug ?? "";
   const [activeSpec, setActiveSpec] = useState<string>(firstSlug);
-  /** 选中的分类键；null = 全选 */
-  const [selected, setSelected] = useState<Set<string> | null>(null);
+  /** 选中的分类键；默认空 = 不显示任何分类 */
+  const [selected, setSelected] = useState<Set<string>>(new Set());
 
   const spec: QuickrefSpec | undefined = specMap.get(activeSpec);
   const colorMap = useMemo(
@@ -55,13 +55,12 @@ export default function QuickrefClient({ classes, data }: Props) {
 
   const visibleCategories = useMemo(() => {
     if (!spec) return [];
-    if (selected === null) return spec.categories;
     return spec.categories.filter((c) => selected.has(catKey(c.source, c.name)));
   }, [spec, selected]);
 
   const toggleCat = (key: string) => {
     setSelected((prev) => {
-      const base = prev === null ? new Set(allKeys) : new Set(prev);
+      const base = new Set(prev);
       if (base.has(key)) base.delete(key);
       else base.add(key);
       return base;
@@ -70,7 +69,7 @@ export default function QuickrefClient({ classes, data }: Props) {
 
   const pickSpec = (slug: string) => {
     setActiveSpec(slug);
-    setSelected(null);
+    setSelected(new Set());
   };
 
   return (
@@ -140,9 +139,13 @@ export default function QuickrefClient({ classes, data }: Props) {
             <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
-                onClick={() => setSelected(null)}
+                onClick={() =>
+                  setSelected((prev) =>
+                    prev.size === allKeys.length ? new Set() : new Set(allKeys)
+                  )
+                }
                 className={`shrink-0 rounded-full border px-3 py-1 text-xs whitespace-nowrap transition-colors ${
-                  selected === null
+                  allKeys.length > 0 && selected.size === allKeys.length
                     ? "border-accent-400/60 bg-accent-500/15 text-accent-400"
                     : "border-base-700 bg-base-900 text-base-300 hover:border-base-600 hover:text-base-100"
                 }`}
@@ -154,7 +157,7 @@ export default function QuickrefClient({ classes, data }: Props) {
                 if (cats.length === 0) return null;
                 return cats.map((c) => {
                   const key = catKey(c.source, c.name);
-                  const active = selected === null || selected.has(key);
+                  const active = selected.has(key);
                   return (
                     <button
                       key={key}
@@ -224,7 +227,7 @@ export default function QuickrefClient({ classes, data }: Props) {
 
           {visibleCategories.length === 0 && (
             <div className="rounded-lg border border-dashed border-base-700 bg-base-900 p-6 text-center text-sm text-base-400">
-              未选择任何分类
+              请勾选上方分类，查看对应技能内容
             </div>
           )}
         </div>
