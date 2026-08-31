@@ -3,7 +3,7 @@ title: "浩劫恶魔猎手"
 classId: "demon-hunter"
 specId: "havoc"
 role: "dps"
-updated: 2026-08-30
+updated: 2026-08-31
 order: 19
 ---
 
@@ -37,6 +37,14 @@ CEkAAAAAAAAAAAAAAAAAAAAAAwgZmZMjxMjZmJDzAAAAAAAmFjZbMzMzsNzMWmZMjlZGmZbmlZwwYZjJ
 ①如果因为对面控制输掉比赛，出【反转魔法】
 
 ②如果因为对面伤害输掉比赛，出【拘押】
+
+③在面对双近战阵容或者开阔大图敌方不太好绕柱子的，可以出【从天而降】
+
+a.收到【恶魔之魂】、急速、精通、全能的加成，不吃主属性加成
+
+b.配合【眼棱】拿到高绿字使用，配合【复仇回避】拿到更高减速免控
+
+c.由于是6%生命伤害/发，面对狂暴战、术士、德鲁伊时，伤害更高
 
 ## 二、装备属性
 
