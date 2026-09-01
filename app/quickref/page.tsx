@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getClasses } from "@/lib/content";
-import { readSkillsQuickref } from "@/lib/quickref";
+import { readSkillsQuickref, withTierSetCategory } from "@/lib/quickref";
 import QuickrefClient from "./QuickrefClient";
 
 export const metadata: Metadata = {
@@ -10,15 +10,17 @@ export const metadata: Metadata = {
 };
 
 export default function QuickrefPage() {
-  const data = readSkillsQuickref();
+  const raw = readSkillsQuickref();
 
-  if (!data) {
+  if (!raw) {
     return (
       <div className="rounded-lg border border-dashed border-base-700 bg-base-900 p-6 text-center text-sm text-base-400">
         暂无数据（data/skills-quickref.json 缺失或损坏）
       </div>
     );
   }
+
+  const data = withTierSetCategory(raw);
 
   const specSlugs = new Set(data.specs.map((s) => s.specSlug));
   const classes = getClasses()

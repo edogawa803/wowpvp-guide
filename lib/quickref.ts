@@ -55,3 +55,52 @@ export function readSkillsQuickref(): QuickrefData | null {
   }
   return cache;
 }
+
+/* ============ S2 套装效果（来自各职业攻略侧栏 data/tier-set-s2.json） ============ */
+
+interface TierSetRow {
+  two: string;
+  four: string;
+}
+
+let tierCache: Record<string, TierSetRow> | null | undefined;
+
+function readTierSets(): Record<string, TierSetRow> | null {
+  if (tierCache !== undefined) return tierCache;
+  try {
+    const file = path.join(process.cwd(), "data", "tier-set-s2.json");
+    const raw = JSON.parse(fs.readFileSync(file, "utf8")) as {
+      rows: Record<string, TierSetRow>;
+    };
+    tierCache = raw.rows ?? null;
+  } catch {
+    tierCache = null;
+  }
+  return tierCache;
+}
+
+/** 给速查数据注入「S2套装效果」分类（与职业攻略侧栏内容一致） */
+export function withTierSetCategory(data: QuickrefData): QuickrefData {
+  const rows = readTierSets();
+  if (!rows) return data;
+  return {
+    ...data,
+    specs: data.specs.map((spec) => {
+      const t = rows[spec.specSlug];
+      if (!t) return spec;
+      if (spec.categories.some((c) => c.name === "S2套装效果")) return spec;
+      return {
+        ...spec,
+        categories: [
+          ...spec.categories,
+          {
+            name: "S2套装效果",
+            hint: null,
+            source: "t1" as const,
+            skills: [{ text: `2件套：${t.two}` }, { text: `4件套：${t.four}` }],
+          },
+        ],
+      };
+    }),
+  };
+}
