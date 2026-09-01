@@ -3,7 +3,7 @@ title: "平衡德鲁伊"
 classId: "druid"
 specId: "balance"
 role: "dps"
-updated: 2026-08-30
+updated: 2026-09-01
 order: 13
 ---
 
@@ -30,7 +30,7 @@ CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMLNjxMD8AmtxMzMLwDMmZZsMMjZGmlZMzMD2
 
 （3）PVP天赋：常驻【枭兽光环】【枭兽狂怒】
 
-①敌方有战士、盗贼、冰迪凯、增强萨、射击猎，出【精灵虫群】缴械
+①敌方有战士、盗贼、冰迪凯、增强萨、射击猎、惩戒骑，出【精灵虫群】缴械
 
 ②对面是双近战且不需要缴械的，出【不息追猎】
 
@@ -275,6 +275,8 @@ B.【星涌术】
 刺杀贼【消失】
 
 狂徒贼【冲动】
+
+惩戒骑【灰烬觉醒】
 
 【台风】：击飞递减，来拆火，配合【野性冲锋】以及高低地地形，可以风筝部分近战
 
