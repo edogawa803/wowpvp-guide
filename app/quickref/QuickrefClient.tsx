@@ -1,8 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
-import type { QuickrefData, QuickrefSpec } from "@/lib/quickref";
+import type { QuickrefData, QuickrefSkill, QuickrefSpec } from "@/lib/quickref";
 
 interface SpecInfo {
   slug: string;
@@ -28,8 +28,27 @@ function catKey(source: "t1" | "t2", name: string) {
 
 const SOURCE_LABEL: Record<"t1" | "t2", string> = {
   t1: "关键技能",
-  t2: "驱散拆火",
+  t2: "驱散与拆火应对",
 };
+
+/** 技能文本渲染：行首技能名包上 data-spell-id 锚点（全局 SpellTooltips 悬停卡片） */
+function SkillText({ skill }: { skill: QuickrefSkill }) {
+  const spells = skill.spells;
+  if (!spells || spells.length === 0) return <>{skill.text}</>;
+  const parts: ReactNode[] = [];
+  let last = 0;
+  spells.forEach((sp, i) => {
+    if (sp.start > last) parts.push(skill.text.slice(last, sp.start));
+    parts.push(
+      <span key={i} data-spell-id={sp.id} className="spell-tip">
+        {skill.text.slice(sp.start, sp.end)}
+      </span>
+    );
+    last = sp.end;
+  });
+  if (last < skill.text.length) parts.push(skill.text.slice(last));
+  return <>{parts}</>;
+}
 
 export default function QuickrefClient({ classes, data }: Props) {
   const specMap = useMemo(
@@ -169,7 +188,7 @@ export default function QuickrefClient({ classes, data }: Props) {
                           : "border-base-700 bg-base-900 text-base-500 hover:border-base-600 hover:text-base-100"
                       }`}
                     >
-                      {src === "t2" ? `${c.name}·拆火` : c.name}
+                      {c.name}
                     </button>
                   );
                 });
@@ -213,7 +232,12 @@ export default function QuickrefClient({ classes, data }: Props) {
                               key={i}
                               className="text-sm leading-relaxed text-base-300"
                             >
-                              {s.text}
+                              {s.label && (
+                                <span className="mr-1.5 inline-block rounded border border-base-600 bg-base-800 px-1.5 py-0.5 align-middle text-[11px] text-base-400">
+                                  {s.label}
+                                </span>
+                              )}
+                              <SkillText skill={s} />
                             </li>
                           ))}
                         </ul>

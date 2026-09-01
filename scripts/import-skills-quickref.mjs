@@ -295,6 +295,35 @@ function parseTab2(rows) {
   return { result, warnings };
 }
 
+
+/* ================= 技能名 → spell ID 关联（前 7 类） ================= */
+const SPELL_IDS = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "data", "spell-ids.json"), "utf8")
+);
+
+/** 从行首提取技能名（支持 窒息&绞袭 组合），匹配 spell-ids.json，返回 spells 区间 */
+function linkLine(text) {
+  const m = text.match(/^[一-龥·]+([&、][一-龥·]+)*/);
+  if (!m) return { text };
+  const token = m[0];
+  if (SPELL_IDS[token] !== undefined) {
+    return { text, spells: [{ start: 0, end: token.length, id: SPELL_IDS[token] }] };
+  }
+  const spells = [];
+  let off = 0;
+  for (const part of token.split(/([&、])/)) {
+    if (part === "&" || part === "、") {
+      off += part.length;
+      continue;
+    }
+    if (part && SPELL_IDS[part] !== undefined) {
+      spells.push({ start: off, end: off + part.length, id: SPELL_IDS[part] });
+    }
+    off += part.length;
+  }
+  return spells.length ? { text, spells } : { text };
+}
+
 /* ================= 合并输出 ================= */
 const slugInfo = new Map(); // slug -> {classId, specName, order}
 let order = 0;
@@ -311,64 +340,155 @@ for (const cls of CLASSES) {
 const t1 = parseTab1(readRows(TAB1));
 const t2 = parseTab2(readRows(TAB2));
 
-// slug -> Map<key(name|source), {name,hint,source,skills:Set>}>
-const merged = new Map();
-function addCats(slug, catDefs, catSkills, source) {
-  if (!merged.has(slug)) merged.set(slug, new Map());
-  const m = merged.get(slug);
-  catDefs.forEach((def, idx) => {
-    const skills = catSkills[idx] ?? [];
-    if (skills.length === 0) return;
-    const key = `${def.name}|${source}`;
-    if (!m.has(key)) {
-      m.set(key, {
-        name: def.name,
-        hint: def.hint,
-        source,
-        skills: [],
-        _set: new Set(),
-      });
-    }
-    const entry = m.get(key);
+/* ---- t1 合并：slug -> 8 个分类（前 7 类做技能链接） ---- */
+const T1_LINK_CATS = 7; // 位移/打断/控制/免控解控/爆发/减伤/致死驱散类
+const t1Merged = new Map(); // slug -> [{name,hint,skills:[{text,spells?}],_set}]
+function addT1(slug, cats) {
+  if (!t1Merged.has(slug)) {
+    t1Merged.set(
+      slug,
+      CATS1.map((c) => ({ name: c.name, hint: c.hint, skills: [], _set: new Set() }))
+    );
+  }
+  const arr = t1Merged.get(slug);
+  cats.forEach((skills, idx) => {
+    const entry = arr[idx];
     for (const s of skills) {
-      if (!entry._set.has(s)) {
-        entry._set.add(s);
-        entry.skills.push(s);
-      }
+      if (entry._set.has(s)) continue;
+      entry._set.add(s);
+      entry.skills.push(idx < T1_LINK_CATS ? linkLine(s) : { text: s });
     }
   });
 }
 
-const unmatched1 = [];
+/* ---- t2 列位定义（16 列） ---- */
+// 驱散应对：魔法/进攻驱散/疾病/中毒/诅咒/流血
+const DISPEL = [
+  [0, "魔法"],
+  [1, "进攻驱散"],
+  [2, "疾病"],
+  [3, "中毒"],
+  [4, "诅咒"],
+  [5, "流血"],
+];
+// 拆火应对：控制拆火/是否缴械/打断
+const COUNTER = [
+  [6, "控制拆火"],
+  [7, "缴械"],
+  [8, "打断"],
+];
+// 独立分类：列位 -> 展示名
+const SOLO = [
+  [9, "出勇士之矛"],
+  [10, "驱散痛苦无常"],
+  [11, "应对日光术"],
+  [12, "应对冰霜射线"],
+  [13, "应对冰冻陷阱"],
+  [14, "应对冰DK"],
+  [15, "如何拆根基"],
+];
+
+/* ---- t2 合并：slug -> {dispel:[], counter:[], solo:Map} ---- */
+const t2Merged = new Map();
+function addT2(slug, cols) {
+  if (!t2Merged.has(slug)) {
+    t2Merged.set(slug, {
+      dispel: [],
+      counter: [],
+      solo: new Map(),
+      _set: new Set(),
+    });
+  }
+  const e = t2Merged.get(slug);
+  for (const [idx, label] of DISPEL) {
+    const t = (cols[idx] ?? [])[0];
+    if (t && !e._set.has("d" + label + t)) {
+      e._set.add("d" + label + t);
+      e.dispel.push({ label, text: t });
+    }
+  }
+  for (const [idx, label] of COUNTER) {
+    const t = (cols[idx] ?? [])[0];
+    if (t && !e._set.has("c" + label + t)) {
+      e._set.add("c" + label + t);
+      e.counter.push({ label, text: t });
+    }
+  }
+  for (const [idx, name] of SOLO) {
+    const t = (cols[idx] ?? [])[0];
+    if (!t) continue;
+    if (!e.solo.has(name)) e.solo.set(name, []);
+    if (!e._set.has("s" + name + t)) {
+      e._set.add("s" + name + t);
+      e.solo.get(name).push({ text: t });
+    }
+  }
+}
+
+const unmatched = [];
 for (const [name, cats] of t1.result) {
   const slug = SPEC_MAP[name];
   if (!slugInfo.has(slug)) {
-    unmatched1.push(`${name} -> ${slug}`);
+    unmatched.push(`tab1 ${name} -> ${slug}`);
     continue;
   }
-  addCats(slug, CATS1, cats, "t1");
+  addT1(slug, cats);
 }
-const unmatched2 = [];
 for (const [name, cats] of t2.result) {
   const slug = SPEC_MAP[name];
   if (!slugInfo.has(slug)) {
-    unmatched2.push(`${name} -> ${slug}`);
+    unmatched.push(`tab2 ${name} -> ${slug}`);
     continue;
   }
-  addCats(slug, CATS2, cats, "t2");
+  addT2(slug, cats);
 }
 
-const specs = [...merged.entries()]
-  .map(([slug, m]) => {
+/* ---- 组装输出 ---- */
+const allSlugs = new Set([...t1Merged.keys(), ...t2Merged.keys()]);
+const specs = [...allSlugs]
+  .map((slug) => {
     const info = slugInfo.get(slug);
+    const categories = [];
+    const t1cats = t1Merged.get(slug) ?? [];
+    for (const c of t1cats) {
+      if (c.skills.length === 0) continue;
+      categories.push({
+        name: c.name,
+        hint: c.hint,
+        source: "t1",
+        skills: c.skills,
+      });
+    }
+    const t2e = t2Merged.get(slug);
+    if (t2e) {
+      if (t2e.dispel.length) {
+        categories.push({
+          name: "驱散应对",
+          hint: "（魔法 / 进攻驱散 / 疾病 / 中毒 / 诅咒 / 流血）",
+          source: "t2",
+          skills: t2e.dispel,
+        });
+      }
+      if (t2e.counter.length) {
+        categories.push({
+          name: "拆火应对",
+          hint: "（控制拆火 / 缴械 / 打断）",
+          source: "t2",
+          skills: t2e.counter,
+        });
+      }
+      for (const [, name] of SOLO) {
+        const skills = t2e.solo.get(name);
+        if (skills && skills.length) {
+          categories.push({ name, hint: null, source: "t2", skills });
+        }
+      }
+    }
     return {
       specSlug: slug,
       classId: info.classId,
       specName: info.specName,
-      categories: [...m.values()].map(({ _set, ...rest }) => ({
-        ...rest,
-        skills: rest.skills.map((text) => ({ text })),
-      })),
+      categories,
       _order: info.order,
     };
   })
@@ -379,7 +499,7 @@ const out = {
   source: {
     name: "腾讯文档《至暗之夜12.1S2赛季 PVP一表通》",
     url: "https://docs.qq.com/sheet/DUnhBd3F5bmdmSUpw",
-    updated: "2026-08-25",
+    updated: "2026-09-01",
   },
   specs,
 };
@@ -395,8 +515,21 @@ console.log(
 );
 if (t1.warnings.length) console.log("⚠️ tab1 警告:", t1.warnings);
 if (t2.warnings.length) console.log("⚠️ tab2 警告:", t2.warnings);
-if (unmatched1.length) console.log("⚠️ tab1 未匹配:", unmatched1);
-if (unmatched2.length) console.log("⚠️ tab2 未匹配:", unmatched2);
+if (unmatched.length) console.log("⚠️ 未匹配:", unmatched);
+
+// 链接命中率统计
+let linked = 0,
+  total = 0;
+for (const s of specs) {
+  for (const c of s.categories) {
+    if (c.source !== "t1" || c.name === "代表选手") continue;
+    for (const k of c.skills) {
+      total++;
+      if (k.spells) linked++;
+    }
+  }
+}
+console.log(`   技能链接命中: ${linked}/${total}`);
 
 // 每个专精的紧凑解析结果，供人工抽查
 console.log("\n===== 抽查用解析结果 =====");
@@ -404,7 +537,9 @@ for (const s of specs) {
   console.log(`\n### ${s.specName} (${s.specSlug})`);
   for (const c of s.categories) {
     console.log(
-      `  [${c.source}] ${c.name}: ${c.skills.map((k) => k.text).join(" / ")}`
+      `  [${c.source}] ${c.name}: ${c.skills
+        .map((k) => (k.label ? `${k.label}:${k.text}` : k.text))
+        .join(" / ")}`
     );
   }
 }

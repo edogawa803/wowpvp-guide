@@ -4,8 +4,18 @@ import path from "node:path";
 /* ============ 技能速查数据契约 ============ */
 /* 对应 data/skills-quickref.json（腾讯文档《至暗之夜12.1S2赛季 PVP一表通》） */
 
+export interface QuickrefSpellRef {
+  start: number;
+  end: number;
+  id: number;
+}
+
 export interface QuickrefSkill {
   text: string;
+  /** 聚合分类（驱散应对/拆火应对）中的来源子类标签 */
+  label?: string;
+  /** 行首技能名 → spell ID 区间（前 7 类关键技能） */
+  spells?: QuickrefSpellRef[];
 }
 
 export interface QuickrefCategory {

@@ -6,7 +6,7 @@ import QuickrefClient from "./QuickrefClient";
 export const metadata: Metadata = {
   title: "技能速查",
   description:
-    "魔兽世界 12.1 S2 赛季 PVP 技能速查：各专精位移、打断、控制、免控解控、爆发、减伤、致死驱散与驱散拆火一览，按专精与分类筛选。",
+    "魔兽世界 12.1 S2 赛季 PVP 技能速查：各专精位移、打断、控制、免控解控、爆发、减伤、致死驱散（技能名悬停查看数据库卡片），以及驱散应对、拆火应对与专项应对一览，按专精与分类筛选。",
 };
 
 export default function QuickrefPage() {
@@ -41,7 +41,8 @@ export default function QuickrefPage() {
         </h1>
         <p className="text-sm text-base-400">
           各专精关键技能（位移 / 打断 / 控制 / 免控解控 / 爆发 / 减伤 /
-          致死驱散）与驱散拆火一览，选择专精后按分类筛选查看。
+          致死驱散，悬停技能名可查看数据库卡片）与驱散应对、拆火应对、
+          专项应对一览，选择专精后按分类筛选查看。
         </p>
         <div className="rounded-lg border border-accent-500/30 bg-accent-500/5 px-4 py-3 text-xs leading-relaxed text-base-300">
           <span className="font-semibold text-accent-400">数据来源</span>
