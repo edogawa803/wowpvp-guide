@@ -3,7 +3,7 @@ title: "神圣圣骑士"
 classId: "paladin"
 specId: "holy"
 role: "healer"
-updated: 2026-08-30
+updated: 2026-09-01
 order: 28
 ---
 
@@ -30,7 +30,14 @@ CEEAzbn3egSOtoSwvPw1U1vTLAAAAbAwMAADWGmZMzyMjlZYMsZWMzCTTMLzwMYMbZAYAYBsZ2mZGAEA
 
 ④敌方有刺杀、猫德、邪迪凯，【神圣仪式】或者【福佑召唤】换【正义保护】
 
-⑤队友有板甲、暗牧需要提升护甲的，【神圣仪式】或者【福佑召唤】换【信仰之盾】
+⑤敌方有术士、防骑，【坚决】换【超度邪恶】【扭转邪恶】，恐惧术士的宠物和防骑的【女王护卫】
+
+```Plain Text
+#showtooltip 
+/cast [@arenapet1] 超度邪恶
+/cast [@arenapet2] 超度邪恶
+/cast [@arenapet3] 超度邪恶
+```
 
 （2）右侧天赋：打单排【提里奥的虔诚】换【神圣顿悟】
 
