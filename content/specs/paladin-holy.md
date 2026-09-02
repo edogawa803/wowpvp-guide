@@ -3,7 +3,7 @@ title: "神圣圣骑士"
 classId: "paladin"
 specId: "holy"
 role: "healer"
-updated: 2026-09-01
+updated: 2026-09-02
 order: 28
 ---
 
@@ -17,7 +17,7 @@ order: 28
 ![示意图](/uploads/position/paladin-holy-01.jpg)
 
 ```Plain Text
-CEEAzbn3egSOtoSwvPw1U1vTLAAAAbAwMAADWGmZMzyMjlZYMsZWMzCTTMLzwMYMbZAYAYBsZ2mZGAEAwMzy2itZG2YDM2YYmxMDDgZGAMY0A
+CEEAAAAAAAAAAAAAAAAAAAAAAAAAAbAwMAADWGmZMzyMjlZYMsNWMzCTTMLzwMYMbZAYAYBsZ2mZGAEAwMzy2itZG2YDM2YYmxMjZAMzAgBjGA
 ```
 
 （1）左侧天赋：
