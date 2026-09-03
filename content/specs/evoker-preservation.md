@@ -3,7 +3,7 @@ title: "恩护唤魔师"
 classId: "evoker"
 specId: "preservation"
 role: "healer"
-updated: 2026-08-30
+updated: 2026-09-03
 order: 30
 ---
 
@@ -119,7 +119,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 
 ②保持主目标双【梦境吐息】：【回响】+【梦境吐息】
 
-③对目标使用：【回响】+【青翠之拥】：触发【吞噬烈焰】，加口大的
+③对目标使用：【回响】\*（可选）+【青翠之拥】：触发【吞噬烈焰】，加口大的，半血以上可以不用【回响】，直接【青翠之拥】，也保留更多的【梦境吐息】HOT
 
 ④【火焰吐息】：过渡技能，联动【精华之泉】触发【精华迸发】，绑定【扭转天平】使用
 
@@ -158,7 +158,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 
 ②【回响】+【麦琳瑟拉的祝福】
 
-③【回响】（如果被A或者转火给自己）+【青翠之拥】：加口大的
+③【回响】（如果被A或者转火给自己，可选，也可以不插入回响）+【青翠之拥】：加口大的
 
 ④【火焰吐息】+【活化烈焰】：尝试触发【精华迸发】
 
@@ -170,7 +170,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 
 ②双方开打后【回响】+【麦琳瑟拉的祝福】
 
-③【回响】+【青翠之拥】稳住血线
+③【回响】（可选，也可以不插入回响）+【青翠之拥】稳住血线
 
 ④【火焰吐息】+【活化烈焰】尝试触发【精华迸发】
 
