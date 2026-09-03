@@ -3,7 +3,7 @@ title: "踏风武僧"
 classId: "monk"
 specId: "windwalker"
 role: "dps"
-updated: 2026-09-01
+updated: 2026-09-03
 order: 20
 ---
 
@@ -46,7 +46,7 @@ C0QAAAAAAAAAAAAAAAAAAAAAAMzYMgZYbmZ2mBAAAAAAAAAAAYZYEmZ2GGDwMmZYGzyswMmlZCAYxMLz
 森林猎手的护甲片
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 祖尔金的精通
-武器（双持）：附魔武器 - 朗多雷之锐
+武器（双持）：附魔武器 - 奥术精通
 
 7. 万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 8. 双手>双持（略微好一丢丢）

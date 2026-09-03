@@ -55,7 +55,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDA
 奥纹魔线
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 银月城之捷
-武器：附魔武器 - 朗多雷之锐
+武器：附魔武器 - 哈谢仪式
 
 ## 三、核心机制
 

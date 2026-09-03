@@ -3,7 +3,7 @@ title: "神圣圣骑士"
 classId: "paladin"
 specId: "holy"
 role: "healer"
-updated: 2026-09-02
+updated: 2026-09-03
 order: 28
 ---
 
@@ -71,7 +71,7 @@ CEEAAAAAAAAAAAAAAAAAAAAAAAAAAbAwMAADWGmZMzyMjlZYMsNWMzCTTMLzwMYMbZAYAYBsZ2mZGAEA
 奥纹魔线
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 祖尔金的精通
-武器：附魔武器 - 朗多雷之锐
+武器：附魔武器 - 哈谢仪式
 
 7. 万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 

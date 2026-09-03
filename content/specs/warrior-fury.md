@@ -3,7 +3,7 @@ title: "狂暴战士"
 classId: "warrior"
 specId: "fury"
 role: "dps"
-updated: 2026-09-01
+updated: 2026-09-03
 order: 3
 ---
 
@@ -60,7 +60,7 @@ CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGYmZmZWYmZGjxMzMzYmZmlhZmZmZxMzMAAQYgNYZxoxMgMb
 【森林猎手的护甲片】
 【附魔靴子 - 远行者的狩猎】
 【附魔戒指 - 银月城之韧】
-【武器（主副手）：附魔武器 - 朗多雷之锐】
+【武器（主副手）：附魔武器 - 奥术精通】
 
 
 7.万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2

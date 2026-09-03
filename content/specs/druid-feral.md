@@ -3,7 +3,7 @@ title: "野性德鲁伊"
 classId: "druid"
 specId: "feral"
 role: "dps"
-updated: 2026-08-30
+updated: 2026-09-03
 order: 14
 ---
 
@@ -54,7 +54,7 @@ CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCjZmZG2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGz8AzA
 森林猎手的护甲片
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 祖尔金的精通
-武器：附魔武器 - 朗多雷之锐
+武器：附魔武器 - 奥术精通
 
 
 7.万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2

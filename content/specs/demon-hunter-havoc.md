@@ -3,7 +3,7 @@ title: "浩劫恶魔猎手"
 classId: "demon-hunter"
 specId: "havoc"
 role: "dps"
-updated: 2026-08-31
+updated: 2026-09-03
 order: 19
 ---
 

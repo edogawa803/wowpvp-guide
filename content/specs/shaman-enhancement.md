@@ -3,7 +3,7 @@ title: "增强萨满"
 classId: "shaman"
 specId: "enhancement"
 role: "dps"
-updated: 2026-08-30
+updated: 2026-09-03
 order: 10
 ---
 
@@ -50,7 +50,7 @@ CcQAAAAAAAAAAAAAAAAAAAAAAMzMDMzMzMzMMzMDAAAAAAAAwGgNzYYjsAzwQDWAY2GMGbLzYhZmtxiZ
 森林猎手的护甲片
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 银月城之韧
-武器（主副手）：附魔武器 - 朗多雷之锐
+武器（主副手）：附魔武器 - 狂战士之怒
 
 
 7.万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
