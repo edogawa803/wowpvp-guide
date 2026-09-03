@@ -3,7 +3,7 @@ title: "戒律牧师"
 classId: "priest"
 specId: "discipline"
 role: "healer"
-updated: 2026-08-30
+updated: 2026-09-03
 order: 35
 ---
 
@@ -17,7 +17,7 @@ order: 35
 ![戒律牧师天赋树](/uploads/talents/priest-discipline-talents.jpg)
 
 ```Plain Text
-CAQAAAAAAAAAAAAAAAAAAAAAAADsMGWmZMzAmZbGzMzMjZGAAAAAAAAAAzMzyAzMGLzMzMssYamYAmZDDhxsMAjBLAAwYGGDGAzMzEMA
+CAQAAAAAAAAAAAAAAAAAAAAAAADsMDWmZMzYGmZbGzMzMDzAAAAAAAAAAYmZWGYmxYZmZmhlFTzEDwMbYIMmlBYMYBAAGzwYwAYmZmgZA
 ```
 
 （1）左侧天赋：以下天赋4选2

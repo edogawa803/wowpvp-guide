@@ -3,7 +3,7 @@ title: "神圣牧师"
 classId: "priest"
 specId: "holy"
 role: "healer"
-updated: 2026-08-30
+updated: 2026-09-03
 order: 34
 ---
 
@@ -17,7 +17,7 @@ order: 34
 ![神牧天赋树](/uploads/talents/priest-holy-talents.jpg)
 
 ```Plain Text
-CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAwMzMmlZmZmZAzwMbzMzMAAAAmZmlBGjxyMzYYZxYmCgZ2wQYMLDwYgFzMAoZMjZMYAMzMD8BA
+CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAwMzMmlZmZmZAzwMbzMzMAAAAmZmlBGjxyMzYYZxYmCgZ2wQYMLDwYgFjBANjZMjBDgZmZgB
 ```
 
 （1）左侧天赋：以下天赋4选2
