@@ -37,13 +37,13 @@ function stripTags(html) {
 /** 解析蓝帖列表页 HTML → 条目数组 */
 function parseList(html) {
   const items = [];
-  // 每个卡片：h3 > a[href=/post/blue/{id}] → 标题；
-  // 随后出现摘要 p（line-clamp-2）与日期 span（text-xs text-gray-500 font-bold tracking-tight）
+  // 新版卡片：<a href="/post/blue/{id}" ...> 整块卡片，
+  // 日期 span.text-xs（含 YYYY-MM-DD），标题 div.font-bold text-lg，摘要 div.text-sm line-clamp-2
   const cardRe =
-    /<a href="\/post\/blue\/(\d+)">([\s\S]*?)<\/a>[\s\S]*?<p class="[^"]*line-clamp-2[^"]*">([\s\S]*?)<\/p>[\s\S]*?<span class="text-xs text-gray-500 font-bold tracking-tight">([\s\S]*?)<\/span>/g;
+    /<a href="\/post\/blue\/(\d+)"[\s\S]*?<span class="text-xs"[^>]*>([\s\S]*?)<\/span>[\s\S]*?<div class="font-bold text-lg[^"]*"[^>]*>([\s\S]*?)<\/div>[\s\S]*?<div class="text-sm line-clamp-2"[^>]*>([\s\S]*?)<\/div>/g;
   let m;
   while ((m = cardRe.exec(html)) !== null) {
-    const [, num, rawTitle, rawSummary, rawDate] = m;
+    const [, num, rawDate, rawTitle, rawSummary] = m;
     const title = stripTags(rawTitle);
     const summary = stripTags(rawSummary).slice(0, 200);
     const dateMatch = rawDate.trim().match(/(\d{4}-\d{2}-\d{2})/);
