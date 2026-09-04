@@ -3,7 +3,7 @@ title: "狂徒潜行者"
 classId: "rogue"
 specId: "outlaw"
 role: "dps"
-updated: 2026-09-03
+updated: 2026-09-04
 order: 17
 ---
 
@@ -17,7 +17,7 @@ order: 17
 ![狂徒潜行者天赋树](/uploads/talents/rogue-outlaw-talents.jpg)
 
 ```Plain Text
-CQQAAAAAAAAAAAAAAAAAAAAAAAgZ2mhZMDzsNzMzMjxss5BMzsNtNYbGAAAAAgllxMYmxMLmZGDAAAgZMDAjZxwQGY2YhWYjBYmBzgB
+CQQAAAAAAAAAAAAAAAAAAAAAAAgZAzYGmZbmZmZGjZZzDMzMbTLzY2mBAAAAAYZZmZwMjZWMzMGAAAAzwAwYWMMkBmNWoF2MDwMDGYA
 ```
 
 （1）左侧天赋：
