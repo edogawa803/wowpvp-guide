@@ -183,7 +183,7 @@ PVPS1:Q1RTMTM7Zm9ybWF0VmVyc2lvbk4xO1MxMjthZGRvblZlcnNpb25TNjszLjAuMTFTODtzZXR0aW
 
 #### ① （重要）PVP CC Alert： 类似于targetspell pvp专项版，只显示控制类的施法提示图标+施法条（真实目标）
 
-[CCAlert-汉化版0905(CCA呼出设置).rar](/uploads/addons/CCAlert-0905.rar)
+[CCAlert-汉化1.2.1-v0905(CCA呼出).rar](/uploads/addons/CCAlert-0905.rar)
 
 ![示意图](/uploads/addons/addons-23.jpg)
 
@@ -213,7 +213,7 @@ PVPS1:Q1RTMTM7Zm9ybWF0VmVyc2lvbk4xO1MxMjthZGRvblZlcnNpb25TNjszLjAuMTFTODtzZXR0aW
 
 #### ⑦（重要）Shackled：类似于omnibar+半个gsa，可以提示控制技能CD（图标+语音），同时提示施法控制（比如变羊、旋风、妖术）
 
-[Shackled-汉化版0905(shackled呼出).rar](/uploads/addons/ShackledCN.rar)
+[Shackled-汉化1.2.1-v0905(shackled呼出).rar](/uploads/addons/ShackledCN.rar)
 
 ![示意图](/uploads/addons/addons-25.jpg)
 
