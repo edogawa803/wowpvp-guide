@@ -3,7 +3,7 @@ title: "增强萨满"
 classId: "shaman"
 specId: "enhancement"
 role: "dps"
-updated: 2026-09-03
+updated: 2026-09-06
 order: 10
 ---
 
@@ -38,7 +38,7 @@ CcQAAAAAAAAAAAAAAAAAAAAAAMzMDMzMzMzMMzMDAAAAAAAAwGgNzYYjsAzwQDWAY2GMGbLzYhZmtxiZ
 
 \*主全能，挨打目标之一，舍弃精通暴击
 
-2. 套装：四件套不要头，大全能小急速胚子
+2. 套装：四件套不要胸，大全能小急速胚子
 3. 散件：工程全能头+鞋子，制造业护腕+披风+戒指（全能急速+美化），其他部位大全能小急速
 4. 美化：奥纹内衬
 5. 宝石：坚韧鸡血石，无瑕迅捷青金石（全能急速）
