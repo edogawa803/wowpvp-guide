@@ -34,6 +34,12 @@ export default function RootLayout({
         <SpellTooltips />
         {/* 全局划线评论：所有子页面可划词评论（/admin 除外） */}
         <HighlightCommentsGlobal />
+        {/* GoatCounter 自托管访问统计（无 Cookie、不收集个人信息） */}
+        <script
+          data-goatcounter="https://wowpvp.top/stats/count"
+          async
+          src="https://wowpvp.top/stats/count.js"
+        />
       </body>
     </html>
   );
