@@ -154,26 +154,6 @@ export function getSpecSectionUpdates(): Record<string, Record<string, string>> 
   }
 }
 
-/** data/pageviews.json：页面路径 → 历史浏览量；缺失返回 {}（服务器由 update-pageviews.py 生成） */
-export function getPageviews(): Record<string, number> {
-  const f = path.join(process.cwd(), "data", "pageviews.json");
-  if (!fs.existsSync(f)) return {};
-  try {
-    const parsed: unknown = JSON.parse(fs.readFileSync(f, "utf8"));
-    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
-      const out: Record<string, number> = {};
-      for (const [k, v] of Object.entries(parsed as Record<string, unknown>)) {
-        const n = Number(v);
-        if (Number.isFinite(n) && n > 0) out[k] = n;
-      }
-      return out;
-    }
-  } catch {
-    /* 忽略损坏的 JSON */
-  }
-  return {};
-}
-
 /** 判断 updated 日期是否在近 N 天内（默认 7 天），用于 NEW 徽章 */
 export function isRecentlyUpdated(
   updated: unknown,
