@@ -40,6 +40,17 @@ STATIC_RE = re.compile(
     r"\.(js|css|jpg|jpeg|png|webp|gif|svg|ico|woff2?|mp4|txt|xml)(\?|$)",
     re.I,
 )
+# 扫描器探测路径（wp-login、xmlrpc、.git、.env、geoserver 等），与站点内容无关
+PROBE_RE = re.compile(
+    r"wp-|xmlrpc|wlwmanifest|\.git|\.env|\.sql|\.bak|\.php|\.asp|\.jsp|"
+    r"geoserver|boaform|actuator|vendor/|cgi-|console|manager/html|solr|"
+    r"db\.sqlite|backup|database",
+    re.I,
+)
+
+
+def is_junk(path: str) -> bool:
+    return bool(STATIC_RE.match(path) or PROBE_RE.search(path))
 
 
 def from_goatcounter() -> dict[str, int]:
@@ -59,7 +70,7 @@ def from_goatcounter() -> dict[str, int]:
         conn.close()
     out: dict[str, int] = defaultdict(int)
     for path, stats in rows:
-        if not path or STATIC_RE.match(path):
+        if not path or is_junk(path):
             continue
         try:
             total = sum(json.loads(stats))
@@ -92,7 +103,7 @@ def from_nginx() -> dict[str, int]:
                 if BOT_RE.search(line):
                     continue
                 path = path.split("?", 1)[0].rstrip("/") or "/"
-                if STATIC_RE.match(path):
+                if is_junk(path):
                     continue
                 out[path] += 1
     return dict(out)
@@ -111,8 +122,10 @@ def main() -> None:
             prev = json.load(open(OUT, encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             prev = {}
-    # 历史浏览量只增不减：与上一次结果取 max
+    # 历史浏览量只增不减：与上一次结果取 max（跳过已判定的垃圾路径）
     for p, n in prev.items():
+        if is_junk(p):
+            continue
         if n > merged.get(p, 0):
             merged[p] = n
 

@@ -75,6 +75,7 @@ export default function ClassCard({ id, name, color, specs, updatedMap }: ClassC
                   color={color}
                   icon={specIconBySlug[slug] ?? null}
                   isNew={isRecentlyUpdated(updatedMap?.[slug])}
+                  views={pageviews[`/specs/${slug}`]}
                 />
               </Link>
             </li>
