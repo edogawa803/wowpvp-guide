@@ -23,7 +23,7 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
    - NGA 抓取靠 guestJs cookie，若失效需更新 `scripts/aggregate/fetch-nga.mjs`。
    - 批处理文件（.bat）必须是纯 ASCII，cmd 不认 UTF-8 中文。
 9. **验证纪律**：改完跑 `npm run build`；dev server 测试完必须 kill（taskkill /T /F），不留后台进程。Git 已关联私有远程 `github.com/edogawa803/wowpvp-guide`（main 分支），改动验证通过后可提交推送。
-10. **部署**：已上线！腾讯云轻量服务器 Ubuntu 24.04（119.45.127.176，大陆机房），代码在 `/opt/wowpvp-guide`，PM2 守护（`pm2 status`），Nginx 反代 80→3000，cron 每天 04:23 跑聚合。域名 wowpvp.top（大陆机房需 ICP 备案后域名才可访问，HTTPS 证书待备案通过后配置，见 DEPLOY.md）。更新流程：本地提交推送 → 服务器 `cd /opt/wowpvp-guide && git pull`（或用 paramiko 重新打包上传）→ `npm ci && npm run build && pm2 restart wowpvp-guide`。注意：public/uploads 和 data/admin-config.json 不入 git，服务器上单独维护；服务器后台密码是独立强密码（不是 wowpvp-admin）。
+10. **部署**：已上线！腾讯云轻量服务器 Ubuntu 24.04（119.45.127.176，大陆机房），代码在 `/opt/wowpvp-guide`，PM2 守护（`pm2 status`），Nginx 反代 443→3000（**HTTPS 证书已用 Certbot 配好**，80 端口重定向 443；AGENTS 旧文「证书待配置」已过时）。**注意：服务器 /opt/wowpvp-guide 不是 git 仓库**，更新靠 paramiko 上传改动文件 → `npm run build` → `pm2 restart wowpvp-guide`（scripts/deploy-*.py 模式）。cron 每天 12:00 跑聚合+构建+重启，12:30 刷新浏览量+构建+重启。public/uploads 和 data/admin-config.json 不入 git，服务器上单独维护；服务器后台密码是独立强密码（不是 wowpvp-admin）。
 
 ## 典型迭代场景怎么改
 
@@ -55,3 +55,9 @@ Next.js 15 + TS + Tailwind v4 的中文 WoW PVP 攻略站，位于 `D:\wowpvp\wo
 - 限流/违禁词在 route.ts 顶部常量（评论 IP 10 分钟 5 条 + 每天 30 条；点赞 10 分钟 60 次；违禁词表含代练/外挂/博彩等）。
 - 前端组件 `components/HighlightComments.tsx`：划词气泡、跨 DOM 节点高亮（归一化空白匹配、splitText 包裹 sup.hl-count 角标、unwrap 重建）、抽屉。点赞：localStorage `hl_likes` 记录已赞 id（每浏览器每评论一次、可再点取消），乐观更新失败回滚；**组内评论按赞数降序（同赞按时间），抽屉分组按组总赞数降序**，摘要显示获赞最多的评论。样式 globals.css `.hl-*`（点赞按钮 `.hl-like-btn`）；z-index 9000，低于 spell-tip-card 的 9999，与技能 tooltip 共存（只操作文本节点，不用 innerHTML）。
 - 管理入口：`/admin/comments`（未登录 307 到 /admin），按赞数排序、可删除。部署用 `python scripts/deploy-likes.py`（或旧的 deploy-comments.py）。
+
+## 访问统计与首页热度/NEW（GoatCounter 自托管，2026-09-08 接入）
+
+- 统计：GoatCounter v2.7.0（单二进制 + SQLite），systemd 服务 `goatcounter.service`，监听 127.0.0.1:8081，Nginx 443 的 `/stats/` 反代。后台 https://wowpvp.top/stats/（admin@wowpvp.top，密码问用户/私存）。DB 在 `/opt/goatcounter/goatcounter.sqlite3`，**需纳入备份**。跟踪脚本在 `app/layout.tsx`（`data-goatcounter="https://wowpvp.top/stats/count"`）。curl 等爬虫 UA 会被自动丢弃。
+- 首页/职业页职业卡片的「🔥 热度」= 旗下专精页历史浏览量合计，数据源 `data/pageviews.json`（**服务器生成、不入 git**），由 `scripts/update-pageviews.py` 汇总：GoatCounter hit_stats 全量 + Nginx 日志中 2026-09-08 16:45（统计接入时刻）之前的页面访问，与旧值逐路径取 max 保证只增不减。服务器 cron 每天 12:30 刷新后重建。
+- **首页 NEW 徽章数据源已改**：`getSpecUpdatedMap()` 不再用 frontmatter.updated（会被批量改动带偏，导致 33 专精全亮），改用 `data/spec-section-updates.json` 各章节最新日期（7 天窗口，与章节目录 NEW 同源）；该 json 由 `python scripts/gen-section-updates.py` 在 content/specs 提交后重跑生成。
