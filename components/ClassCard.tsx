@@ -2,7 +2,7 @@ import Link from "next/link";
 import SpecBadge from "./SpecBadge";
 import ClassIcon from "./ClassIcon";
 import { classIconById, specIconBySlug } from "./icons-manifest";
-import { isRecentlyUpdated } from "@/lib/content";
+import { getPageviews, isRecentlyUpdated } from "@/lib/content";
 
 /** 与 content/meta/classes.json 中 specs 条目兼容的宽松结构 */
 export interface ClassCardSpec {
@@ -18,8 +18,13 @@ export interface ClassCardProps {
   name: string;
   color: string;
   specs: ClassCardSpec[];
-  /** slug → 更新日期，用于近一周更新的 NEW 徽章 */
+  /** slug → 更新日期，用于近一周有内容更新的 NEW 徽章 */
   updatedMap?: Record<string, string>;
+}
+
+/** 千分位格式化，如 2144 → "2,144" */
+function formatViews(n: number): string {
+  return n.toLocaleString("en-US");
 }
 
 /**
@@ -28,6 +33,12 @@ export interface ClassCardProps {
  */
 export default function ClassCard({ id, name, color, specs, updatedMap }: ClassCardProps) {
   const classIcon = classIconById[id] ?? null;
+  // 历史浏览量：旗下各专精页 PV 之和（data/pageviews.json，服务器生成）
+  const pageviews = getPageviews();
+  const heat = specs.reduce((n, spec) => {
+    const slug = spec.slug ?? `${id}-${spec.specId ?? spec.id ?? spec.name}`;
+    return n + (pageviews[`/specs/${slug}`] ?? 0);
+  }, 0);
 
   return (
     <section
@@ -42,8 +53,13 @@ export default function ClassCard({ id, name, color, specs, updatedMap }: ClassC
       <header className="flex items-center gap-3">
         <ClassIcon src={classIcon} color={color} alt={name} size={40} />
         <h3 className="text-base font-semibold text-base-100">{name}</h3>
-        <span className="ml-auto text-xs text-base-400">
-          {specs.length} 专精
+        <span className="ml-auto flex shrink-0 items-center gap-3 text-xs text-base-400">
+          {heat > 0 && (
+            <span title="旗下专精页历史浏览量合计">
+              🔥 热度 {formatViews(heat)}
+            </span>
+          )}
+          <span>{specs.length} 专精</span>
         </span>
       </header>
       <ul className="mt-4 space-y-2">

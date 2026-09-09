@@ -119,14 +119,59 @@ export function formatDate(raw: unknown): string {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
 
-/** slug → frontmatter.updated 映射（供列表页标注 NEW 徽章） */
+/**
+ * slug → 最近内容更新日期（供列表页标注 NEW 徽章）。
+ * 优先取 data/spec-section-updates.json 中该专精各章节的最新日期
+ * （按内容实际改动生成，frontmatter.updated 批量改动时会失真），
+ * 无章节数据时回退 frontmatter.updated。
+ */
 export function getSpecUpdatedMap(): Record<string, string> {
   const map: Record<string, string> = {};
+  const sectionDates = getSpecSectionUpdates();
   for (const s of getAllSpecs()) {
-    const f = formatDate(s.frontmatter.updated);
+    const sections = sectionDates[s.slug];
+    let f = "";
+    if (sections) {
+      for (const d of Object.values(sections)) {
+        const fd = formatDate(d);
+        if (fd > f) f = fd;
+      }
+    }
+    if (!f) f = formatDate(s.frontmatter.updated);
     if (f) map[s.slug] = f;
   }
   return map;
+}
+
+/** data/spec-section-updates.json：slug → {章节标题: 更新日期}；缺失返回 {} */
+export function getSpecSectionUpdates(): Record<string, Record<string, string>> {
+  const f = path.join(process.cwd(), "data", "spec-section-updates.json");
+  if (!fs.existsSync(f)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(f, "utf8"));
+  } catch {
+    return {};
+  }
+}
+
+/** data/pageviews.json：页面路径 → 历史浏览量；缺失返回 {}（服务器由 update-pageviews.py 生成） */
+export function getPageviews(): Record<string, number> {
+  const f = path.join(process.cwd(), "data", "pageviews.json");
+  if (!fs.existsSync(f)) return {};
+  try {
+    const parsed: unknown = JSON.parse(fs.readFileSync(f, "utf8"));
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+      const out: Record<string, number> = {};
+      for (const [k, v] of Object.entries(parsed as Record<string, unknown>)) {
+        const n = Number(v);
+        if (Number.isFinite(n) && n > 0) out[k] = n;
+      }
+      return out;
+    }
+  } catch {
+    /* 忽略损坏的 JSON */
+  }
+  return {};
 }
 
 /** 判断 updated 日期是否在近 N 天内（默认 7 天），用于 NEW 徽章 */
