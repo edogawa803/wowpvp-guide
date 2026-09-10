@@ -3,7 +3,7 @@ title: "狂暴战士"
 classId: "warrior"
 specId: "fury"
 role: "dps"
-updated: 2026-09-03
+updated: 2026-09-10
 order: 3
 ---
 
@@ -17,7 +17,7 @@ order: 3
 ![狂暴战士天赋树](/uploads/talents/warrior-fury-talents.jpg)
 
 ```Plain Text
-CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGYmZmZWYmZGjxMzMzYmZmlhZmZmZxMzMAAQYgNYZxoxMgMbYGLAmZxYBAmZAYwMGDGD
+CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGYmZmZWYmZGjxMzMzMzMzsMMmZmZxMzMAAQYgNYZxoxMgMbYGLAmZxYBAmZAYMLYMYM
 ```
 
 （1）左侧天赋
@@ -28,7 +28,7 @@ CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGYmZmZWYmZGjxMzMzYmZmlhZmZmZxMzMAAQYgNYZxoxMgMb
 
 （2）右侧天赋
 
-无变化
+面对贼法时，【血肉顺劈】换成【狂怒提振】
 
 （3）PVP天赋
 
@@ -117,21 +117,21 @@ A.【天身下凡】+【鲁莽】
 
 ②【斩杀】=【奥丁之怒】：卡CD打
 
-③高亮【怒击】：无论普通怒击还是【碎甲猛击】，触发【批斩】
+③高亮【怒击】：无论普通怒击还是【碎甲猛击】，即触发【劈斩】时
 
-④高亮【嗜血】：无论普通嗜血还是【浴血奋战】，触发【能量爆发】
+④【雷霆轰击】：延长【天神下凡】，保持减伤【脚踏实地】
 
-⑤【嗜血】：无论是普通嗜血还是【浴血奋战】
+⑤普通【怒击】：无论普通怒击还是【碎甲猛击】
 
-⑥【怒击】：无论普通嗜血还是【碎甲猛击】
+⑥【嗜血】：无论是普通嗜血还是【浴血奋战】、无论是否触发【能量爆发】
 
-\*⑦【雷霆一击】：无论普通雷霆还是【雷霆轰击】，需要追击、风筝、拉扯时——
+\*⑦【雷霆一击】：需要追击、风筝、拉扯时——
 
-A.AOE环境中（比如VS双近战，或者打猎人），保持【强化旋风斩】效果
+A.AOE环境中（比如VS双近战，或者打猎人），保持【强化旋风斩】效果，**优先级最高**
 
-A.没被减速/敌人不跑，不雷霆一击
+B.没被减速/敌人不跑，不雷霆一击
 
-B.有【勇士之矛】【风暴之锤】，后雷霆一击
+C.有【勇士之矛】【风暴之锤】，后雷霆一击
 
 节省键位宏
 
@@ -151,7 +151,7 @@ B.有【勇士之矛】【风暴之锤】，后雷霆一击
 
 【战斗怒吼】
 
-2. 爆发连招
+1. 爆发连招
 
 狂暴战是一个追求爆发数量>质量的专精，因此【鲁莽】和【天神下凡】早用早CD
 
