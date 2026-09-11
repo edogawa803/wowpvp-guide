@@ -3,7 +3,7 @@ title: "毁灭术士"
 classId: "warlock"
 specId: "destruction"
 role: "dps"
-updated: 2026-09-04
+updated: 2026-09-11
 order: 25
 ---
 
@@ -12,25 +12,21 @@ order: 25
 ## 一、种族天赋
 
 1. 种族：至高岭>>暗夜=黑铁>虚空精灵
-2. 天赋：地狱召唤者
+2. 天赋：枯萎-暗灼流
 
-![示意图](/uploads/position/warlock-destruction-01.jpg)
+![毁灭术天赋树](/uploads/talents/warlock-destruction-talents.jpg)
 
 ```Plain Text
-CsQAAAAAAAAAAAAAAAAAAAAAAsMGPwMjmtZGLMzMLDmxsMjZbxMAAYmZMzMLWgBmFjGzAY2iNGAAYMgZDAYmBzMzMGAAAmxMAAMPwwA
+CsQAAAAAAAAAAAAAAAAAAAAAAsMGzMjmtZGLMzMLzCzY2mxstYGAAMzMmZmFLwAziRjZAMbxGDAAMGwsBAMzgZmhZAAAYGzAAwYYA
 ```
 
-（1）左侧天赋：如果配合暗牧、第二个毁灭，【恐惧嚎叫】换【暗影之怒】
+（1）左侧天赋：如果配合暗牧、第二个毁灭、术士、法师等没有晕的，8-3【恐惧嚎叫】（群恐）换成【暗影之怒】（暗怒）
 
-（2）右侧天赋：如果敌方能够驱散诅咒（有法师、德鲁伊、萨满），【浩劫】换成【暴乱】
+（2）右侧天赋：如果敌方擅于驱散诅咒（没有法/德/萨），5-3【强化浩劫】换成7-2【粉碎混沌】，或者4-2【浩劫】换成【暴乱】
 
-（3）PVP天赋：常驻【邪能裂痕】
+![强化浩劫](/uploads/talents/warlock-destruction-qianghua-haojie.jpg)
 
-①打双菜刀出【小鬼本能】+【传送门大师】
-
-②打一菜一法出【小鬼本能】+【虚空守卫】
-
-③打双法刀出【虚空守卫】+【传送门大师】
+（3）PVP天赋：打纯法刀【夺魂】换【邪能裂痕】
 
 ## 二、装备属性
 
