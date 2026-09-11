@@ -3,7 +3,7 @@ title: "恩护唤魔师"
 classId: "evoker"
 specId: "preservation"
 role: "healer"
-updated: 2026-09-03
+updated: 2026-09-11
 order: 30
 ---
 
@@ -13,10 +13,10 @@ order: 30
 
 1. 天赋：塑焰
 
-![天赋](/uploads/talents/evoker-preservation-talents.jpg)
+![奶龙天赋树](/uploads/talents/evoker-preservation-talents.jpg)
 
 ```Plain Text
-CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz22ADzMDzMGmthBAAzMMzMGDzEmZAAAgtZmZaGjZmZbMDAMmBWALgZYCZzwmhBwMDD
+CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAegZmZ22GYYmZYmxgthBAAzMjZmxYYmwMDAAAsNzMTzgZmZZMDAMmBWALgZYCZzwmhBwMDD
 ```
 
 （1）左侧天赋：

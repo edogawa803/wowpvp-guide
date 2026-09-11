@@ -3,7 +3,7 @@ title: "神圣圣骑士"
 classId: "paladin"
 specId: "holy"
 role: "healer"
-updated: 2026-09-03
+updated: 2026-09-11
 order: 28
 ---
 
@@ -14,10 +14,10 @@ order: 28
 1. 种族：人类=黑铁
 2. 天赋-军备震击流
 
-![示意图](/uploads/position/paladin-holy-01.jpg)
+![奶骑天赋树](/uploads/talents/paladin-holy-talents.jpg)
 
 ```Plain Text
-CEEAAAAAAAAAAAAAAAAAAAAAAAAAAbAwMAADWGmZMzyMjlZYMsNWMzCTTMLzwMYMbZAYAYBsZ2mZGAEAwMzy2itZG2YDM2YYmxMjZAMzAgBjGA
+CEEAAAAAAAAAAAAAAAAAAAAAAAAAALAwMAADWGmZMzyMjlZYMsNWMzCTTMLzwMYMbZAYAYBsZ2mZGAEAwMzy2itZG2YDM2YYmxMjZAMzAgBjGA
 ```
 
 （1）左侧天赋：
@@ -107,7 +107,7 @@ CEEAAAAAAAAAAAAAAAAAAAAAAAAAAbAwMAADWGmZMzyMjlZYMsNWMzCTTMLzwMYMbZAYAYBsZ2mZGAEA
 
 【圣洁武器】俗称军备剑：灵魂链接机制，吃控制不触发，队友残血有军备剑，交章/无敌触发link效果就能活
 
-②获取军备的四种方式
+②获取军备的五种方式
 
 方式一：【神圣军备】技能本身2层，剑盾轮流给，举例：第一层是盾，第二层是剑，第三个是盾依此类推
 
@@ -127,6 +127,20 @@ b.如果队友都没有军备，给40码内没卡视野的距离最近一个玩�
 
 （2）如果队友都没有军备，给40码内没卡视野的距离最近一个玩家
 
+方式五：【光环掌握】送军备（【天堂回声】），光掌送当前显示的军备，且不消耗主动军备的CD/层数，按照就近就无原则给队友
+
+a.优先给没有同类型军备的另一个玩家
+
+b.如果队友都没有军备，给40码内没卡视野的距离最近一个玩家
+
+c.送军备类型举例
+
+当前2层军备且军备盾可用，开光掌给军备盾，不消耗军备层数CD，军备盾可用
+
+当前1层军备剑，开光掌给军备剑，不消耗军备层数CD，军备剑可用
+
+当前0层军备，军备盾CD中，开光掌给军备盾，不影响军备CD
+
 ③军备刷灌注，灌注减军备CD【铸剑为光】【骁勇】
 
 刷灌注方法一：等军备自然消散，20秒持续时间
@@ -135,9 +149,9 @@ b.如果队友都没有军备，给40码内没卡视野的距离最近一个玩�
 
 4. S2套装机制
 
-2件套：【圣光灌注】使【圣光闪现】的治疗效果额外提高50%，并使【强效审判】的吸收效果额外提高50%。
+2件套：【圣光灌注】使【圣光闪现】的治疗量额外提高 100%，使大审判的吸收量额外提高 100%。
 
-4件套：【审判】现在有10%的几率给予【圣光灌注】。【圣光术】现在有50%的几率给予【圣光灌注】，但其法力消耗提高10%。
+4件套：【审判】现在有 20% 的几率使你获得【圣光灌注】。【圣光术】现在有 100% 的几率使你获得【圣光灌注】，但法力消耗提高 50%。
 
 增强【圣光灌注】，提升【审判】价值
 
