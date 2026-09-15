@@ -3,7 +3,7 @@ title: "恢复德鲁伊"
 classId: "druid"
 specId: "restoration"
 role: "healer"
-updated: 2026-09-03
+updated: 2026-09-15
 order: 31
 ---
 
@@ -17,7 +17,7 @@ order: 31
 ![奶德天赋树](/uploads/talents/druid-restoration-talents.jpg)
 
 ```Plain Text
-CkGAAAAAAAAAAAAAAAAAAAAAAMMmZBjxMzsMmZMmNmNbzAAAAAAAAAAglZIbmx0MzMwsZmZmZxgZAAAAAMAAGw22YBTzMLDAAQALMm5BGmxGoZAwMDAYA
+CkGAAAAAAAAAAAAAAAAAAAAAAMMmZhZMm5BmlxMjxsxsZbGAAAAAAAAAAsMDZzMmmZmBmNzMzMLGMDAAAAgBAwA22GLYamZZAAACYBmZGmxGoZAwMDAYA
 ```
 
 （1）左侧天赋：
