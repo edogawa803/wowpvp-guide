@@ -3,7 +3,7 @@ title: "恩护唤魔师"
 classId: "evoker"
 specId: "preservation"
 role: "healer"
-updated: 2026-09-11
+updated: 2026-09-19
 order: 30
 ---
 
@@ -39,14 +39,23 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAegZmZ22GYYmZYmxgthBAAzMjZmxYYmwMDAAAsNzMTzgZmZZMD
 
 ## 二、套装属性
 
-1. 急速>=全能
+1. 急速>25%全能>=精通
 
-\*可能挨打合理全能，然后急速
+\*25%全能，剩余急速精通
 
 2. 套装：四件套不要胸（胸没有急速），大全能小急速胚子
-3. 散件：工程急速鞋子，制造业全能急速护腕（美化）+披风（美化）+1个戒指，其他部位全能急速制造业
+
+\*以下特殊攻略写在暴雪削弱/修复之前，注意时效\*
+
+\*S2团本烈毒之渊尾王掉落特效装，在PVP场内是67%效果（PTR）
+
+PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NPC购买贴膜【征服者的恶毒清漆】
+
+奶龙——锁甲胸精通特效，可以做胚子
+
+3. 散件：制造业全能急速护腕（美化）+披风（美化），急速精通2个戒指+项链，其他部位全能急速制造业
 4. 美化：奥纹内衬（护腕+披风）
-5. 宝石：感知鸡血石，无瑕万能榄石（急速全能）
+5. 宝石：感知鸡血石，无瑕迅捷紫晶（精通急速）
 6. 附魔：
 
 附魔头盔 - 强化加速祝福
@@ -55,7 +64,7 @@ CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAegZmZ22GYYmZYmxgthBAAzMjZmxYYmwMDAAAsNzMTzgZmZZMD
 奥纹魔线
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 银月城之捷
-武器：附魔武器 - 哈谢仪式
+武器：附魔武器 - 朗多雷之锐
 
 ## 三、核心机制
 
