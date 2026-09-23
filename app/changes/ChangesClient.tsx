@@ -43,11 +43,21 @@ function Item({ item }: { item: ChangeItem }) {
   );
 }
 
+/** 批次倒序：越近的改动越靠上；无批次 = 12.1 初始补丁（最旧）。稳定排序，同批次保持原相对顺序。 */
+function byBatchDesc<T extends { batch?: string }>(arr: T[]): T[] {
+  return [...arr].sort((a, b) => {
+    const ba = a.batch ?? "";
+    const bb = b.batch ?? "";
+    return bb > ba ? 1 : bb < ba ? -1 : 0;
+  });
+}
+
 function ItemList({ items }: { items: ChangeItem[] }) {
-  if (items.length === 0) return null;
+  const sorted = byBatchDesc(items);
+  if (sorted.length === 0) return null;
   return (
     <ul className="list-disc space-y-2.5 pl-5 marker:text-accent-500">
-      {items.map((item, i) => (
+      {sorted.map((item, i) => (
         <Item key={i} item={item} />
       ))}
     </ul>
@@ -90,7 +100,7 @@ function Block({ section }: { section: ChangeSection }) {
       </p>
       {section.note && <Note note={section.note} />}
       <ItemList items={section.items ?? []} />
-      {(section.subsections ?? []).map((sub, i) => (
+      {byBatchDesc(section.subsections ?? []).map((sub, i) => (
         <div key={i} className="space-y-2 pl-3">
           <p className="text-xs font-semibold tracking-wide text-base-300">
             {sub.name}
@@ -143,7 +153,7 @@ function collectSpecBlocks(
   for (const s of pvpCls?.subsections ?? []) {
     if (s.specSlug === slug) blocks.push(s);
   }
-  return blocks.filter(blockHasContent);
+  return byBatchDesc(blocks.filter(blockHasContent));
 }
 
 /** 专精卡片：专精名下聚合该专精的全部改动 */
@@ -297,34 +307,36 @@ export default function ChangesClient({ classes, data }: Props) {
               </section>
             )}
 
-            {(data.pvp?.general ?? []).length > 0 && (
+            {((data.pvp?.general ?? []).length > 0 ||
+              (data.pvp?.sections ?? []).length > 0) && (
               <section className="space-y-3">
                 <h3 className="flex items-center gap-2 text-lg font-bold text-accent-400">
                   <span className="inline-block h-3.5 w-3.5 rounded-sm bg-accent-500" />
                   PVP 通用
                 </h3>
-                <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
-                  <ItemList items={data.pvp?.general ?? []} />
-                </div>
+                {(data.pvp?.general ?? []).length > 0 && (
+                  <div className="rounded-lg border-2 border-accent-500/50 bg-accent-500/5 p-4 sm:p-5">
+                    <ItemList items={data.pvp?.general ?? []} />
+                  </div>
+                )}
+                {byBatchDesc(data.pvp?.sections ?? []).map((section, i) => (
+                  <div key={i} className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
+                    <div className="border-b border-base-700 bg-base-800/60 px-4 py-2.5">
+                      <span className="text-sm font-semibold text-base-100">
+                        {section.name}
+                      </span>
+                      {formatBatch(section.batch) && (
+                        <BatchBadge label={formatBatch(section.batch)!} />
+                      )}
+                    </div>
+                    <div className="space-y-4 p-4 sm:p-5">
+                      {section.note && <Note note={section.note} />}
+                      <ItemList items={section.items ?? []} />
+                    </div>
+                  </div>
+                ))}
               </section>
             )}
-
-            {(data.pvp?.sections ?? []).map((section, i) => (
-              <div key={i} className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
-                <div className="border-b border-base-700 bg-base-800/60 px-4 py-2.5">
-                  <span className="text-sm font-semibold text-base-100">
-                    {section.name}
-                  </span>
-                  {formatBatch(section.batch) && (
-                    <BatchBadge label={formatBatch(section.batch)!} />
-                  )}
-                </div>
-                <div className="space-y-4 p-4 sm:p-5">
-                  {section.note && <Note note={section.note} />}
-                  <ItemList items={section.items ?? []} />
-                </div>
-              </div>
-            ))}
           </div>
         )}
 
