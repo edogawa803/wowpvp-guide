@@ -732,6 +732,15 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg"
  },
+ "33206": {
+  "name": "痛苦压制",
+  "desc": "使一个友方目标受到的所有伤害降低40%，持续8。昏迷时仍可施放。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "1.5 秒冷却",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_painsupression.jpg"
+ },
  "33786": {
   "name": "旋风",
   "desc": "将敌方目标吹上天空，使其迷惑，但也无法被攻击，最多持续5。德鲁伊在同一时间内只能对一个目标使用旋风。",
@@ -1108,6 +1117,15 @@
   "desc": "在你的永久食尸鬼周围引发一场邪恶爆炸，对附近的敌人造成点暗影伤害，并将其进化为畸兽，极大地强化其技能。\r\n\r\n凋零缠绕和扩散会使此效果的持续时间延长1.1秒。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_festergutrotface.jpg"
+ },
+ "64843": {
+  "name": "神圣赞美诗",
+  "desc": "在5内为64844A1码范围内的所有小队或团队成员恢复点生命值。每次治疗都会使所有目标受到的治疗提高4%，持续15，此效果可叠加。\r\n\r\n在引导神圣赞美诗期间，你获得守护之魂。\r\n\r\n目标超过个时治疗效果降低。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "3 分钟冷却",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinehymn.jpg"
  },
  "65793": {
   "name": "闪现",
@@ -2021,6 +2039,14 @@
   "duration": "20 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_void blast.jpg"
  },
+ "194384": {
+  "name": "救赎",
+  "desc": "真言术：盾、快速治疗、暗影愈合、恳求和真言术：耀会对你的目标施放救赎，持续15。\r\n\r\n你的法术伤害会治疗所有受到救赎影响的目标，治疗量相当于该伤害的46%。在治疗的目标超过5个时，治疗效果降低。\r\n\r\n不在团队中时，治疗量提高40%。",
+  "castTime": "瞬发",
+  "range": "60 码",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_atonement.jpg"
+ },
  "195072": {
   "name": "邪能冲撞",
   "desc": "向前冲刺，引燃路径上的一切，造成43.5%攻击强度点混乱伤害。",
@@ -2845,6 +2871,13 @@
   "cooldown": "45 秒冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_unholydeathknight_deathsembrace.jpg"
  },
+ "278188": {
+  "name": "光合作用",
+  "desc": "",
+  "castTime": "瞬发",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_sunfall.jpg"
+ },
  "278454": {
   "name": "牺牲咆哮",
   "desc": "命令你的宠物保护一名盟友，使其受到的伤害降低15%，但受保护目标受到伤害的50%会转移给你的宠物。\r\n\r\n持续10，或直到你宠物的生命值低于25%。",
@@ -2877,6 +2910,12 @@
   "cooldown": "1.5 分钟冷却",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_sindragosa.jpg"
+ },
+ "279854": {
+  "name": "冰河突击",
+  "desc": "冰风暴每次击中时有279855h%的几率召唤寒冰彗星，冲击目标及附近的敌人，造成点冰霜伤害。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_cometstorm2.jpg"
  },
  "280583": {
   "name": "灸灼",
@@ -3474,6 +3513,14 @@
   "range": "25 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_azurestrike.jpg"
  },
+ "363534": {
+  "name": "回溯",
+  "desc": "回溯码内所有盟友此前秒中受到的所有伤害的0%，至少治疗点生命值。\r\n\r\n不在团队中时，治疗量提高%。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "duration": "4 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_rewind.jpg"
+ },
  "363916": {
   "name": "黑曜鳞片",
   "desc": "强化你的鳞片，使受到的伤害降低30%，并在8内恢复相当于所阻挡伤害量的生命值。持续12。",
@@ -3482,6 +3529,23 @@
   "cooldown": "1 秒冷却",
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_dragonscales.jpg"
+ },
+ "364342": {
+  "name": "青铜龙的祝福",
+  "desc": "编织时间线，使小队和团队所有成员的主要移动技能的冷却时间缩短%，持续3600。",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "cooldown": "15 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_blessingofthebronze.jpg"
+ },
+ "364343": {
+  "name": "回响",
+  "desc": "用时光能量封裹一名盟友，为其恢复点生命值，并使你下一个治疗法术对该盟友额外施放一次，治疗量为正常的%。精华法术无法回响。",
+  "cost": "2 精华",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "15 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_echo.jpg"
  },
  "365350": {
   "name": "奥术涌动",
@@ -3500,6 +3564,14 @@
   "cooldown": "8 秒冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_fontofmagic_green.jpg"
  },
+ "366155": {
+  "name": "逆转",
+  "desc": "逆转一名盟友的伤势，立即为其恢复前秒内受到伤害的%，并在12内为其恢复点生命值。\r\n\r\n当逆转的治疗爆击时，其持续时间延长2秒，最多延长秒。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_reversion.jpg"
+ },
  "368364": {
   "name": "树皮术",
   "desc": "你的皮肤变得如树皮般坚硬，受到的所有伤害降低20%，受到伤害也不会延迟施法。持续8。\r\n\r\n这个法术可以在昏迷、冰冻、瘫痪、恐惧或沉睡时使用。可在所有形态下使用。",
@@ -3507,6 +3579,28 @@
   "cooldown": "1.5 分钟冷却",
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stoneclawtotem.jpg"
+ },
+ "369990": {
+  "name": "上古之火",
+  "desc": "使用翡翠之花或青翠之拥治疗你自己会使你下一个活化烈焰的施法时间缩短%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_mote_fire01.jpg"
+ },
+ "370537": {
+  "name": "静滞",
+  "desc": "复制你接下来的0个有益法术，将其存入一道时空谜锁。你可以在秒内随时重新激活静滞，快速释放出其中的魔法。",
+  "castTime": "瞬发",
+  "cooldown": "1.5 分钟冷却",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stasis.jpg"
+ },
+ "370960": {
+  "name": "翡翠交融",
+  "desc": "沟通翡翠梦境，每秒恢复%的生命值和%的法力值，持续5。过量治疗会转移到370984r码内一名受伤的盟友身上。\r\n\r\n可以在昏迷、迷惑、瘫痪或沉默时施放。",
+  "castTime": "瞬发",
+  "cooldown": "3 分钟冷却",
+  "duration": "5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_green_01.jpg"
  },
  "372245": {
   "name": "天空霸主",
@@ -3525,6 +3619,12 @@
   "duration": "5 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_gouge.jpg"
  },
+ "372527": {
+  "name": "时光之主",
+  "desc": "回响复制治疗量提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_innatemagic4.jpg"
+ },
  "373208": {
   "name": "震荡射击",
   "desc": "使目标眩晕，移动速度降低50%，持续6。",
@@ -3533,6 +3633,26 @@
   "cooldown": "5 秒冷却",
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_stun.jpg"
+ },
+ "373270": {
+  "name": "缚誓生命",
+  "desc": "青翠之拥会暂时将你的生命与一名盟友联结在一起，使你对你们其中一人产生治疗效果时，该效果可以让另一名伙伴获得%的治疗。持续8。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_hoverred.jpg"
+ },
+ "374346": {
+  "name": "震魂摄魄",
+  "desc": "压迫怒吼从每个敌人身上移除个激怒效果，冷却时间缩短0秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_oppressingroar2.jpg"
+ },
+ "374348": {
+  "name": "新生光焰",
+  "desc": "黑曜鳞片用新生光焰环绕着你，将所阻挡伤害的%转化为治疗效果，持续8。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_masterylifebinder_red.jpg"
  },
  "374606": {
   "name": "抽血",
@@ -3596,6 +3716,12 @@
   "cooldown": "1.5 分钟冷却",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_warrior_championsspear.jpg"
  },
+ "376164": {
+  "name": "本源奥秘",
+  "desc": "你造成的魔法伤害提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_studentofmagic.jpg"
+ },
  "377077": {
   "name": "冰封勇士之怒",
   "desc": "冰霜打击和冰川突进有额外15%的几率触发白霜，当白霜激活时，凛风冲击会产生8点符文能量。",
@@ -3633,6 +3759,12 @@
   "desc": "幽魂之狼会移除诱捕效果，且在前3内，你的移动速度额外提高%。每秒只能触发一次。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_longevity.jpg"
+ },
+ "378196": {
+  "name": "黄金时刻",
+  "desc": "逆转会立即恢复目标在最近秒内所受伤害的%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_armor_waistoftime_d_01.jpg"
  },
  "378437": {
   "name": "轻驰飞翔",
@@ -4122,6 +4254,15 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_engineering.jpg"
  },
+ "406732": {
+  "name": "空间悖论",
+  "desc": "为你和最近的友方治疗者唤起悖论，使你们能够在移动时施法，并使大部分法术的射程提高%，持续10。\r\n\r\n如果你的目标不是治疗者，则会影响407497A1码内最近的治疗者。",
+  "castTime": "瞬发",
+  "range": "60 码",
+  "cooldown": "3 分钟冷却",
+  "duration": "10 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stretchtime.jpg"
+ },
  "406835": {
   "name": "愤怒复仇",
   "desc": "愤怒之锤对生命值低于%的目标造成的伤害提高%。",
@@ -4289,6 +4430,14 @@
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frost.jpg"
  },
+ "419458": {
+  "name": "迅捷治愈",
+  "desc": "消耗愈合、野性成长或回春术效果，立即为一名盟友恢复4.5点生命值。",
+  "castTime": "瞬发",
+  "range": "45 码",
+  "cooldown": "10 秒冷却",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_idolofrejuvenation.jpg"
+ },
  "420305": {
   "name": "汇聚风暴",
   "desc": "你的毁灭闪电每击中一个目标，都会使你下一个风暴打击的伤害提高%，最多叠加198300u层。",
@@ -4376,12 +4525,26 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_cobrashot.jpg"
  },
+ "427453": {
+  "name": "圣光之锤",
+  "desc": "凝聚圣光之力，挥舞战锤重击敌人，造成1045.2%攻击强度点神圣伤害，并对周围最多7名敌人造成522%攻击强度点神圣伤害。\r\n\r\n同时召下苍穹之锤打击周围的3名敌人，对每个目标造成52.1%攻击强度点神圣伤害。",
+  "cost": "3 神圣能量",
+  "castTime": "瞬发",
+  "range": "14 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mace_1h_gryphonrider_d_02_silver.jpg"
+ },
  "427915": {
   "name": "献祭光环",
   "desc": "将自身包裹在烈焰中，立即对258921A1码范围内的敌人造成33.4%攻击强度点混乱伤害，并在6内辐射点混乱伤害。\r\n\r\n在6内产生点恶魔之怒。\r\n\r\n产生点恶魔之怒。\r\n\r\n在6内产生点恶魔之怒。",
   "castTime": "瞬发",
   "duration": "6 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_immolation.jpg"
+ },
+ "429647": {
+  "name": "娴熟打击",
+  "desc": "致死打击和猛击的伤害提高25%。\r\n\r\n顺劈斩和旋风斩的伤害提高15%。\r\n\r\n盾牌猛击额外产生4点怒气值。复仇和斩杀的怒气值消耗降低-10点。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warrior_sharpenblade.jpg"
  },
  "429686": {
   "name": "群体缠绕",
@@ -4435,6 +4598,14 @@
   "desc": "施放灰烬觉醒后，你的下2个消耗神圣能量的技能会对目标施加晨光，在内造成431380o1点光辉伤害或恢复431381o1点生命值。\r\n\r\n晨光的伤害和治疗效果的8%会辐射给周围的盟友或敌人，目标超过5个时效果降低。\r\n\r\n晨光的治疗效果不会转移给圣光道标。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_heraldofthesunpaladin_dawnlight.jpg"
+ },
+ "431625": {
+  "name": "苍穹之锤",
+  "desc": "苍穹之锤爆击时对周围敌人造成伤害，数值相当于其伤害的50%。\r\n\r\n受该效果影响的敌人对你造成的伤害降低5%，持续8。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_intercession.jpg"
  },
  "431870": {
   "name": "坚决",
@@ -4514,12 +4685,26 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_lightsmithpaladin_sacredweapon.jpg"
  },
+ "433895": {
+  "name": "吸血鬼打击",
+  "desc": "以吸血鬼之力发起一次打击，造成169.9%攻击强度点暗影伤害，并为你恢复1%的最大生命值。\r\n\r\n同时使你获得鲜血女王的精华，持续20。",
+  "cost": "1 符文",
+  "castTime": "瞬发",
+  "range": "5 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_sanlayndeathknight_vampiricstrike.jpg"
+ },
  "433998": {
   "name": "野兽顺劈",
   "desc": "近战攻击还会击中附近所有敌人。目标数量超过8个后造成的伤害降低。",
   "castTime": "瞬发",
   "range": "5 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_sickem.jpg"
+ },
+ "434075": {
+  "name": "疯狂嗜血",
+  "desc": "鲜血女王的精华可以额外叠加2层，每层使你的凋零缠绕和灵界打击的伤害提高5%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sulfurelemental_blood.jpg"
  },
  "434506": {
   "name": "狱火箭",
@@ -4548,6 +4733,12 @@
   "castTime": "瞬发",
   "duration": "15 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_bloodandthunder.jpg"
+ },
+ "436148": {
+  "name": "贯地电流",
+  "desc": "闪电打击还会对目标周围的敌人造成167.7%攻击强度点自然伤害。目标超过5个时伤害降低。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_thunderstruck.jpg"
  },
  "436335": {
   "name": "群体裂解",
@@ -4618,6 +4809,12 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg"
  },
+ "440995": {
+  "name": "动脉出血",
+  "desc": "每层巨人神力使你的撕裂和重伤的伤害提高3%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_butcher_gushingwounds.jpg"
+ },
  "441206": {
   "name": "群龙之首",
   "desc": "群体裂解每击中一个目标，就会使深呼吸的剩余冷却时间缩短1.1秒。",
@@ -4657,6 +4854,12 @@
   "duration": "4 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg"
  },
+ "443264": {
+  "name": "泰坦之赐",
+  "desc": "精华迸发使你下一个精华技能的效果提高%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg"
+ },
  "443425": {
   "name": "灵魂行者之势",
   "desc": "使用带有施法时间的法术会使灵魂行者的恩赐和灵魂行者的神盾的持续时间延长0秒，最多可延长0秒。",
@@ -4681,6 +4884,13 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg"
  },
+ "443532": {
+  "name": "黑暗之缚",
+  "desc": "血液沸腾造成的伤害提高50%，现在造成暗影冰霜伤害。\r\n\r\n暗影冰霜伤害会施加2层死神印记，爆击时施加4层。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulbombdebuffsmall.jpg"
+ },
  "443592": {
   "name": "众神聚心",
   "desc": "天神御身可以在持续期间再施放一次，召唤所有至尊天神同时协助你，产生443591%的效果。",
@@ -4701,11 +4911,23 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_spellslingermage_splintersblue.jpg"
  },
+ "444088": {
+  "name": "吞噬烈焰",
+  "desc": "裂解造成的伤害会消耗受到伤害的敌人身上0.1秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。\r\n\r\n葬火造成的伤害会消耗受到伤害的敌人身上0秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowflames_wave.jpg"
+ },
  "444244": {
   "name": "天启现世",
   "desc": "亡者大军和冰霜巨龙之怒会召唤全部4名天启骑士协助你作战，持续0秒。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_fourhorsemen.jpg"
+ },
+ "444322": {
+  "name": "生命烬火",
+  "desc": "黑曜鳞片还会施加给目标或附近个受伤的盟友，产生%的效果。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_cinderbloom_petal.jpg"
  },
  "444347": {
   "name": "死亡冲锋",
@@ -4812,6 +5034,21 @@
   "desc": "向敌人射出一股宇宙虚空能量，造成点暗影伤害。\r\n\r\n产生0点狂乱值。",
   "castTime": "瞬发"
  },
+ "451049": {
+  "name": "力量的重担",
+  "desc": "奥术冲击的伤害提高30%。\r\n\r\n奥术脉冲的伤害提高20%。",
+  "castTime": "瞬发",
+  "duration": "12 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ragnaros_heart.jpg"
+ },
+ "451177": {
+  "name": "恐惧创痕",
+  "desc": "毁灭还会施加流血，在内造成点伤害，同时削弱目标的力量，使其对你造成的伤害降低%。\r\n\r\n恐惧创痕不会受到生死循环影响。如果再次施加获得猛虎之怒增益的恐惧创痕，则新的恐惧创痕会造成猛虎之怒激活时的伤害。",
+  "castTime": "瞬发",
+  "range": "100 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_feraldruid_openwounds.jpg"
+ },
  "451500": {
   "name": "能量爆裂",
   "desc": "当你消耗“幻灭踢！”效果时，有100%的几率产生1点真气。",
@@ -4844,6 +5081,14 @@
   "desc": "立即恢复%的生命值，并在6内额外恢复%的生命值。",
   "castTime": "瞬发",
   "cooldown": "1 分钟冷却"
+ },
+ "453094": {
+  "name": "光晕",
+  "desc": "在你周围制造一个暗影能量之环，迅速扩散到半径40码的范围，为盟友恢复最多161%法术强度点生命，并对敌人造成点暗影伤害。\r\n\r\n目标数量超过个后造成的治疗量降低。",
+  "castTime": "瞬发",
+  "range": "30 码",
+  "duration": "3 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo.jpg"
  },
  "454421": {
   "name": "命运交易",
@@ -4956,6 +5201,13 @@
   "range": "40 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_impalingbolt.jpg"
  },
+ "460049": {
+  "name": "苦痛凌虐",
+  "desc": "当吸血鬼打击对受到你血之疫病影响的敌人造成伤害时，会使该疾病的持续时间延长3.1秒，并对该敌人造成其剩余伤害的10%。",
+  "castTime": "瞬发",
+  "duration": "30 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodbath.jpg"
+ },
  "460280": {
   "name": "升龙扫",
   "desc": "升龙霸将敌人击飞到空中，并使其缓慢下落着地。",
@@ -5024,6 +5276,14 @@
   "castTime": "瞬发",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_bg_killflagcarriers_grabflag_capit.jpg"
+ },
+ "466930": {
+  "name": "黑蚀箭",
+  "desc": "你尝试终结一个受伤的目标，造成348.4%攻击强度点暗影伤害，并在8内造成468572o1点暗影伤害。只能对生命值高于80%或低于20%的敌人使用。",
+  "cost": "10 集中值",
+  "castTime": "瞬发",
+  "range": "40 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_darkrangerhunter_blackarrow.jpg"
  },
  "467307": {
   "name": "疾风呼啸踢",
@@ -5129,6 +5389,13 @@
   "range": "40 码",
   "duration": "12 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_focusedstrikes.jpg"
+ },
+ "470670": {
+  "name": "疾风乱打",
+  "desc": "你的自动攻击有几率产生1-2层疾风拳势。施放怒雷破会释放所有疾风拳势，每层造成点物理伤害。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_faction_shadopan_assault.jpg"
  },
  "471186": {
   "name": "嗜血",
@@ -5299,6 +5566,13 @@
   "duration": "15 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg"
  },
+ "1226288": {
+  "name": "技巧射击",
+  "desc": "加里维克斯每1220290T1秒获得一层技巧射击。\r\n\r\n当达到层或改变主要目标时，将会释放所有射击，每层造成点物理伤害并每1220375T1秒额外造成7点火焰伤害，持续1220375D。此效果可叠加，且无法被躲闪。",
+  "castTime": "瞬发",
+  "range": "50000 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_packhobgoblin.jpg"
+ },
  "1227751": {
   "name": "狂战士咆哮",
   "desc": "狂暴之吼还能使1219209A1码内的队友在5内受到的下一个控制效果的持续时间缩短50%。",
@@ -5408,6 +5682,13 @@
   "duration": "5 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_burnout.jpg"
  },
+ "1242236": {
+  "name": "毁灭",
+  "desc": "对码内的敌人造成10点物理伤害和短暂的昏迷效果。",
+  "castTime": "瞬发",
+  "range": "20 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_boomerangrush.jpg"
+ },
  "1243307": {
   "name": "以太调谐",
   "desc": "奥术飞弹现在以50%的效能额外攻击2个目标。",
@@ -5458,6 +5739,12 @@
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_robe_raidmage_i_01.jpg"
  },
+ "1246126": {
+  "name": "欧恩哈拉的召唤",
+  "desc": "自然迅捷现在同样影响旋风，但其冷却时间增加60秒。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ravenform.jpg"
+ },
  "1246169": {
   "name": "恶魔追击",
   "desc": "冲向你的目标，对其造成点混沌伤害，将其定在原地1.5，并在内对路径上最多名敌人造成370969o1点混沌伤害。",
@@ -5504,6 +5791,12 @@
   "castTime": "瞬发",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_burstofcold.jpg"
+ },
+ "1248014": {
+  "name": "双系精锐",
+  "desc": "冰霜法术的爆击伤害提高$?a137020[20]?a137019[20][20]%。\r\n\r\n$?a137020[粉碎伤害提高40%。\r\n\r\n暴风雪的伤害提高15%。]?a137019[炎爆术的伤害提高15%。\r\n\r\n烈焰风暴的伤害提高15%。][冰枪术和炎爆术的伤害提高40%。]",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_dualwieldspecialization.jpg"
  },
  "1248704": {
   "name": "天火踢",
@@ -5580,6 +5873,14 @@
   "range": "100 码",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_siege_engineer_magnetic_lasso.jpg"
  },
+ "1251370": {
+  "name": "闪电打击",
+  "desc": "隐现的风暴驾驭元素之力，每1251356t1秒在玩家位置召唤风暴，对码范围内的玩家造成35点自然伤害并将其击退。",
+  "castTime": "瞬发",
+  "range": "200 码",
+  "duration": "2 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stormreach.jpg"
+ },
  "1251417": {
   "name": "幽灵视觉",
   "desc": "让你可以看到实体障碍后面的敌人和宝藏，包括潜行和隐形的敌人。持续8。\r\n\r\n失控效果会打断此效果。",
@@ -5633,6 +5934,11 @@
   "desc": "恐惧瘟疫有%的几率唤醒死者，使一个次级食尸鬼掘地而出并跃向目标，以%的效果将其腐化。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_deathknight_forbiddenknowledge.jpg"
+ },
+ "1256581": {
+  "name": "麦琳瑟拉的祝福",
+  "desc": "从你的目标处绽放生命之花，为其和码内最多名其他盟友治疗点生命值。如果附近没有受伤的盟友，绽放可能会多次治疗你的主要目标。",
+  "castTime": "瞬发"
  },
  "1257703": {
   "name": "弹无虚发",
@@ -5753,6 +6059,19 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_criticalshot.jpg"
  },
+ "1265402": {
+  "name": "冰霜撕咬",
+  "desc": "施法者撕咬目标，造成7点冰霜伤害。",
+  "castTime": "瞬发",
+  "duration": "-0 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_frostjaw.jpg"
+ },
+ "1265547": {
+  "name": "血腥刺激",
+  "desc": "每层鲜血女王的精华使你的精通额外提高0.2.1%。\r\n\r\n恐惧瘟疫的伤害提高20%，恶性瘟疫的伤害提高10%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_bloodthirst.jpg"
+ },
  "1265640": {
   "name": "霜巢之眷",
   "desc": "",
@@ -5793,6 +6112,11 @@
   "desc": "冰霜之柱会召唤托尔贝恩，持续秒。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_fourhorsemen.jpg"
+ },
+ "1265993": {
+  "name": "精华之泉",
+  "desc": "火焰吐息有%的几率产生精华迸发。",
+  "castTime": "瞬发"
  },
  "1266081": {
   "name": "月光战轮",
@@ -5888,6 +6212,13 @@
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg"
  },
+ "1270840": {
+  "name": "削肉剔骨",
+  "desc": "致死打击爆击会使你的撕裂和重伤的伤害提高15%，持续8。",
+  "castTime": "瞬发",
+  "duration": "8 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_deepcuts.jpg"
+ },
  "1270847": {
   "name": "强化解除诅咒",
   "desc": "对友方目标施放解除诅咒时，也会对自己施放一次，但其冷却时间延长0秒。",
@@ -5908,6 +6239,12 @@
   "duration": "8 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_demonhunter_eternalhunt.jpg"
  },
+ "1271839": {
+  "name": "创伤加剧",
+  "desc": "你的恐惧创痕使受影响敌人从你的持续流血伤害效果中受到的伤害提高8%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg"
+ },
  "1271925": {
   "name": "无所畏惧",
   "desc": "狂暴之怒的冷却时间缩短50%，且狂暴之怒会移除所有使移动速度降低的效果。",
@@ -5924,6 +6261,24 @@
   "desc": "狂野怒火使你的宠物撕咬目标，使目标流血，12内造成321538o1点伤害。",
   "castTime": "瞬发",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_primaltenacity.jpg"
+ },
+ "1272143": {
+  "name": "碎裂精魂",
+  "desc": "怨念咒符会粉碎额外1个灵魂残片。灵魂裂劈有20%的几率粉碎一个灵魂残片。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulbombdebufflarge.jpg"
+ },
+ "1272320": {
+  "name": "专注爆发",
+  "desc": "治疗祷言的法力消耗降低10%，施法时间缩短15%。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_spiritoftheredeemer.jpg"
+ },
+ "1272326": {
+  "name": "成真的潜力",
+  "desc": "快速治疗的治疗量提高10%。\r\n\r\n治疗法术和惩击有额外2%的几率触发圣光涌动。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_flashheal.jpg"
  },
  "1273061": {
   "name": "死亡猎手标记",
@@ -5977,6 +6332,12 @@
   "range": "50000 码",
   "duration": "10 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_soulburn.jpg"
+ },
+ "1280658": {
+  "name": "无法阻挡",
+  "desc": "基于目标已损失的生命值比例，血之疫病最多额外造成30%伤害。\r\n\r\n吸血鬼打击会赋予你暗影之爪的最大层数。",
+  "castTime": "瞬发",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonsoul.jpg"
  },
  "1280759": {
   "name": "征服者的星河清漆",
@@ -6158,152 +6519,59 @@
   "duration": "30 秒",
   "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg"
  },
- "363534": {
-  "name": "回溯",
-  "desc": "回溯码内所有盟友此前秒中受到的所有伤害的0%，至少治疗点生命值。\r\n\r\n不在团队中时，治疗量提高%。",
+ "262115": {
+  "name": "重伤",
+  "desc": "使目标在6内受到点流血伤害。如果刷新此效果，所有剩余伤害将添加到新的重伤效果中。",
   "castTime": "瞬发",
-  "range": "40 码",
-  "duration": "4 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_rewind.jpg"
+  "range": "100 码",
+  "duration": "6 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_backstab.jpg"
  },
- "33206": {
-  "name": "痛苦压制",
-  "desc": "使一个友方目标受到的所有伤害降低40%，持续8。昏迷时仍可施放。",
+ "132158": {
+  "name": "自然迅捷",
+  "desc": "你的下一个愈合、$?[旋风、][]复生知识古树、或纠缠根须变为瞬发、不消耗资源、可以在所有形态下施放并且治疗量提高60%。",
   "castTime": "瞬发",
-  "range": "40 码",
-  "cooldown": "1.5 秒冷却",
-  "duration": "8 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_painsupression.jpg"
- },
- "64843": {
-  "name": "神圣赞美诗",
-  "desc": "在5内为64844A1码范围内的所有小队或团队成员恢复点生命值。每次治疗都会使所有目标受到的治疗提高4%，持续15，此效果可叠加。\r\n\r\n在引导神圣赞美诗期间，你获得守护之魂。\r\n\r\n目标超过个时治疗效果降低。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "cooldown": "3 分钟冷却",
-  "duration": "5 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinehymn.jpg"
- },
- "364342": {
-  "name": "青铜龙的祝福",
-  "desc": "编织时间线，使小队和团队所有成员的主要移动技能的冷却时间缩短%，持续3600。",
-  "castTime": "瞬发",
-  "range": "40 码",
-  "cooldown": "15 秒冷却",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_blessingofthebronze.jpg"
- },
- "364343": {
-  "name": "回响",
-  "desc": "用时光能量封裹一名盟友，为其恢复点生命值，并使你下一个治疗法术对该盟友额外施放一次，治疗量为正常的%。精华法术无法回响。",
-  "cost": "2 精华",
-  "castTime": "瞬发",
-  "range": "30 码",
-  "duration": "15 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_echo.jpg"
- },
- "366155": {
-  "name": "逆转",
-  "desc": "逆转一名盟友的伤势，立即为其恢复前秒内受到伤害的%，并在12内为其恢复点生命值。\r\n\r\n当逆转的治疗爆击时，其持续时间延长2秒，最多延长秒。",
-  "castTime": "瞬发",
-  "range": "30 码",
-  "duration": "12 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_reversion.jpg"
- },
- "369990": {
-  "name": "上古之火",
-  "desc": "使用翡翠之花或青翠之拥治疗你自己会使你下一个活化烈焰的施法时间缩短%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_mote_fire01.jpg"
- },
- "370537": {
-  "name": "静滞",
-  "desc": "复制你接下来的0个有益法术，将其存入一道时空谜锁。你可以在秒内随时重新激活静滞，快速释放出其中的魔法。",
-  "castTime": "瞬发",
-  "cooldown": "1.5 分钟冷却",
+  "cooldown": "1 分钟冷却",
   "duration": "-0 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stasis.jpg"
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ravenform.jpg"
  },
- "370960": {
-  "name": "翡翠交融",
-  "desc": "沟通翡翠梦境，每秒恢复%的生命值和%的法力值，持续5。过量治疗会转移到370984r码内一名受伤的盟友身上。\r\n\r\n可以在昏迷、迷惑、瘫痪或沉默时施放。",
-  "castTime": "瞬发",
-  "cooldown": "3 分钟冷却",
-  "duration": "5 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_green_01.jpg"
- },
- "372527": {
-  "name": "时光之主",
-  "desc": "回响复制治疗量提高%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_innatemagic4.jpg"
- },
- "373270": {
-  "name": "缚誓生命",
-  "desc": "青翠之拥会暂时将你的生命与一名盟友联结在一起，使你对你们其中一人产生治疗效果时，该效果可以让另一名伙伴获得%的治疗。持续8。",
-  "castTime": "瞬发",
-  "range": "50000 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_hoverred.jpg"
- },
- "374346": {
-  "name": "震魂摄魄",
-  "desc": "压迫怒吼从每个敌人身上移除个激怒效果，冷却时间缩短0秒。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_oppressingroar2.jpg"
- },
- "374348": {
-  "name": "新生光焰",
-  "desc": "黑曜鳞片用新生光焰环绕着你，将所阻挡伤害的%转化为治疗效果，持续8。",
-  "castTime": "瞬发",
-  "range": "30 码",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_masterylifebinder_red.jpg"
- },
- "376164": {
-  "name": "本源奥秘",
-  "desc": "你造成的魔法伤害提高%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_studentofmagic.jpg"
- },
- "378196": {
-  "name": "黄金时刻",
-  "desc": "逆转会立即恢复目标在最近秒内所受伤害的%。",
-  "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_armor_waistoftime_d_01.jpg"
- },
- "406732": {
-  "name": "空间悖论",
-  "desc": "为你和最近的友方治疗者唤起悖论，使你们能够在移动时施法，并使大部分法术的射程提高%，持续10。\r\n\r\n如果你的目标不是治疗者，则会影响407497A1码内最近的治疗者。",
-  "castTime": "瞬发",
-  "range": "60 码",
-  "cooldown": "3 分钟冷却",
+ "395152": {
+  "name": "黑檀之力",
+  "desc": "使所有伤害输出型盟友的主属性提高，数值相当于你自身主属性的%，并使你自身造成的伤害提高20%，持续10。\r\n\r\n当黑檀之力作用于超过2名其他盟友时，效果会被分摊。\r\n\r\n喷发、亘古吐息和你的蓄力法术可以延长这些效果的持续时间。",
+  "castTime": "1.5 秒施法",
+  "cooldown": "30 秒冷却",
   "duration": "10 秒",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_stretchtime.jpg"
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_sarkareth.jpg"
  },
- "443264": {
-  "name": "泰坦之赐",
-  "desc": "精华迸发使你下一个精华技能的效果提高%。",
+ "1264235": {
+  "name": "致命延伸",
+  "desc": "灵界打击以%的效果额外攻击2个敌人。",
   "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg"
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_deathknight_cleavingdeathstrikes.jpg"
  },
- "444088": {
-  "name": "吞噬烈焰",
-  "desc": "裂解造成的伤害会消耗受到伤害的敌人身上0.1秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。\r\n\r\n葬火造成的伤害会消耗受到伤害的敌人身上0秒的火焰吐息效果，并将其引爆，造成相当于消耗量%的伤害。",
+ "396286": {
+  "name": "地壳激变",
+  "desc": "将大地之力汇聚在敌人脚下并将其击飞，对目标和附近的敌人造成602%法术强度点熔火伤害。\r\n\r\n使你激活的黑檀之力效果的持续时间延长2秒。\r\n\r\n蓄力会扩大效果范围。\r\n\r\nI：码范围。\r\n\r\nII：码范围。\r\n\r\nIII：码范围。",
   "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowflames_wave.jpg"
+  "range": "25 码",
+  "cooldown": "40 秒冷却",
+  "duration": "2.5 秒",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_upheaval.jpg"
  },
- "444322": {
-  "name": "生命烬火",
-  "desc": "黑曜鳞片还会施加给目标或附近个受伤的盟友，产生%的效果。",
+ "395160": {
+  "name": "喷发",
+  "desc": "在一名敌人脚下引发剧烈喷发，造成322%法术强度点熔火伤害，由目标和附近的所有敌人均摊。\r\n\r\n使你激活的黑檀之力效果的持续时间延长1.1秒。",
+  "cost": "3 精华",
+  "castTime": "2.5 秒施法",
+  "range": "25 码",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_eruption.jpg"
+ },
+ "1289618": {
+  "name": "炽火龙鳞",
+  "desc": "用枚高爆龙鳞保护一名盟友，使其护甲值提高，数值相当于你自身护甲值的%。\r\n\r\n对该目标的近战攻击会引爆一枚鳞片，对其附近的敌人造成点熔火伤害。该伤害每数秒只能触发一次。\r\n\r\n同一时间只能对一个目标施放炽火龙鳞。若敌人的目标已经拥有此效果，则会对其施放。",
   "castTime": "瞬发",
-  "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_cinderbloom_petal.jpg"
- },
- "1256581": {
-  "name": "麦琳瑟拉的祝福",
-  "desc": "从你的目标处绽放生命之花，为其和码内最多名其他盟友治疗点生命值。如果附近没有受伤的盟友，绽放可能会多次治疗你的主要目标。",
-  "castTime": "瞬发"
- },
- "1265993": {
-  "name": "精华之泉",
-  "desc": "火焰吐息有%的几率产生精华迸发。",
-  "castTime": "瞬发"
+  "range": "25 码",
+  "duration": "60 分钟",
+  "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_blisteringscales.jpg"
  }
 }
