@@ -71,9 +71,7 @@ CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmtZmZZiZZbMmZMDMzMzsMzsNjZmllhBzMGwMGAAAAGmh
 
 附魔戒指 - 祖尔金的精通
 
-武器（主手）：附魔武器 - 哈谢仪式
-
-武器（主手）：附魔武器 - 奥术精通
+武器（主副手）：附魔武器 - 奥术精通
 
 7.万奥宝典：2-3-精通-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
