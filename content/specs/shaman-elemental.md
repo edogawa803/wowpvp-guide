@@ -60,7 +60,7 @@ CYQAAAAAAAAAAAAAAAAAAAAAAAAAAAzMLbzMGjZZZhxMMDAAAAsYmNYADY2YCZWAgZbMzYmtFTLjZGjF
 
 附魔戒指 - 银月城之韧
 
-武器：附魔武器 - 狂战士之怒
+附魔武器 - 狂战士之怒
 
 7.万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
