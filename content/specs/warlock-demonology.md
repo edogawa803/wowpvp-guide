@@ -3,7 +3,7 @@ title: "恶魔术士"
 classId: "warlock"
 specId: "demonology"
 role: "dps"
-updated: 2026-09-03
+updated: 2026-10-07
 order: 26
 ---
 
@@ -14,10 +14,10 @@ order: 26
 1. 种族：至高岭>>暗夜=黑铁>虚空精灵
 2. 天赋：使徒
 
-![示意图](/uploads/position/warlock-demonology-01.jpg)
+![恶魔术士天赋树](public/uploads/talents/warlock-demonology-talents.jpg)
 
 ```Plain Text
-CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMzMAzMjxAAAMmxMGzwyMGwA
+CoQAAAAAAAAAAAAAAAAAAAAAAsMGmZ0sNzYhZmZZAAAAAAAAjZMsBDsNahGWMzYsMLzMzwAAzMmZmZmBYmZmZGAAgxMmxwwyMGwA
 ```
 
 （1）左侧天赋：如果配合暗牧、毁灭，【恐惧嚎叫】换【暗影之怒】
@@ -34,7 +34,7 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 1. 全能>急速
 
-*挨打目标之一，急速略高于全能，保证美化触发急速，舍弃精通暴击
+\*挨打目标之一，急速略高于全能，保证美化触发急速，舍弃精通暴击
 
 1. 套装：四件套不要胸（都有急速，胸做点大急速），大全能小急速胚子
 2. 散件：工程全能鞋子，制造业全能急速护腕（美化）+披风（美化）+1个戒指，其他部位大全能小急速，需要更多伤害，也可以做全能急速制造业
@@ -42,13 +42,15 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 4. 宝石：感知鸡血石，无瑕万能榄石（急速全能）
 5. 附魔：
 
+<callout id="VIUjdhAR2oFDBoxAVQIcvLMcn9c" emoji="✍️">
 附魔头盔 - 强化加速祝福
 附魔护肩 - 埃基尔松的迅捷
 附魔胸甲 - 世界之魂印记
 阳炎丝绸魔线
 附魔靴子 - 远行者的狩猎
 附魔戒指 - 银月城之韧
-武器：附魔武器 - 狂战士之怒
+武器：附魔武器 - 朗多雷之锐
+</callout>
 
 1. 万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
@@ -80,9 +82,9 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 1. S2套装机制
 
-2件套：【野生小鬼】伤害提高5%。【内爆】伤害提高10%。
+2件套：【野生小鬼】伤害提高 10%。【内爆】伤害提高 20%。
 
-4件套：当能量耗尽时，【野生小鬼】有20%的几率扑向目标并自爆，对主目标造成175%效果的【内爆】，对其他目标造成157%效果的【内爆】。
+4件套：能量耗尽时，【野生小鬼】有 20% 的几率扑向目标并自爆，对主要目标造成 350% 效果的【内爆】伤害（原为 250%），对其他目标造成 315% 效果（原为 225%）。
 
 联动【内爆】和【野生小鬼】，锁定构筑
 
@@ -142,23 +144,23 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 ③可以防守风筝传，也可以当作大跳切后排群恐
 
-*游戏设置ESC——选项——控制——开启交互按键——与目标互动设置一个快捷键（我是鼠标中键），点交互快捷键就可以快速点【恶魔传送门】
+\*游戏设置ESC——选项——控制——开启交互按键——与目标互动设置一个快捷键（我是鼠标中键），点交互快捷键就可以快速点【恶魔传送门】
 
-2. 打断
+1. 打断
 
 【巨斧投掷】，靠宠物打断，需要一定的控宠物能力，由于还有击晕的效果，永远不会被骗预判
 
 打断策略：
 
-冰法：【冰霜射线】>治疗的递减【变形术】=【冰霜之环】>【冰川尖刺】=【变形术】，*变形术、冰川尖刺是骗打断
+冰法：【冰霜射线】>治疗的递减【变形术】=【冰霜之环】>【冰川尖刺】=【变形术】，\*变形术、冰川尖刺是骗打断
 
-火法：治疗的递减【变形术】=【冰霜之环】>【炎爆术】=【变形术】，*变形术、炎爆术骗打断
+火法：治疗的递减【变形术】=【冰霜之环】>【炎爆术】=【变形术】，\*变形术、炎爆术骗打断
 
-奥法：【奥术飞弹】>【奥术涌动】=【棱彩飞弹】=【变形术】，*所有技能都可能骗打断
+奥法：【奥术飞弹】>【奥术涌动】=【棱彩飞弹】=【变形术】，\*所有技能都可能骗打断
 
-痛苦术：【鬼影缠身】之后的【吸取灵魂】>【鬼影缠身】>【幽冥收割】=【痛苦无偿】>【恐惧】=【吸取灵魂】，*博弈鬼影缠身、痛苦无偿和吸取灵魂骗打断
+痛苦术：【鬼影缠身】之后的【吸取灵魂】>【鬼影缠身】>【幽冥收割】=【痛苦无偿】>【恐惧】=【吸取灵魂】，\*博弈鬼影缠身、痛苦无偿和吸取灵魂骗打断
 
-毁灭术：【混乱之箭】>【灵魂之火】>【恐惧】，*混乱之间骗打断
+毁灭术：【混乱之箭】>【灵魂之火】>【恐惧】，\*混乱之间骗打断
 
 恶魔术：优先留着断治疗
 
@@ -168,9 +170,9 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 奶萨：-
 
-奶龙：【青翠之拥】之后的【梦境吐息】（*有位移动画和【废灵遮罩】提示）>【梦游】>【裂解】（断伤害回蓝和青铜法术），*梦游骗打断
+奶龙：【青翠之拥】之后的【梦境吐息】（\*有位移动画和【废灵遮罩】提示）>【梦游】>【裂解】（断伤害回蓝和青铜法术），\*梦游骗打断
 
-奶德：【旋风】=【宁静】，*旋风骗打断
+奶德：【旋风】=【宁静】，\*旋风骗打断
 
 奶僧：-
 
@@ -178,15 +180,7 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 黑戒律：-
 
-
-告诉队友使用了打断技能宏，根据焦点、框体宏自行修改：
-
-```Plain Text
-/cast 打断技能名称
-/pingspell 打断技能
-```
-
-3. 控制
+1. 控制
 
 【死亡缠绕】：变形递减，主要用来拆火敌方爆发
 
@@ -196,7 +190,7 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 【巨斧投掷】：晕递减，30秒短CD的宠物晕技能，主要用来拆火敌方爆发
 
-4. 免控
+1. 免控
 
 【灵魂燃烧】-【恶魔法阵】：解减速、解定身，应对敌方爆发或者治疗被控，风筝用
 
@@ -204,19 +198,11 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 【角斗士的勋章】：术士的防守牌【不灭决心】【黑暗契约】，被晕了也能用，【法术封锁】被控了也能用，徽章主要用来解除不能驱散的长控读出【混乱之箭】或者【灵魂之火】，只有面对迪凯、暗牧时考虑交防守徽章
 
-
-告诉队友你使用了徽章宏，自行调整徽章名称：
-
-```Plain Text
-/use 烈毒角斗士的勋章
-/pingitem 烈毒角斗士的勋章
-```
-
-5. 爆发
+1. 爆发
 
 没有爆发只有平伤的专精，利用非常恶心的控制和驱散能力让对面更恶心
 
-6. 减伤
+1. 减伤
 
 【不灭决心】：术士的盾墙，被晕可用，沉默不可用，绝大部分时候作为最后的底牌，极少部分可以用来获得”钢条“打伤害
 
@@ -249,9 +235,9 @@ CoQAAAAAAAAAAAAAAAAAAAAAAsMGPwMz0sMzYhZmZbAAAAAAAAjZMsBDsNahGWMmZsMLzMzYGAwMGzMz
 
 目的是将敌方治疗带离柱子（如果不出来就无法驱散/加血近战），方便己方没被打的DPS/治疗去控制、压制敌方治疗
 
-![站位示意图](/uploads/position/warlock-demonology-02.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-01.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-03.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-02.jpg)
 
 ②如果敌方近战集火队友，在队友拉扯的同时，站在己方治疗和敌方治疗的中间
 
@@ -263,9 +249,9 @@ C.拆火敌方DPS
 
 D.阻挡敌方对你方治疗的控制
 
-![站位示意图](/uploads/position/warlock-demonology-04.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-03.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-05.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-04.jpg)
 
 1. 压制
 
@@ -275,15 +261,15 @@ D.阻挡敌方对你方治疗的控制
 
 ①正确站位演示
 
-![站位示意图](/uploads/position/warlock-demonology-06.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-05.jpg)
 
 ②错误站位演示：治疗靠近敌方柱子，而己方DPS互相卡视角
 
-![站位示意图](/uploads/position/warlock-demonology-07.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-06.jpg)
 
 错误站位的后果，己方DPS被卡视角，治疗被控
 
-![站位示意图](/uploads/position/warlock-demonology-08.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-07.jpg)
 
 1. 龟缩
 
@@ -293,11 +279,11 @@ D.阻挡敌方对你方治疗的控制
 
 ①面对双远
 
-![站位示意图](/uploads/position/warlock-demonology-09.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-08.jpg)
 
 ②面对一近一远（敌方战士没有【破胆怒吼】）
 
-![站位示意图](/uploads/position/warlock-demonology-10.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-09.jpg)
 
 ③敌方近战如果手里有群控，避免采取龟缩策略，而优先采取拉扯策略
 
@@ -309,15 +295,15 @@ B.如果己方也是双远
 
 ①敌方火力更猛，采取龟缩打法，等控制技能出去强控治疗打穿对面
 
-![站位示意图](/uploads/position/warlock-demonology-11.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-10.jpg)
 
 ②己方火力更猛，采取压制站位，打蓝耗
 
-![站位示意图](/uploads/position/warlock-demonology-12.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-11.jpg)
 
 ③双方势均力敌，则不断在龟缩和压制中转化，打抑制
 
-![站位示意图](/uploads/position/warlock-demonology-13.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-12.jpg)
 
 1. 风筝
 
@@ -339,33 +325,33 @@ B.如果己方也是双远
 
 ①对面至少一个远程
 
-![站位示意图](/uploads/position/warlock-demonology-14.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-13.jpg)
 
 ②双近战
 
-![站位示意图](/uploads/position/warlock-demonology-15.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-14.jpg)
 
 （2）诺库德狙击
 
-![站位示意图](/uploads/position/warlock-demonology-16.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-15.jpg)
 
 （3）托尔维亚
 
-![站位示意图](/uploads/position/warlock-demonology-17.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-16.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-18.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-17.jpg)
 
 （4）黑鸦堡
 
-![站位示意图](/uploads/position/warlock-demonology-19.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-18.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-20.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-19.jpg)
 
 （5）纳格兰
 
-![站位示意图](/uploads/position/warlock-demonology-21.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-20.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-22.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-21.jpg)
 
 1. 河道理论
 
@@ -381,25 +367,25 @@ B.如果己方也是双远
 
 这个策略在一近一远VS一近一远非常常用，如果你队伍里带的是奶骑，必须充分利用制裁之锤实现1V2，掌握这些知识，你就能成为队伍的指挥者，下面举一个“1v2 1v2”策略的实战例子。
 
-![站位示意图](/uploads/position/warlock-demonology-23.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-22.jpg)
 
 把猎惩这类对局拖入“1v2 1v2”的局面是最优解，因为战士通常克制猎人，而鸟德克制惩戒骑，这种站位对敌方队伍威胁极大，因为它迫使敌方治疗必须同时奶两个劣势对位的队友。
 
 接下来会发生什么？你和你的治疗应该用眩晕配合爆发伤害，逼对方近战交出大保命技能；而你的战士只需治疗给几口奶就能维持住（因为这是个优势对位，战士压力不会太大）。如果对方近战决定跑回他的治疗身边，你就稳在原地打出最大伤害，同时威胁对方：只要那个近战敢回来，你们就立刻回到“1v2”的站位。
 
-![站位示意图](/uploads/position/warlock-demonology-24.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-23.jpg)
 
 如果敌方的治疗/法系决定前压，你就用旋风吹起对方近战，然后要么对对方治疗做一波控杀，要么把旋风转吹到治疗身上、转火惩戒骑，强行制造一个1v3的局面。
 
-![站位示意图](/uploads/position/warlock-demonology-25.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-24.jpg)
 
-![站位示意图](/uploads/position/warlock-demonology-26.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-25.jpg)
 
 此后，你要和治疗一起交叉绕柱，争取再次打出“1v2”的局面。这就是敌方队伍应该防守的“河道”。治疗和法系应该打得激进一些，因为他们不想陷入劣势的“1v2”对位。但往往即便在高分段，他们也做不到这一点，于是惩戒骑要么逃跑，要么死在下一波进攻里……
 
 有时候“1v2”的局面会一直持续下去，到某个节点，保命技能交得最少的那方近战，可能会被一整队三个人集火转目标。通常只有在这波转火就是击杀所需的最后一波，或者你的近战DPS机动性很强时，才会这么做。如果你队里是战士，用这招要慎重——因为如果他没有足够的机动性重新黏上猎人，局面可能会变糟
 
-![站位示意图](/uploads/position/warlock-demonology-27.jpg)
+![站位示意图](public/uploads/position/warlock-demonology-26.jpg)
 
 我见过的最常见的站位失误，来自1600-2700分段的鸟德：他们看职业选手带着配合默契的队伍全程激进地打、疯狂刷控制然后赢下比赛，于是也想模仿。在中大型地图上，鸟德最好的站位方式是站在大后方，打出最大伤害，或者逼迫敌方队伍露出可以被利用的站位破绽。做到这一点，你根本不需要学会骗每一次打断、也不需要打得像个疯子，光靠策略就能赢。记住，鸟德的胜利条件通常是拖到30%-40%的抑制。
 
@@ -415,77 +401,7 @@ B.如果己方也是双远
 
 注意： 你的目标应该是去复盘：什么样的站位帮你赢下了比赛、为什么赢；什么样的站位导致你输掉比赛、为什么输。能不能利用好站位，就是4胜2负和6胜0负的区别，就是一个角斗士和一个Rank 1的区别。
 
-## 七、专精对位技巧
-
-1. 邪DK
-
-1. 冰DK
-
-1. 武器战
-
-1. 狂暴战
-
-1. 惩戒骑
-
-1. 兽王猎
-
-1. 射击猎
-
-1. 生存猎
-
-1. 增强萨
-
-1. 元素萨
-
-1. 湮灭龙
-
-1. 鸟德
-
-1. 野德
-
-1. 刺杀贼
-
-1. 狂徒贼
-
-1. 敏锐贼
-
-1. 浩劫DH
-
-1. 噬灭DH
-
-1. 踏风僧
-
-1. 冰法
-
-1. 火法
-
-1. 奥法
-
-1. 痛苦术
-
-1. 毁灭术
-
-1. 恶魔术
-
-1. 暗牧
-
-1. 奶骑
-
-1. 奶萨
-
-1. 奶龙
-
-1. 奶德
-
-1. 奶僧
-
-1. 神牧
-
-1. 白戒律
-
-1. 黑戒律
-
-## 八、致胜策略
+## 七、致胜策略
 
 1. 进攻
 
@@ -567,3 +483,73 @@ B.如果己方也是双远
 以射击猎+野德为例，当对面野射同时开启爆发【化身：阿莎曼之灵】【百发百中】且都有徽章，你选择拆谁？如果你们选择击杀射击猎，那么直接【死亡缠绕】，如果他交章，就【巨斧投掷】，则更容易被击杀（晕里开不出【灵龟守护】），如果他不交章则被拆火且吃大伤害，横竖都是赚
 
 术士作为远程在竞技场的另一个任务就是让自己治疗舒服加血，让敌方DPS恶心
+
+## 八、对位技巧
+
+1. 邪DK
+
+1. 冰DK
+
+1. 武器战
+
+1. 狂暴战
+
+1. 惩戒骑
+
+1. 兽王猎
+
+1. 射击猎
+
+1. 生存猎
+
+1. 增强萨
+
+1. 元素萨
+
+1. 湮灭龙
+
+1. 鸟德
+
+1. 野德
+
+1. 刺杀贼
+
+1. 狂徒贼
+
+1. 敏锐贼
+
+1. 浩劫DH
+
+1. 噬灭DH
+
+1. 踏风僧
+
+1. 冰法
+
+1. 火法
+
+1. 奥法
+
+1. 痛苦术
+
+1. 毁灭术
+
+1. 恶魔术
+
+1. 暗牧
+
+1. 奶骑
+
+1. 奶萨
+
+1. 奶龙
+
+1. 奶德
+
+1. 奶僧
+
+1. 神牧
+
+1. 白戒律
+
+1. 黑戒律
