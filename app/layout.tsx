@@ -4,6 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SpellTooltips from "@/components/SpellTooltips";
 import HighlightCommentsGlobal from "@/components/HighlightCommentsGlobal";
+import ImageLightbox from "@/components/ImageLightbox";
 
 export const metadata: Metadata = {
   title: {
@@ -34,6 +35,8 @@ export default function RootLayout({
         <SpellTooltips />
         {/* 全局划线评论：所有子页面可划词评论（/admin 除外） */}
         <HighlightCommentsGlobal />
+        {/* 攻略正文图片点击放大 */}
+        <ImageLightbox />
         {/* GoatCounter 自托管访问统计（无 Cookie、不收集个人信息） */}
         <script
           data-goatcounter="https://wowpvp.top/stats/count"

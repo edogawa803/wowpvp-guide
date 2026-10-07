@@ -14,7 +14,7 @@ order: 22
 1. 种族：至高岭>=暗夜
 2. 天赋-日怒
 
-![火焰法师天赋树](public/uploads/talents/mage-fire-talents.jpg)
+![火焰法师天赋树](/uploads/talents/mage-fire-talents.jpg)
 
 ```Plain Text
 C8DAAAAAAAAAAAAAAAAAAAAAAMmtlZWmZmZDzMyMMDAAgBAMzMNbbLzAAsZmZmtZMmZWAAAAAwiZmZAAAzYMDzwMLzAYmhMmBYGGA
@@ -309,9 +309,9 @@ c.先羊DPS不让打断，再换羊治疗
 
 目的是将敌方治疗带离柱子（如果不出来就无法驱散/加血近战），方便己方没被打的DPS/治疗去控制、压制敌方治疗
 
-![站位示意图](public/uploads/position/mage-fire-01.jpg)
+![站位示意图](/uploads/position/mage-fire-01.jpg)
 
-![站位示意图](public/uploads/position/mage-fire-02.jpg)
+![站位示意图](/uploads/position/mage-fire-02.jpg)
 
 ②如果敌方近战集火队友，在队友拉扯的同时，站在己方治疗和敌方治疗的中间
 
@@ -323,9 +323,9 @@ C.拆火敌方DPS
 
 D.阻挡敌方对你方治疗的控制
 
-![站位示意图](public/uploads/position/mage-fire-03.jpg)
+![站位示意图](/uploads/position/mage-fire-03.jpg)
 
-![站位示意图](public/uploads/position/mage-fire-04.jpg)
+![站位示意图](/uploads/position/mage-fire-04.jpg)
 
 1. 压制
 
@@ -335,15 +335,15 @@ D.阻挡敌方对你方治疗的控制
 
 ①正确站位演示
 
-![站位示意图](public/uploads/position/mage-fire-05.jpg)
+![站位示意图](/uploads/position/mage-fire-05.jpg)
 
 ②错误站位演示：治疗靠近敌方柱子，而己方DPS互相卡视角
 
-![站位示意图](public/uploads/position/mage-fire-06.jpg)
+![站位示意图](/uploads/position/mage-fire-06.jpg)
 
 错误站位的后果，己方DPS被卡视角，治疗被控
 
-![站位示意图](public/uploads/position/mage-fire-07.jpg)
+![站位示意图](/uploads/position/mage-fire-07.jpg)
 
 1. 龟缩
 
@@ -353,11 +353,11 @@ D.阻挡敌方对你方治疗的控制
 
 ①面对双远
 
-![站位示意图](public/uploads/position/mage-fire-08.jpg)
+![站位示意图](/uploads/position/mage-fire-08.jpg)
 
 ②面对一近一远（敌方战士没有【破胆怒吼】）
 
-![站位示意图](public/uploads/position/mage-fire-09.jpg)
+![站位示意图](/uploads/position/mage-fire-09.jpg)
 
 ③敌方近战如果手里有群控，避免采取龟缩策略，而优先采取拉扯策略
 
@@ -369,15 +369,15 @@ B.如果己方也是双远
 
 ①敌方火力更猛，采取龟缩打法，等控制技能出去强控治疗打穿对面
 
-![站位示意图](public/uploads/position/mage-fire-10.jpg)
+![站位示意图](/uploads/position/mage-fire-10.jpg)
 
 ②己方火力更猛，采取压制站位，打蓝耗
 
-![站位示意图](public/uploads/position/mage-fire-11.jpg)
+![站位示意图](/uploads/position/mage-fire-11.jpg)
 
 ③双方势均力敌，则不断在龟缩和压制中转化，打抑制
 
-![站位示意图](public/uploads/position/mage-fire-12.jpg)
+![站位示意图](/uploads/position/mage-fire-12.jpg)
 
 1. 风筝
 
@@ -397,7 +397,7 @@ B.如果己方也是双远
 
 ①穆甲巴拉
 
-![站位示意图](public/uploads/position/mage-fire-13.jpg)
+![站位示意图](/uploads/position/mage-fire-13.jpg)
 
 别去高台，容易卡治疗视野，缺乏拉扯空间
 
@@ -405,7 +405,7 @@ B.如果己方也是双远
 
 ②刀锋山
 
-![站位示意图](public/uploads/position/mage-fire-14.jpg)
+![站位示意图](/uploads/position/mage-fire-14.jpg)
 
 狭路相逢勇者胜，作为DPS，尽可能将敌方压在半场，给己方治疗更多加血免控的空间
 
@@ -415,7 +415,7 @@ B.如果己方也是双远
 
 ③达拉然下水道
 
-![站位示意图](public/uploads/position/mage-fire-15.jpg)
+![站位示意图](/uploads/position/mage-fire-15.jpg)
 
 面对双近战，直接去台阶下面拉扯，卡敌方治疗视角
 
@@ -423,7 +423,7 @@ B.如果己方也是双远
 
 ④虎踞峰
 
-![站位示意图](public/uploads/position/mage-fire-16.jpg)
+![站位示意图](/uploads/position/mage-fire-16.jpg)
 
 在两个方形柱子间拉扯，让己方治疗在圆柱台卡视角
 
@@ -441,25 +441,25 @@ B.如果己方也是双远
 
 这个策略在一近一远VS一近一远非常常用，如果你队伍里带的是奶骑，必须充分利用制裁之锤实现1V2，掌握这些知识，你就能成为队伍的指挥者，下面举一个“1v2 1v2”策略的实战例子。
 
-![站位示意图](public/uploads/position/mage-fire-17.jpg)
+![站位示意图](/uploads/position/mage-fire-17.jpg)
 
 把猎惩这类对局拖入“1v2 1v2”的局面是最优解，因为战士通常克制猎人，而鸟德克制惩戒骑，这种站位对敌方队伍威胁极大，因为它迫使敌方治疗必须同时奶两个劣势对位的队友。
 
 接下来会发生什么？你和你的治疗应该用眩晕配合爆发伤害，逼对方近战交出大保命技能；而你的战士只需治疗给几口奶就能维持住（因为这是个优势对位，战士压力不会太大）。如果对方近战决定跑回他的治疗身边，你就稳在原地打出最大伤害，同时威胁对方：只要那个近战敢回来，你们就立刻回到“1v2”的站位。
 
-![站位示意图](public/uploads/position/mage-fire-18.jpg)
+![站位示意图](/uploads/position/mage-fire-18.jpg)
 
 如果敌方的治疗/法系决定前压，你就用旋风吹起对方近战，然后要么对对方治疗做一波控杀，要么把旋风转吹到治疗身上、转火惩戒骑，强行制造一个1v3的局面。
 
-![站位示意图](public/uploads/position/mage-fire-19.jpg)
+![站位示意图](/uploads/position/mage-fire-19.jpg)
 
-![站位示意图](public/uploads/position/mage-fire-20.jpg)
+![站位示意图](/uploads/position/mage-fire-20.jpg)
 
 此后，你要和治疗一起交叉绕柱，争取再次打出“1v2”的局面。这就是敌方队伍应该防守的“河道”。治疗和法系应该打得激进一些，因为他们不想陷入劣势的“1v2”对位。但往往即便在高分段，他们也做不到这一点，于是惩戒骑要么逃跑，要么死在下一波进攻里……
 
 有时候“1v2”的局面会一直持续下去，到某个节点，保命技能交得最少的那方近战，可能会被一整队三个人集火转目标。通常只有在这波转火就是击杀所需的最后一波，或者你的近战DPS机动性很强时，才会这么做。如果你队里是战士，用这招要慎重——因为如果他没有足够的机动性重新黏上猎人，局面可能会变糟
 
-![站位示意图](public/uploads/position/mage-fire-21.jpg)
+![站位示意图](/uploads/position/mage-fire-21.jpg)
 
 我见过的最常见的站位失误，来自1600-2700分段的鸟德：他们看职业选手带着配合默契的队伍全程激进地打、疯狂刷控制然后赢下比赛，于是也想模仿。在中大型地图上，鸟德最好的站位方式是站在大后方，打出最大伤害，或者逼迫敌方队伍露出可以被利用的站位破绽。做到这一点，你根本不需要学会骗每一次打断、也不需要打得像个疯子，光靠策略就能赢。记住，鸟德的胜利条件通常是拖到30%-40%的抑制。
 

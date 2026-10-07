@@ -688,3 +688,83 @@ body {
   font-size: 13px;
   color: #efd8a0;
 }
+
+/* ===== 图片点击放大 Lightbox ===== */
+.prose-wow img {
+  cursor: zoom-in;
+}
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 40px 20px 24px;
+  background: rgba(8, 9, 12, 0.92);
+  backdrop-filter: blur(3px);
+  animation: lightbox-fade 0.15s ease-out;
+}
+
+.lightbox-img {
+  max-width: 94vw;
+  max-height: 84vh;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(201, 154, 63, 0.45);
+  box-shadow: 0 12px 60px rgba(0, 0, 0, 0.7);
+  cursor: zoom-out;
+  animation: lightbox-zoom 0.18s ease-out;
+}
+
+.lightbox-caption {
+  max-width: 80vw;
+  font-size: 13px;
+  color: #9aa3b2;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 154, 63, 0.4);
+  background: rgba(16, 18, 22, 0.9);
+  color: #efd8a0;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.lightbox-close:hover {
+  border-color: rgba(201, 154, 63, 0.8);
+  background: rgba(30, 32, 38, 0.97);
+}
+
+@keyframes lightbox-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lightbox-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
