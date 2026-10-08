@@ -3,7 +3,7 @@ title: "野性德鲁伊"
 classId: "druid"
 specId: "feral"
 role: "dps"
-updated: 2026-10-06
+updated: 2026-10-08
 order: 14
 ---
 
@@ -12,12 +12,12 @@ order: 14
 ## 一、种族天赋
 
 1. 种族：暗夜
-2. 天赋-熊猫
+2. 天赋-树猫
 
 ![野性德鲁伊天赋树](/uploads/talents/druid-feral-talents.jpg)
 
 ```Plain Text
-CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCjZmZG2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGz8AzAAAAAAAMAAAACAmlZWa2mZZDMzAswgBAwMDAGA
+CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCDzMzY2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGzYGAAAAAAgBAAAQAwsNzSz2MLbwMzAswgBAwMDAGA
 ```
 
 （1）左侧天赋：
@@ -28,7 +28,7 @@ CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCjZmZG2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGz8AzA
 
 （2）右侧天赋：无变化
 
-打双近战、动物园时，【蓄势待发】还【原始之怒】，保持群体【割裂】触发更多【顶级捕食者的渴望】
+打双近战、动物园时，【蓄势待发】还【原始之怒】，保持群体【割裂】触发更多【觅血缠藤】
 
 （3）PVP天赋：常驻【邪恶之爪】【野性力量】【凶猛伤痕】
 
@@ -92,14 +92,6 @@ A.【猛虎之怒】+【野性狂乱】+【割裂】……【凶猛撕咬】=30�
 
 联动【尖齿利刃】，让【野性狂乱】吃到增伤加成
 
-【灭绝打击】机制：
-
-①【隐遁】能触发
-
-②【化身】-【潜行】能触发
-
-③先进战斗后开【猛虎之怒】才触发
-
 B.【化身：阿莎曼之灵】
 
 90秒的大爆发，相比30秒的波次，多一个【斜掠】打出4+2.5的击晕连招，和30秒爆发对齐使用
@@ -156,11 +148,11 @@ B.【化身：阿莎曼之灵】
 
 （1）90秒大爆发
 
-①【化身：阿莎曼之灵】（没GCD）/【隐遁】（如有）+【潜行】：如有，后手战斗中也可以开启化身后再潜行斜掠
+①【潜行】：如有，后手战斗中也可以开启化身后再潜行
 
-②【斜掠】：化身和猛虎都没有GCD
+②【猛虎之怒】（无GCD）+【化身：阿莎曼之灵】（如有，无GCD）+【斜掠】
 
-③【猛虎之怒】（没GCD，进战斗后使用触发【灭绝打击】）+【野性狂乱】+【割裂】+【撕碎】+……五星【毁灭】/【割碎】（通常打皮甲时做长晕不让敌方开减伤）
+③【野性狂乱】+【割裂】+【撕碎】+……五星【凶猛撕咬】/【割碎】（通常打皮甲时做长晕不让敌方开减伤）
 
 ④平伤优先级
 
