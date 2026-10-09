@@ -3,7 +3,7 @@ title: "织雾武僧"
 classId: "monk"
 specId: "mistweaver"
 role: "healer"
-updated: 2026-10-07
+updated: 2026-10-09
 order: 32
 ---
 
@@ -12,12 +12,20 @@ order: 32
 ## （一）种族天赋
 
 1. 种族：亡灵
-2. 天赋：推荐-宗师踢
+2. 天赋：推荐-宗师踢（面对双近战或者动物园）
 
-![奶僧天赋树](/uploads/talents/monk-mistweaver-talents.jpg)
+![奶僧天赋树-祥和宗师](/uploads/talents/monk-mistweaver-talents.jpg)
 
 ```Plain Text
 C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghZWmZZMbzmxMjNDYY2egZ2sNzYjZ0MmBMYAz2MzMDz2swDwsNTAAAAgZZab2mZZ2AAAAAGzMDAMALyAA
+```
+
+天赋2-神龙宗师（面对双远或者一远一近）
+
+![奶僧PVP天赋](/uploads/talents/monk-mistweaver-talents-2.jpg)
+
+```Plain Text
+C4QAQnG51S19isUJoJoTeJ/IKDAAAAAAAghZWmZZMbWMmZwYZbZGs9AzsZbmxCzoZMDYwAmtZmZGmtZhHgZbmAAAAAzy0ysNzysZbmlZZmBEAMgZmBzAGgFZMDA
 ```
 
 （1）左侧天赋：
@@ -126,11 +134,13 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 
 ④【疾风呼啸踢】：核心稳血线技能，尽可能找角度打多目标
 
-疾风踢不丢失目标宏（选项-战斗-开启动作瞄准）
+疾风踢不丢失右方目标宏，且个敌方被集火目标上法球debuff（选项-战斗-开启动作瞄准）
 
 ```Plain Text
-#showtooltips
-/cast [@player] 旭日东升踢
+#showtooltip
+/assist
+/cast 旭日东升踢
+/targetlasttarget
 ```
 
 ⑤【幻灭踢】：有近战打伤害机会或者能打到敌方宠物时，且有3\~4层【禅院教诲】使用
@@ -141,7 +151,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 
 【猛虎掌】+【猛虎掌】+【幻灭踢】的连招，即大概率刷新【疾风呼啸踢】，又能叠3层【平衡方略】，9%的增伤+9%伤害
 
-⑦【活血术】：如果疾风踢后还有缺口，联动【活力苏醒】按一下，主要触发【和谐涌动】【大道同归】
+⑦【活血术】/【神龙之赐】：如果疾风踢后还有缺口，联动【活力苏醒】按一下，主要触发【和谐涌动】【大道同归】；高层【神龙之赐】
 
 ⑧【碎玉闪电】：需要远距离进战斗或者保持【绝望法球】
 
@@ -308,7 +318,7 @@ b.队友要追击，用【真气突】换柱子，重新放【魂体双分】，
 
 ④【作茧缚命】：即使一张急救牌也是一张免控牌，在敌方开启大爆发，吃到硬控前交出，能有效实现免控，举例而言
 
-a.VS战惩龙，惩戒隔着30码骑马过来，明显是要丢【制裁之锤】，敌方战士已经【天身下凡】【巨人打击】，提前给挨打目标【铁木树皮】
+a.VS战惩龙，惩戒隔着30码骑马过来，明显是要丢【制裁之锤】，敌方战士已经【天身下凡】【巨人打击】，提前给挨打目标【作茧缚命】
 
 b.VS法师/术士，队友要追击，你得想办法换柱子，敌方毁灭术已经砸下【地狱火】，交出【作茧缚命】，利用位移技能换柱子
 
