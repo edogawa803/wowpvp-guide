@@ -1,6 +1,6 @@
 ---
 title: 插件指南
-updated: 2026-09-09
+updated: 2026-10-16
 order: 5
 ---
 
@@ -193,7 +193,7 @@ PVPS1:Q1RTMTM7Zm9ybWF0VmVyc2lvbk4xO1MxMjthZGRvblZlcnNpb25TNjszLjAuMTFTODtzZXR0aW
 
 #### ① （重要）PVP CC Alert： 类似于targetspell pvp专项版，只显示控制类的施法提示图标+施法条（真实目标）
 
-[CCAlert-汉化版0905(CCA呼出设置).rar](/uploads/addons/CCAlert-0905.rar)
+[CCAlert-汉化版1015·12.1.5(CCA呼出，真实目标控制施法提示).rar](/uploads/addons/CCAlert-1015.rar)
 
 ![](/uploads/addons/img-SDrObWoHaohUuPxpp2ucOtownuc.jpg)
 
@@ -223,7 +223,7 @@ PVPS1:Q1RTMTM7Zm9ybWF0VmVyc2lvbk4xO1MxMjthZGRvblZlcnNpb25TNjszLjAuMTFTODtzZXR0aW
 
 #### ⑦（重要）Shackled：类似于omnibar+半个gsa，可以提示控制技能CD（图标+语音），同时提示施法控制（比如变羊、旋风、妖术）
 
-[Shackled-汉化版0905(shackled呼出).rar](/uploads/addons/ShackledCN.rar)
+[Shackled-汉化版1015·12.1.5(shackled呼出，敌方CD+控制读条语音).rar](/uploads/addons/ShackledCN-1015.rar)
 
 ![](/uploads/addons/img-WsvCbTbBEoKvarxmVv0cCQpanGf.jpg)
 
