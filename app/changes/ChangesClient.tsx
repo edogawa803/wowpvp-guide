@@ -52,6 +52,28 @@ function byBatchDesc<T extends { batch?: string }>(arr: T[]): T[] {
   });
 }
 
+/** 小节的“最新批次”= 自身与所有嵌套条目 batch 的最大值（ISO 日期字符串可直接比较） */
+function maxBatch(s: ChangeSection): string {
+  let m = s.batch ?? "";
+  for (const it of s.items ?? []) {
+    if ((it.batch ?? "") > m) m = it.batch ?? "";
+  }
+  for (const sub of s.subsections ?? []) {
+    const b = maxBatch(sub);
+    if (b > m) m = b;
+  }
+  return m;
+}
+
+/** 小节倒序：按小节内最新条目的批次排，越近的改动越靠上；稳定排序保持同批次原顺序 */
+function bySectionBatchDesc(arr: ChangeSection[]): ChangeSection[] {
+  return [...arr].sort((a, b) => {
+    const ba = maxBatch(a);
+    const bb = maxBatch(b);
+    return bb > ba ? 1 : bb < ba ? -1 : 0;
+  });
+}
+
 function ItemList({ items }: { items: ChangeItem[] }) {
   const sorted = byBatchDesc(items);
   if (sorted.length === 0) return null;
@@ -100,7 +122,7 @@ function Block({ section }: { section: ChangeSection }) {
       </p>
       {section.note && <Note note={section.note} />}
       <ItemList items={section.items ?? []} />
-      {byBatchDesc(section.subsections ?? []).map((sub, i) => (
+      {bySectionBatchDesc(section.subsections ?? []).map((sub, i) => (
         <div key={i} className="space-y-2 pl-3">
           <p className="text-xs font-semibold tracking-wide text-base-300">
             {sub.name}
@@ -153,7 +175,7 @@ function collectSpecBlocks(
   for (const s of pvpCls?.subsections ?? []) {
     if (s.specSlug === slug) blocks.push(s);
   }
-  return byBatchDesc(blocks.filter(blockHasContent));
+  return bySectionBatchDesc(blocks.filter(blockHasContent));
 }
 
 /** 专精卡片：专精名下聚合该专精的全部改动 */
@@ -319,7 +341,7 @@ export default function ChangesClient({ classes, data }: Props) {
                     <ItemList items={data.pvp?.general ?? []} />
                   </div>
                 )}
-                {byBatchDesc(data.pvp?.sections ?? []).map((section, i) => (
+                {bySectionBatchDesc(data.pvp?.sections ?? []).map((section, i) => (
                   <div key={i} className="overflow-hidden rounded-lg border border-base-700 bg-base-900">
                     <div className="border-b border-base-700 bg-base-800/60 px-4 py-2.5">
                       <span className="text-sm font-semibold text-base-100">
