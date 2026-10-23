@@ -3,7 +3,7 @@ title: "噬灭恶魔猎手"
 classId: "demon-hunter"
 specId: "devourer"
 role: "dps"
-updated: 2026-10-18
+updated: 2026-10-23
 order: 18
 ---
 
@@ -31,17 +31,16 @@ CgcBAAAAAAAAAAAAAAAAAAAAAAAWMzMzMzYmxwAAAAAAAgxsNegZGAAAAAAAAmxMMmZmZMzMDzsMzYsp
 （3）PVP天赋：常驻【召唤】【必然归宿】【转瞬即逝】
 
 ## 二、装备属性
-
 1. 急速20%>=精通>全能\*
 
 \*如果面对贼X、野X被晕着打，急速20%>=全能>精通
 
 1. 套装：四件套不要头（全是精通），大全能小精通胚子
-2. 散件：工程精通头+鞋子，制造业全能精通护腕（美化）+披风（美化）+2个急速精通戒指+急速项链
+2. 散件：工程精通头+鞋子，制造业全能精通武器+2个急速精通戒指+急速项链
 
 其他部位大全能小精（追求伤害也可以做制造业全能精通）\*面对盗贼组合时，工程精通换成工程全能
 
-1. 美化：奥纹内衬（披风+护腕）
+1. 美化：狩猎武器
 2. 宝石：坚韧鸡血石，无瑕万能紫晶（精通全能）
 3. 附魔：
 
@@ -114,7 +113,6 @@ A.【虚空变形】
 【灵魂爆发】触发时，对【圣盾术】【破咒祝福】【寒冰屏障】目标使用【吞噬】，不会消耗【灵魂爆发】，但是会成吨的【灵魂残片】，更高效的积攒【虚空变形】以及触发高层的【灵魂盛宴】增伤BUFF
 
 ## 四、输出循环
-
 1. 技能优先级和逻辑
 
 噬灭是一个多触发的专精，虽然【虚空射线】伤害最高，但尽量不要浪费【噬欲时刻】或者【灵魂爆发】
@@ -165,8 +163,14 @@ A.【虚空变形】
 #showtooltip 收割
 /stopmacro [channeling:虚空射线]
 /stopmacro [channeling:坍缩之星]
-/stopcasting
 /cast 收割
+```
+
+```Plain Text
+#showtooltip 吞噬
+/stopmacro [channeling:虚空射线]
+/stopmacro [channeling:坍缩之星]
+/cast 吞噬
 ```
 
 射线不断射线/坍缩宏
@@ -175,7 +179,6 @@ A.【虚空变形】
 #showtooltip 虚空射线
 /stopmacro [channeling:虚空射线]
 /stopmacro [channeling:坍缩之星]
-/stopcasting
 /cast 虚空射线
 ```
 

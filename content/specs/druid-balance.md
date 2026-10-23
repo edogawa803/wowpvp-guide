@@ -3,21 +3,20 @@ title: "平衡德鲁伊"
 classId: "druid"
 specId: "balance"
 role: "dps"
-updated: 2026-10-06
+updated: 2026-10-23
 order: 13
 ---
 
 # 平衡德鲁伊
 
 ## 一、种族天赋
-
 1. 种族：至高岭>=暗夜
 2. 天赋-树咕
 
 ![平衡德鲁伊天赋树](/uploads/talents/druid-balance-talents.jpg)
 
 ```Plain Text
-CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMLNjxMDwsZmZmZhhxMbjlZMjZGmlZMzMD2wAgBYbbshpZmtRAAAA2MzMzMYzYGjBgZGAYA
+CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMLNjxMDwsNmZmZhxDMmZZsMMjZGmlZMzMD2wAgBYbbshpZmlRAAAA2MzMzMYzwYMDgZGAYA
 ```
 
 （1）左侧天赋：
@@ -37,7 +36,6 @@ CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMLNjxMDwsZmZmZhhxMbjlZMjZGmlZMzMD2wA
 ③其他情况出【高天狂风】
 
 ## 二、装备属性
-
 1. 急速>=全能
 
 \*挨打目标之一，急速略高于全能，舍弃精通暴击
@@ -69,7 +67,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 
 附魔戒指 - 银月城之韧
 
-附魔武器 - 狂战士之怒
+附魔武器 - 朗多雷之锐
 
 7.万奥宝典：2-3-急速-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 

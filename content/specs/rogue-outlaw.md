@@ -3,7 +3,7 @@ title: "狂徒潜行者"
 classId: "rogue"
 specId: "outlaw"
 role: "dps"
-updated: 2026-10-06
+updated: 2026-10-23
 order: 17
 ---
 
@@ -45,7 +45,6 @@ CQQAAAAAAAAAAAAAAAAAAAAAAAgZ2mhZMDzsNzMzMjxssZmZmtplBbzAAAAAAssMmBzMmZxMzYAAAAMD
 ②不需要【卸除武装】且不是挨打目标，出【偷天换日】
 
 ## 二、装备属性
-
 1. 全能>=急速
 
 \*主全能，硬就完事了
@@ -77,7 +76,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 
 附魔戒指 - 银月城之捷
 
-武器（主副手）：附魔武器 - 奥术精通
+武器（主副手）：附魔武器 - 朗多雷之锐
 
 1. 万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 

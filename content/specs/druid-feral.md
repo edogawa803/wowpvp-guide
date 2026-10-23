@@ -3,21 +3,20 @@ title: "野性德鲁伊"
 classId: "druid"
 specId: "feral"
 role: "dps"
-updated: 2026-10-08
+updated: 2026-10-23
 order: 14
 ---
 
 # 野性德鲁伊
 
 ## 一、种族天赋
-
 1. 种族：暗夜
 2. 天赋-树猫
 
 ![野性德鲁伊天赋树](/uploads/talents/druid-feral-talents.jpg)
 
 ```Plain Text
-CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCDzMzY2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGzYGAAAAAAgBAAAQAwsNzSz2MLbwMzAswgBAwMDAGA
+CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjZWYYmZGz2CLzsMzMzMzMAAAAsEMbGYmZqZMbmZmZWGz8AzAAAAAAAMAAAACAmtZWa2mZZDMzAswgBAwMDAGA
 ```
 
 （1）左侧天赋：
@@ -33,15 +32,14 @@ CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMzCDzMzY2WYZmlZmZMzMAAAAsEMbGYmZqZMbmZmZWGzYGAA
 （3）PVP天赋：常驻【邪恶之爪】【野性力量】【凶猛伤痕】
 
 ## 二、装备属性
-
 1. 全能>精通
 
 \*挨打目标之一，舍弃急速暴击
 
 1. 套装：四件套不头（全是精通），大全能小精通胚子
-2. 散件：工程精通头+鞋子，制造业全能精通护腕（美化）+披风（美化）+1个戒指，其他部位大全能小精通
-3. 美化：奥纹内衬（披风+护腕）
-4. 宝石：感知鸡血石\*（大部分场合需要吹风骗预判），无瑕万能紫晶（精通全能）
+2. 散件：工程全能头+鞋子+护腕，制造业全能精通披风（美化）+1个戒指+武器，其他部位大全能小精通
+3. 美化：奥纹内衬+狩猎武器
+4. 宝石：感知/坚韧鸡血石\*（大部分场合需要吹风骗预判），无瑕万能紫晶（精通全能）
 5. 附魔：
 
 附魔头盔 - 强化加速祝福
@@ -105,7 +103,6 @@ B.【化身：阿莎曼之灵】
 被动增强【化身：阿莎曼之灵】，不改变循环
 
 ## 四、输出循环
-
 1. 技能优先级和逻辑
 
 （1）攒豆技能
@@ -135,7 +132,7 @@ B.【化身：阿莎曼之灵】
 取消变形宏
 
 ```Plain Text
-/cancelaura
+/cancelform
 ```
 
 ①当被减速、定身或者法师【龙息】+【积雪】时，点取消变形宏，解除减速、定身效果
