@@ -3,21 +3,20 @@ title: "冰霜死亡骑士"
 classId: "death-knight"
 specId: "frost"
 role: "dps"
-updated: 2026-10-06
+updated: 2026-10-23
 order: 2
 ---
 
 # 冰霜死亡骑士
 
 ## 一、种族天赋
-
 1. 种族：兽人>熊猫人（控制）=至高岭（天梯）
 2. 天赋
 
 ![冰霜死亡骑士天赋树](/uploads/talents/death-knight-frost-talents.jpg)
 
 ```Plain Text
-CsPAAAAAAAAAAAAAAAAAAAAAAMAzMYmZmZYWmZmZYbGjMjZGDzMDjZMzMzMjZAAAAAAAAAYMbDMgFwywEyYxYmxMzADADzMAMYA
+CsPAAAAAAAAAAAAAAAAAAAAAAMDYmBjZGDzyMzMDbzYmmZMzMjZGGjZGMzMzMDAAAAAAAAAjZbgBsAWGmQGLGzMMzAGADzMAMYA
 ```
 
 （1）左侧天赋：不变
