@@ -49,7 +49,7 @@ CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMjZWYmZGjxMzMzYmZmlhxMzMLmZmBAACDsBLLGNmBkZD
 
 1. 套装：四件套不要手（手没有精通），大全能小精通胚子
 2. 散件：工程全能护腕+鞋子，制造业全能急速武器+披风+戒指，其他部位大全能小精通
-3. 美化：奥纹内衬+狩猎武器
+3. 美化：狩猎武器\*2
 4. 宝石：坚韧鸡血石，无瑕精湛青金石（全能精通）
 5. 附魔：
 
