@@ -3,7 +3,7 @@ title: "邪恶死亡骑士"
 classId: "death-knight"
 specId: "unholy"
 role: "dps"
-updated: 2026-10-23
+updated: 2026-10-27
 order: 1
 ---
 
@@ -17,7 +17,7 @@ order: 1
 ![邪恶死亡骑士天赋树](/uploads/talents/death-knight-unholy-talents.jpg)
 
 ```Plain Text
-CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZGDzyYmZa2mxYmhZAAAAAAAAMzwMDAWmxMjZmxMzYgBmxiGLbA2mYjBYGAGzMjZwMDGzYA
+CwPAAAAAAAAAAAAAAAAAAAAAAAYmZYMzYYWGzMTz2MGjhZAAAAAAAAMzwMDAWGYWMzYmZMwAzYRjlNAbTsxMgZAYmZmxMYmBjZMA
 ```
 
 （1）左侧天赋
@@ -43,8 +43,7 @@ CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZGDzyYmZa2mxYmhZAAAAAAAAMzwMDAWmxMjZmxMzYgBmxiGLbA
 ⑥敌方有奶骑，【咒术防护】/【绞袭】换【生死攸关】防驱散疾病
 
 ## 二、装备属性
-
-1. 全能>20%急速>精通
+1. 全能>20%急速>=精通
 2. 套装：四件套不要肩（肩膀没有精通），大全能小精通胚子
 3. 散件：工程全能鞋子+护腕，制造全能急速披风（美化）+肩膀（美化）+单戒指，其他部位大全能小精通
 4. 美化：奥纹内衬\*2（披风+肩膀）
@@ -68,7 +67,6 @@ CwPAAAAAAAAAAAAAAAAAAAAAAAYmBjZGDzyYmZa2mxYmhZAAAAAAAAMzwMDAWmxMjZmxMzYgBmxiGLbA
 1. 万奥宝典：2-3-全能-1，面对点爆强的专精（冰迪凯、毁灭术、刺杀贼），3可以换成2
 
 ## 三、核心机制
-
 1. 平伤机制
 
 A.符文能量
@@ -84,6 +82,8 @@ B.食尸鬼
 产生层数：【脓疮打击】【腐化】
 
 消耗层数：【天灾打击】【灵魂收割】
+
+\*魔导师：【亡者大军】【黑暗突变】【腐化】必出魔导师，【恐惧瘟疫】概率出魔导师，3个魔导师合成1个巫妖
 
 C.疾病
 
@@ -126,9 +126,7 @@ B.黑暗突变
 
 （1）爆发期：
 
-①【灵魂收割】：近战范围时，快速招次级食尸鬼
-
-②【腐化】：有两层时使用，保持双病、触发【死疽打击】
+①【腐化】：保持双病、触发【死疽打击】、召唤魔导师
 
 ③【吸血鬼打击】：叠加【鲜血女王的精华】，消耗食尸鬼层数（没有层数也无脑吸血鬼打击）
 
@@ -189,13 +187,13 @@ B.黑暗突变
 
 ④【致盲冰雨】：如有，通常给到2个以上目标，避免拆火+定位，方便接后续控制
 
-⑤【亡者大军】-【黑暗突变】
+⑤【亡者大军】-【黑暗突变】-【腐化】\*2
 
 ⑥【绞袭】：给治疗，如有，绞袭没有GCD，在爆发输出期间无缝接致盲冰雨控制
 
    【撕扯】：给主目标，让近战类宠物打出更多伤害
 
-⑥ 按爆发期技能优先级打：【灵魂收割】>2层【腐化】>【吸血鬼打击】>【死灵缠绕】
+⑥ 按爆发期技能优先级打：【吸血鬼打击】>【死灵缠绕】（避免能量溢出）
 
 （2）【黑暗突变】45秒小爆发
 
@@ -205,7 +203,7 @@ B.黑暗突变
 
 ②【脓疮打击】+【脓疮毒镰】：铺垫食尸鬼层数
 
-③按爆发期技能优先级打：【黑暗突变】>【灵魂收割】>2层【腐化】>【吸血鬼打击】>【凋零缠绕】
+③按爆发期技能优先级打：【黑暗突变】+2层【腐化】>【吸血鬼打击】>【凋零缠绕】（避免能量溢出）
 
 ④【绞袭】：给治疗，如有，绞袭没有GCD
 
