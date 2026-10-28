@@ -42,8 +42,9 @@ const CATS1 = [
   { name: "代表选手", hint: null },
 ];
 
-// tab2：16 列，顺序与表头级联出现顺序一致
+// tab2：17 列，顺序与表头级联出现顺序一致
 const CATS2 = [
+  { name: "应对坍缩之星", hint: "（噬灭DH坍缩之星应对）" },
   { name: "魔法", hint: "（防御驱散）" },
   { name: "进攻驱散", hint: "（牧萨龙）" },
   { name: "疾病", hint: "（骑龙僧牧）" },
@@ -361,31 +362,33 @@ function addT1(slug, cats) {
   });
 }
 
-/* ---- t2 列位定义（16 列） ---- */
+/* ---- t2 列位定义（17 列） ---- */
+// 坍缩之星应对
+const COLLAPSE = [[0, "应对坍缩之星"]];
 // 驱散应对：魔法/进攻驱散/疾病/中毒/诅咒/流血
 const DISPEL = [
-  [0, "魔法"],
-  [1, "进攻驱散"],
-  [2, "疾病"],
-  [3, "中毒"],
-  [4, "诅咒"],
-  [5, "流血"],
+  [1, "魔法"],
+  [2, "进攻驱散"],
+  [3, "疾病"],
+  [4, "中毒"],
+  [5, "诅咒"],
+  [6, "流血"],
 ];
 // 拆火应对：控制拆火/是否缴械/打断
 const COUNTER = [
-  [6, "控制拆火"],
-  [7, "缴械"],
-  [8, "打断"],
+  [7, "控制拆火"],
+  [8, "缴械"],
+  [9, "打断"],
 ];
 // 独立分类：列位 -> 展示名
 const SOLO = [
-  [9, "出勇士之矛"],
-  [10, "驱散痛苦无常"],
-  [11, "应对日光术"],
-  [12, "应对冰霜射线"],
-  [13, "应对冰冻陷阱"],
-  [14, "应对冰DK"],
-  [15, "如何拆根基"],
+  [10, "出勇士之矛"],
+  [11, "驱散痛苦无常"],
+  [12, "应对日光术"],
+  [13, "应对冰霜射线"],
+  [14, "应对冰冻陷阱"],
+  [15, "应对冰DK"],
+  [16, "如何拆根基"],
 ];
 
 /* ---- t2 合并：slug -> {dispel:[], counter:[], solo:Map} ---- */
@@ -393,6 +396,7 @@ const t2Merged = new Map();
 function addT2(slug, cols) {
   if (!t2Merged.has(slug)) {
     t2Merged.set(slug, {
+      collapse: [],
       dispel: [],
       counter: [],
       solo: new Map(),
@@ -400,6 +404,13 @@ function addT2(slug, cols) {
     });
   }
   const e = t2Merged.get(slug);
+  for (const [idx, label] of COLLAPSE) {
+    const t = (cols[idx] ?? [])[0];
+    if (t && !e._set.has("x" + label + t)) {
+      e._set.add("x" + label + t);
+      e.collapse.push({ text: t });
+    }
+  }
   for (const [idx, label] of DISPEL) {
     const t = (cols[idx] ?? [])[0];
     if (t && !e._set.has("d" + label + t)) {
@@ -461,6 +472,14 @@ const specs = [...allSlugs]
     }
     const t2e = t2Merged.get(slug);
     if (t2e) {
+      if (t2e.collapse.length) {
+        categories.push({
+          name: "应对坍缩之星",
+          hint: "（噬灭DH坍缩之星应对）",
+          source: "t2",
+          skills: t2e.collapse,
+        });
+      }
       if (t2e.dispel.length) {
         categories.push({
           name: "驱散应对",
@@ -499,7 +518,7 @@ const out = {
   source: {
     name: "腾讯文档《至暗之夜12.1S2赛季 PVP一表通》",
     url: "https://docs.qq.com/sheet/DUnhBd3F5bmdmSUpw",
-    updated: "2026-09-01",
+    updated: "2026-10-28",
   },
   specs,
 };
