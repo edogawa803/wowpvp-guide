@@ -3,7 +3,7 @@ title: "恢复萨满"
 classId: "shaman"
 specId: "restoration"
 role: "healer"
-updated: 2026-10-07
+updated: 2026-10-30
 order: 29
 ---
 
@@ -17,7 +17,7 @@ order: 29
 ![奶萨天赋树](/uploads/talents/shaman-restoration-talents.jpg)
 
 ```Plain Text
-CgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYmZGbLzwYmZmZmZGjFzsADYCmNmAjFMzgZ7BMzoZZxMLmxglZMzYmZb2MAAAYmZAwMDzMYA
+CgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYmZGLbzwMzMzMzMzYsYmFYATwswEYsgZGMbjxoZZxMLmZGsYMzYmZb2MAAAwMDAmZYmBD
 ```
 
 （1）左侧天赋：
@@ -30,13 +30,13 @@ CgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYmZGbLzwYmZmZmZGjFzsADYCmNmAjFMzgZ7BMzoZZxMLmx
 
 （3）PVP天赋：
 
-①常驻【根基图腾】、【元素宗师】、【闪电磁索】
+①常驻【根基图腾】、【元素宗师】、【闪电磁索】/【静电力场】
 
 ②面对双近战、刺杀X、贼暗、贼鸟可能杀奶萨的，【闪电磁索】换【掘地三尺】
 
 ## （二）套装属性
 
-1. 精通>全能
+1. 精通>20%急速>=全能
 
 \*主精通，有精通有一切
 
@@ -50,7 +50,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 
 奶萨——锁甲胸精通特效，可以做胚子
 
-1. 散件：工程精通鞋子，制造业全能精通护腕（美化）+披风（美化）+1个戒指，其他部位全能精通制造业
+1. 散件：工程精通鞋子，制造业全能急速护腕（美化）+披风（美化）+2个戒指，其他部位全能精通制造业
 2. 美化：奥纹内衬（护腕+披风）
 3. 宝石：感知鸡血石，无瑕精湛青金石（全能精通）
 4. 附魔：
@@ -89,7 +89,7 @@ C.先祖迅捷，<70血就可以用，有释放最好，没释放也无所谓
 
 D.根基图腾，面对法系爆发的神技，实际效果是3秒持续时间的单体法术都吸收，至少要留给以下技能（专精）
 
-<callout id="doxcnr4FDjURxrjfxv7zYAo3Uth" emoji="🍞">
+<callout emoji="🍞">
 风暴守护者（元素）
 深呼吸（湮灭/增辉）
 化身（鸟德）
