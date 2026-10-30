@@ -3,7 +3,7 @@ title: "野兽控制猎人"
 classId: "hunter"
 specId: "beast-mastery"
 role: "dps"
-updated: 2026-10-23
+updated: 2026-10-30
 order: 6
 ---
 
@@ -17,7 +17,7 @@ order: 6
 ![野兽控制猎人天赋树](/uploads/talents/hunter-beast-mastery-talents.jpg)
 
 ```Plain Text
-C0PAAAAAAAAAAAAAAAAAAAAAAAMmxwCsAzwQDbAAYGzYmFzwMmZMDzMGmxMzMGzssMzMMjBzoZAAAAAzAAAwMMzAmZhsgZWALDAD
+C0PAAAAAAAAAAAAAAAAAAAAAAAMmxwCsAzwQDbAAYGzYGmhZMzwMPwMjhZMzMjxMLLzMDzYwMaGAAAAwMAAAMDzMgZWILYmFwyAwA
 ```
 
 （1）左侧天赋：面对盗贼、迪凯、野德，【焦油陷阱】换成10-1【紧急药膏】
@@ -131,9 +131,11 @@ A.【血溅十方】
 
 ②【眼镜蛇射击】+【杀戮命令】，1+1，如果【杀戮命令】没好，可以打两个【眼镜蛇射击】或者下列技能
 
-③【猎人印记】，补增伤buff
+③【狂野鞭笞】：双目标时
 
-④【震荡射击】，减速
+④【猎人印记】，补增伤buff
+
+=【震荡射击】，减速
 
 =【宁神射击】，进攻驱散
 
@@ -158,6 +160,8 @@ A.【血溅十方】
 ⑥\*可选：【奇美拉钉刺】接控【冰冻陷阱】倒数3秒，无缝沉默敌方治疗
 
 ⑦平伤优先级
+
+\*通过冷却管理器监视一下野猪的触发，如果出现了一次高亮杀戮，并且是野猪，且你当时红人还有5-6秒以内，可以等一下红人，然后在红人期间把这个野猪打出来，伤害会很炸，加上触发野猪的那一下杀戮，这应该是算一个公cd情况下兽王爆发最高的情况
 
 ## 五、CD技能解析
 
