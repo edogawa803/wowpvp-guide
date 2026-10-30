@@ -3,7 +3,7 @@ title: "射击猎人"
 classId: "hunter"
 specId: "marksmanship"
 role: "dps"
-updated: 2026-10-27
+updated: 2026-10-30
 order: 7
 ---
 
@@ -16,7 +16,7 @@ order: 7
 ![射击猎人天赋树](/uploads/talents/hunter-marksmanship-talents.jpg)
 
 ```Plain Text
-C4PAAAAAAAAAAAAAAAAAAAAAAYzsMwAmgZYLwsAAAAAAAAAmhxMWMmZm5BGMjmxMjZbZbGYmZmx2YsNMDAAwMjZmZmZAZBzAswMLzYA
+C4PAAAAAAAAAAAAAAAAAAAAAAYzsMwAmgZYLwsAAAAAAAAAmhxMWMmZm5BGMjmxMjZbZZmxYGmx2YsNMDAAwMjZmZmZAZBzAswMLzMD
 ```
 
 （1）左侧天赋：面对盗贼、迪凯、野德，【视力敏锐】换成10-1【紧急药膏】
@@ -144,9 +144,11 @@ B.【百发百中】
 
 ③【瞄准射击】+【奥术射击】/【黑蚀箭】（如果触发），1+1
 
-④【猎人印记】，补增伤buff
+④【黑蚀箭】：可用时，无视【弹无虚发】
 
-⑤【震荡射击】，减速
+⑤【猎人印记】，补增伤buff
+
+⑥【震荡射击】，减速
 
 =【宁神射击】，进攻驱散
 
