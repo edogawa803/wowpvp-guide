@@ -3,7 +3,7 @@ title: "射击猎人"
 classId: "hunter"
 specId: "marksmanship"
 role: "dps"
-updated: 2026-10-30
+updated: 2026-10-31
 order: 7
 ---
 
@@ -16,7 +16,7 @@ order: 7
 ![射击猎人天赋树](/uploads/talents/hunter-marksmanship-talents.jpg)
 
 ```Plain Text
-C4PAAAAAAAAAAAAAAAAAAAAAAYzsMwAmgZYLwsAAAAAAAAAmhxMWMmZm5BGMjmxMjZbZZmxYGmx2YsNMDAAwMjZmZmZAZBzAswMLzMD
+C4PAAAAAAAAAAAAAAAAAAAAAAYzsMwAmgZYLwsAAAAAAAAAmhxMWMmZm5BGMjmxMjZbxMDmZMjtxYbYGAAgZGzMzMzAyCmBYhZWmZG
 ```
 
 （1）左侧天赋：面对盗贼、迪凯、野德，【视力敏锐】换成10-1【紧急药膏】
