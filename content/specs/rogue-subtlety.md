@@ -3,17 +3,26 @@ title: "敏锐潜行者"
 classId: "rogue"
 specId: "subtlety"
 role: "dps"
-updated: 2026-11-01
+updated: 2026-11-09
 order: 15
 ---
 
 # 敏锐潜行者
 
 ## 一、种族天赋
-1. 种族：兽人（高伤害）=至高岭（高生存）
-2. 天赋：欺诈
 
-![敏锐潜行者天赋树](/uploads/talents/rogue-subtlety-talents.jpg)
+1. 种族：兽人（高伤害）=至高岭（高生存）
+2. 天赋1：死猎，很强很厉害
+
+![](/uploads/talents/rogue-subtlety-deathstalker-talents.jpg)
+
+```Plain Text
+CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmlZmZZiZZbMmZMDMzMzsMzsNjZmllhBzMGwMGAAAAGmhNzyADYBsNMhMLMzwMDwMzA
+```
+
+1. 天赋2：欺诈，都差不多
+
+![](/uploads/talents/rogue-subtlety-talents.jpg)
 
 ```Plain Text
 CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmlZmZZiZZbMmZMDMzMzsMzsNjZssMmBzMGwMGAAAAzwMAGzihBGY20CtYjZGwMDmxA
@@ -21,7 +30,11 @@ CUQAAAAAAAAAAAAAAAAAAAAAAAgZ2mBAAAAAmlZmZZiZZbMmZMDMzMzsMzsNjZssMmBzMGwMGAAAAzwM
 
 （1）左侧天赋：无变化
 
+
+
 （2）右侧天赋：无变化
+
+
 
 （3）PVP天赋：常驻【烟雾弹】【偷天换日】
 
@@ -115,6 +128,7 @@ C.【刺骨】加成
 ## 四、输出循环
 
 
+
 玩敏锐要be water，行云流水，用高频率的晕递减挤压对面活动空间
 
 给队友创造出更舒服的进攻防守环境
@@ -128,6 +142,15 @@ C.【刺骨】加成
 非【暗影之舞】期，更多的是留能量、拆火等【暗影之舞】
 
 ①【刺骨】：5星+，如果有【诡谋承袭】和或【致命一击】，则打7星
+
+\*刺骨+死亡印痕宏
+
+```Plain Text
+/cast 刺骨
+/cast 死亡印痕
+```
+
+
 
 ②【背刺】：能量>80时使用
 
@@ -150,6 +173,8 @@ C.【刺骨】加成
 ⑥【毒刃】：【毒刃】可以驱散战士的【狂暴之吼】
 
 ⑦【消失】：可以用来防守、控制、免控，取决于局势
+
+
 
 
 
@@ -205,6 +230,69 @@ A.在非【暗影之舞】期间，高星状态下使用两次【背刺】/【�
 B.在非【暗影之刃】波次，需要在5层+【暗影技巧】时开启【暗影之舞】
 
 C.在起手波次，【偷袭】-【暗影之舞】-【暗影打击】，攒出【诡谋承袭】
+
+
+
+④常用宏
+
+潜行、诡诈、影舞状态下偷袭
+
+非潜行、诡诈、影舞状态下暗影之舞
+
+按住alt焦点偷袭
+
+```Plain Text
+#showtooltip 偷袭
+/cast [mod:alt,@focus,stance:1/2] 偷袭
+/cast [stance:1/2] 偷袭
+/cast [nostance:1/2] 暗影之舞
+/startattack
+/cast [@party2] 嫁祸诀窍
+/cast 暗影之刃
+/use 14
+```
+
+潜行、诡诈、影舞状态下暗影打击
+
+非影舞状态下暗影之舞
+
+```Plain Text
+#showtooltip 暗影打击
+/cast [stance:1/2] 暗影打击
+/cast [nostance:1] 暗影之舞
+/startattack
+/cast [@party2] 嫁祸诀窍
+/cast 暗影之刃
+/use 14
+```
+
+影分身、暗影之刃一键爆发宏
+
+非影舞状态下暗影之舞
+
+给队友2嫁祸诀窍
+
+```Bash
+#showtooltip 影分身
+/cast 影分身
+/cast [nostance:1] 暗影之舞
+/cast 暗影之刃
+/use 14
+/startattack
+/cast [@party2] 嫁祸诀窍
+```
+
+暗影之刃爆发宏
+
+```Plain Text
+#showtooltips
+/cast 暗影之刃
+/cast [nostance:1] 暗影之舞
+/use 14
+/startattack
+/cast [@party2] 嫁祸诀窍
+
+```
 
 
 
