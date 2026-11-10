@@ -3,7 +3,7 @@ title: "织雾武僧"
 classId: "monk"
 specId: "mistweaver"
 role: "healer"
-updated: 2026-10-09
+updated: 2026-11-10
 order: 32
 ---
 
@@ -65,7 +65,7 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 3. 宝石：感知鸡血石，无瑕精湛青金石（全能精通）
 4. 附魔：
 
-<callout id="doxcn5Mc3OXCzprxkazbIfKyRWb" emoji="✍️">
+<callout emoji="✍️">
 附魔头盔 - 强化加速祝福
 附魔护肩 - 埃基尔松的迅捷
 附魔胸甲 - 魔导师印记
@@ -137,8 +137,11 @@ PVP玩家可以每周打一次随机团抽奖——转化套装——找征服NP
 疾风踢不丢失右方目标宏，且个敌方被集火目标上法球debuff（选项-战斗-开启动作瞄准）
 
 ```Plain Text
-#showtooltip
-/assist
+#showtooltip 旭日东升踢
+/cast [harm,nodead]疾风呼啸踢
+/stopmacro [harm,nodead]
+/cleartarget [help]
+/assist [help.nodead]
 /cast 旭日东升踢
 /targetlasttarget
 ```
