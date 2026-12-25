@@ -277,7 +277,7 @@ export default async function SpecPage({
             </Link>
             <span aria-hidden="true">/</span>
             <Link
-              href={`/specs#${frontmatter.classId}`}
+              href={`/classes#${frontmatter.classId}`}
               className="transition-colors hover:text-accent-400"
             >
               {className}
@@ -326,6 +326,14 @@ export default async function SpecPage({
                 <span className="rounded-full border border-base-600 bg-base-800 px-3 py-0.5 text-sm text-base-300">
                   {roleLabel(frontmatter.role)}
                 </span>
+                {slug === "mage-fire" && (
+                  <Link href="/specs/mage-fire/illustrated" className="rounded-md bg-accent-300 px-3 py-1 text-sm font-bold text-base-950 hover:bg-accent-400">
+                    看图文版攻略 →
+                  </Link>
+                )}
+                <Link href={"/lab?spec=" + slug + "#talents"} className="rounded-md border border-accent-600 px-3 py-1 text-sm text-accent-300 hover:bg-base-800">
+                  天梯天赋与装备 →
+                </Link>
               </div>
 
               <p className="mt-2.5 text-sm text-base-400">

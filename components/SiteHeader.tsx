@@ -4,6 +4,7 @@ import MobileNav from "./MobileNav";
 
 const navItems = [
   { href: "/", label: "首页" },
+  { href: "/lab", label: "竞技场研习社" },
   { href: "/guides/addons-guide", label: "插件指南" },
   { href: "/classes", label: "职业攻略" },
   { href: "/guides/pvp-gearing", label: "装备指南" },
@@ -35,7 +36,7 @@ export default function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className="shrink-0 whitespace-nowrap rounded-md px-2 py-1.5 text-sm text-base-300 transition-colors hover:bg-base-800 hover:text-accent-400 lg:px-3"
+              className={"shrink-0 whitespace-nowrap rounded-md px-2 py-1.5 text-sm transition-colors hover:bg-base-800 hover:text-accent-400 " + (item.href === "/lab" ? "text-accent-300" : "text-base-300")}
             >
               {item.label}
             </Link>

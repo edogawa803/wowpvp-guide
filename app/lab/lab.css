@@ -1,0 +1,165 @@
+.arena {
+  --gold: #efc47d;
+  --line: #403730;
+  --bg: #211e1c;
+  color: #eee7de;
+  font-size: 15px;
+  margin-top: -14px;
+}
+.arena svg {
+  width: 18px;
+  height: 18px;
+  color: var(--gold);
+  flex: none;
+}
+.arena :where(h2, h3, a, button, .tabs) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.arena a,
+.arena button {
+  cursor: pointer;
+  transition: 0.18s;
+  white-space: nowrap;
+}
+.arena a:hover,
+.arena button:hover {
+  color: #ffe0a0;
+  filter: brightness(1.16);
+}
+.arena button,
+.arena select,
+.arena .gold {
+  border-radius: 7px;
+  border: 1px solid #564838;
+  padding: 9px 16px;
+  background: #302a25;
+}
+.arena button[aria-pressed="true"],
+.arena .sel {
+  background: #433321;
+  color: var(--gold);
+  border-color: #916c37;
+}
+.arena .tabs {
+  gap: 34px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 21px;
+}
+.arena .tabs a {
+  padding: 10px 2px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #b7aea4;
+  border-bottom: 2px solid transparent;
+}
+.arena .tabs svg {
+  color: inherit;
+}
+.arena .tabs a[aria-current],
+.arena .tabs a:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.arena small {
+  margin-left: auto;
+  color: #bba991;
+  font-size: 13px;
+}
+.arena img {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  border: 1px solid #9c794e;
+}
+.arena h1 {
+  font-size: clamp(27px, 3vw, 42px);
+  font-weight: 750;
+  color: #fff5e5;
+  margin: 13px 0 3px;
+}
+.arena p {
+  color: #cec5ba;
+  line-height: 1.8;
+}
+.arena .gold {
+  background: linear-gradient(#f6d18a, #e5ad54);
+  color: #2d1b09 !important;
+  font-weight: 700;
+  border-color: #f1c578;
+}
+.arena .gold svg {
+  color: inherit;
+  width: 16px;
+}
+.arena article {
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 24px 28px;
+  min-width: 0;
+}
+.arena h2 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #fff4e5;
+}
+.arena article a {
+  font-size: 14px;
+  color: var(--gold);
+  gap: 5px;
+}
+.arena article a svg {
+  width: 15px;
+}
+.arena h3 {
+  color: var(--gold);
+  font-weight: bold;
+  margin: 17px 0 5px;
+}
+.arena table {
+  width: 100%;
+  white-space: nowrap;
+  text-align: center;
+  margin-top: 18px;
+}
+.arena :is(th, td) {
+  padding: 14px 9px;
+  border-bottom: 1px solid var(--line);
+}
+.arena td svg,
+.arena th button {
+  margin: auto;
+}
+.arena td svg {
+  color: #92d2a0;
+}
+.arena button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+@media (max-width: 940px) {
+  .arena article {
+    padding: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .arena .tabs {
+    gap: 0;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .arena .tabs a {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .arena button,
+  .arena .gold {
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+  .arena h2 {
+    font-size: 18px;
+  }
+}

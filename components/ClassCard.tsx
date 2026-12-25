@@ -51,8 +51,8 @@ export default function ClassCard({ id, name, color, specs, updatedMap }: ClassC
           const slug =
             spec.slug ?? `${id}-${spec.specId ?? spec.id ?? spec.name}`;
           return (
-            <li key={spec.specId ?? spec.id ?? slug}>
-              <Link href={`/specs/${slug}`} className="group block">
+            <li key={spec.specId ?? spec.id ?? slug} className={slug === "mage-fire" ? "flex items-center gap-2" : undefined}>
+              <Link href={`/specs/${slug}`} className="group block min-w-0 flex-1">
                 <SpecBadge
                   name={spec.name}
                   role={spec.role}
@@ -61,6 +61,11 @@ export default function ClassCard({ id, name, color, specs, updatedMap }: ClassC
                   isNew={isRecentlyUpdated(updatedMap?.[slug])}
                 />
               </Link>
+              {slug === "mage-fire" && (
+                <Link href="/specs/mage-fire/illustrated" aria-label="火焰法师图文版" className="shrink-0 rounded border border-accent-600/60 px-2 py-1 text-xs font-medium text-accent-300 hover:bg-base-700">
+                  图文版
+                </Link>
+              )}
             </li>
           );
         })}

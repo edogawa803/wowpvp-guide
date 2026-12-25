@@ -10,7 +10,9 @@ import HighlightComments from "./HighlightComments";
  */
 export default function HighlightCommentsGlobal() {
   const pathname = usePathname();
-  if (!pathname || pathname.startsWith("/admin")) return null;
+  // 交互页面会替换榜单、连招和战术图，不能用文章高亮改写其 DOM。
+  if (!pathname || pathname.startsWith("/admin") || pathname === "/lab" ||
+      pathname === "/specs/mage-fire/illustrated") return null;
   const page = pathname === "/" ? "home" : pathname.replace(/^\/+/, "");
   return <HighlightComments page={page} />;
 }

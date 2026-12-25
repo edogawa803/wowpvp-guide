@@ -110,6 +110,7 @@ function collectTextNodes(root: HTMLElement): { segs: TextSeg[]; full: string } 
 /* ---- 移除全部旧高亮，恢复原文节点结构 ---- */
 
 function unwrapHighlights(container: HTMLElement) {
+  if (container.querySelector("[data-arena-lab], [data-fire-guide]")) return;
   container
     .querySelectorAll("sup.hl-count")
     .forEach((el) => el.parentNode?.removeChild(el));
@@ -238,6 +239,8 @@ export default function HighlightComments({ page }: { page: string }) {
     } catch {
       return;
     }
+    // 路由切换后旧页面请求可能刚返回，不要改动交互页面的 React 节点。
+    if (!container.isConnected || container.querySelector("[data-arena-lab], [data-fire-guide]")) return;
     // 按 quote 分组（保持 ts 升序）
     const map = new Map<string, HlComment[]>();
     for (const c of comments) {

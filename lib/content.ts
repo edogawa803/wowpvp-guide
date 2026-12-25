@@ -94,6 +94,11 @@ export function getSpecBySlug(slug: string): SpecEntry | null {
   return readMarkdownFile<SpecFrontmatter>(path.join(SPECS_DIR, `${slug}.md`));
 }
 
+/** 作者放在专精攻略中的第一条完整天赋导入码。 */
+export function getTalentCode(spec: SpecEntry | null): string {
+  return spec?.content.match(/^[A-Za-z0-9+/]{70,}={0,2}$/m)?.[0] ?? "";
+}
+
 /** 全部专精 slug 列表（供 generateStaticParams 使用） */
 export function getAllSpecSlugs(): string[] {
   return listMarkdownFiles(SPECS_DIR).map((f) => path.basename(f, ".md"));
